@@ -21,7 +21,7 @@ body{font-family:'Be Vietnam Pro',sans-serif;color:var(--ink);min-height:100vh;
 h1,h2,h3,h4,.bal{font-family:'Baloo 2',cursive}
 button{font-family:inherit;cursor:pointer;border:none}
 input{font-family:inherit}
-.wrap{max-width:980px;margin:0 auto;padding:14px 14px 90px}
+.wrap{max-width:1240px;margin:0 auto;padding:14px 14px 90px}
 header{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:6px 0}
 .backlink{color:#cfcdf4;text-decoration:none;font-weight:700;font-size:13px;background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.18);border-radius:30px;padding:7px 14px}
 .backlink:hover{background:rgba(255,255,255,.22)}
@@ -119,6 +119,11 @@ table.vt tr.k td{background:#ecfdf5}
 .setlist{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:10px}
 .setc{border:2px solid #e8e4fb;border-radius:16px;padding:14px;background:#faf9ff}
 .setc h3{font-size:18px}
+.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;align-items:start}
+.split .passage{position:sticky;top:64px;max-height:calc(100vh - 84px);overflow:auto;margin:0}
+.split .qs .q:first-child{border-top:0;margin-top:0;padding-top:0}
+.split .opts{grid-template-columns:1fr}
+@media(max-width:900px){.split{display:block}.split .passage{position:static;max-height:none;margin:10px 0}.split .opts{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}}
 @media(max-width:560px){.fcard{height:250px}.card{padding:13px}.opts{grid-template-columns:1fr}}
 </style>
 </head>
@@ -354,12 +359,12 @@ function partHtml(P){
     }else{
       const head=P.k==='part4'?esc(b.title):(P.k==='part1'?'Exercise '+(bi+1)+' (Unit '+b.unit+'): '+esc(b.title):esc(b.title));
       const body=P.k==='part4'?b.paras.map(fmtPassage).join(''):fmtPassage(b.html);
-      h+=`<div class="ex-card"><h3>${head}</h3>${b.note?`<div class="note">⚠️ ${esc(b.note)}</div>`:''}<div class="passage">${body}</div>`+
+      h+=`<div class="ex-card"><h3>${head}</h3>${b.note?`<div class="note">⚠️ ${esc(b.note)}</div>`:''}<div class="split"><div class="passage">${body}</div><div class="qs">`+
         b.qs.map((qq,i)=>{
           const q=get(P.k+':'+b.id+':'+i);
           const label=(P.k==='part4'?'Question '+(i+1)+'.':(X.kind==='dc'||X.mode==='practice'?'Question ':'Question ')+(i+1)+'.');
           return qBlock(q,label,P.k==='part4'?fmtPassage(esc(qq.q).replace(/“/g,'“')):'');
-        }).join('')+`</div>`;
+        }).join('')+`</div></div></div>`;
     }
   });
   return h||'<p class="sub">Chưa có nội dung.</p>';
