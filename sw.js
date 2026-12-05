@@ -1,10 +1,10 @@
 /* Service worker: chạy offline + cập nhật nhanh.
    - HTML/CSS/JS: ưu tiên mạng (luôn mới), mất mạng thì dùng bản đã lưu.
    - data/*.js (đề thi): ưu tiên bản đã lưu, cập nhật ngầm ở nền. */
-const VER='efz-v7';
+const VER='efz-v8';
 const CORE=['./','index.html','css/app.css','js/data-loader.js','js/app.js','js/a11y.js','manifest.webmanifest','icon.svg','icons/icon-192.png'];
 /* Phần tải theo yêu cầu + trang Ngữ Pháp Master: lưu sẵn ở nền để dùng được offline, không chặn lần mở đầu. */
-const LAZY=['js/chunks/grades.js','js/chunks/grammar.js','js/chunks/games.js','js/chunks/td.js','js/chunks/ielts.js','grammar.html',
+const LAZY=['js/chunks/grades.js','js/chunks/grammar.js','js/chunks/games.js','js/chunks/td.js','js/chunks/ielts.js','grammar.html','on-thi-hk1-lop11.html','data/hk1-l11.js','data/hk1-l11-de1.js','data/hk1-l11-de2.js','data/hk1-l11-de3.js',
   /* Word Strike 3D: trang game + script mở rộng + three.js r128 (local) để chơi offline */
   'word-strike-3d.html','js/ws-extras.js','js/ws-maps.js','js/ws-avatar.js','js/ws-outfits.js','js/ws-gacha.js','js/ws-hud.js','js/ws-relay.js','js/ws-combat.js','js/ws-port.js','data/ws-questions.js','data/ws-view.js','data/ws-outfits.js','data/ws-gacha.js','data/ws-relay.js','data/ws-combat.js','data/ws-port.js',
   'js/vendor/three/three.min.js','js/vendor/three/CopyShader.js','js/vendor/three/LuminosityHighPassShader.js',

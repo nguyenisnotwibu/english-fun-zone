@@ -151,6 +151,7 @@ function go(s){
   try{TD_RUN++}catch(e){}
   document.querySelectorAll('section').forEach(x=>x.classList.remove('show'));
   $('sec-'+s).classList.add('show');
+  const hk=$('miHK1');if(hk)hk.style.display=grade===11?'':'none';
   document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.dataset.s===s));
   sndNav();
   if(s==='grammar')grammarHome();
