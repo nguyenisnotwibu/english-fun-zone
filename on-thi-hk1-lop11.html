@@ -123,21 +123,15 @@ table.vt tr.k td{background:#ecfdf5}
 .split .passage{position:sticky;top:64px;max-height:calc(100vh - 84px);overflow:auto;margin:0}
 .split .qs .q:first-child{border-top:0;margin-top:0;padding-top:0}
 .split .opts{grid-template-columns:1fr}
-/* chế độ dịch */
-#view[data-tr=word] .tw,#view[data-tr=sent] .tw{cursor:pointer;border-radius:4px}
-#view[data-tr=word] .tw:hover{background:#ede9fe}
-#view[data-tr=sent] .tw:hover{background:#f3f0ff}
-.tw.hl{background:#fde68a;border-radius:4px}
-.tr-opt{flex:none;margin-left:auto;align-self:center;font-size:15px;padding:2px 6px;border-radius:8px;background:#efecfb}
-#trbox{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
-#trbox .in{max-width:760px;margin:0 auto;background:#1f1d4a;color:#fff;border-radius:16px;padding:12px 14px;box-shadow:0 -4px 24px rgba(0,0,0,.35);border:2px solid var(--g11b);max-height:42vh;overflow:auto}
-#trbox .hd{display:flex;gap:8px;align-items:center}
-#trbox .hd b{font-family:'Baloo 2';font-size:20px;flex:1;word-break:break-word}
-#trbox .hd button{background:rgba(255,255,255,.18);color:#fff;border-radius:50%;width:32px;height:32px;font-size:15px}
-#trbox .org{font-size:13px;opacity:.75;font-style:italic;margin-bottom:6px}
-#trbox .vi{font-size:16.5px;line-height:1.55;font-weight:600;color:#ffe9a8}
-#trbox .loc{background:rgba(34,211,170,.18);border-radius:10px;padding:6px 10px;margin:6px 0;font-size:14.5px}
-#trbox .def{font-size:14px;margin-top:4px}
+/* bôi đen để dịch */
+.opt,.opt span,.passage,.qt,.lines,.exp{user-select:text;-webkit-user-select:text}
+#trbox{position:fixed;z-index:60;display:none;width:min(340px,calc(100vw - 16px));background:#1f1d4a;color:#fff;border-radius:14px;padding:10px 12px;box-shadow:0 8px 28px rgba(0,0,0,.4);border:2px solid var(--g11b);max-height:55vh;overflow:auto}
+#trbox .hd{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+#trbox .hd b{font-family:'Baloo 2';font-size:18px;flex:1 1 100%;word-break:break-word;line-height:1.25}
+#trbox .hd button{background:rgba(255,255,255,.16);color:#fff;border-radius:20px;padding:3px 11px;font-size:13px;font-weight:600}
+#trbox .vi{font-size:16px;line-height:1.5;font-weight:600;color:#ffe9a8;margin-top:6px}
+#trbox .loc{background:rgba(34,211,170,.18);border-radius:10px;padding:6px 10px;margin:6px 0 0;font-size:14px}
+#trbox .def{font-size:13.5px;margin-top:4px}
 #trbox .def i{color:#c4b5fd;margin-right:4px}
 @media(max-width:900px){.split{display:block}.split .passage{position:static;max-height:none;margin:10px 0}.split .opts{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}}
 @media(max-width:560px){.fcard{height:250px}.card{padding:13px}.opts{grid-template-columns:1fr}}
@@ -157,7 +151,7 @@ table.vt tr.k td{background:#ecfdf5}
   </nav>
   <main id="view"></main>
 </div>
-<div id="trbox"><div class="in" id="trin"></div></div>
+<div id="trbox"></div>
 <script src="data/hk1-l11.js"></script>
 <script>
 'use strict';
@@ -355,8 +349,7 @@ function optHtml(q,i){
   let c='';
   if(rev){c=i===q.a?'ok':(a===i?'no':'')}else if(a===i)c='sel';
   const txt=q.part==='part2'?esc(q.o[i]):esc(q.o[i]);
-  const trb=(S.tr||'off')!=='off'&&q.part!=='part2'?`<span class="tr-opt" role="button" title="Dịch đáp án này" data-t="${esc(q.o[i])}">🌐</span>`:'';
-  return `<button class="opt ${c}" ${rev?'disabled':''} data-a="x-pick" data-q="${q.id}" data-v="${i}"><b>${L[i]}</b><span>${txt}</span>${trb}</button>`;
+  return `<button class="opt ${c}" ${rev?'disabled':''} data-a="x-pick" data-q="${q.id}" data-v="${i}"><b>${L[i]}</b><span>${txt}</span></button>`;
 }
 function expHtml(q){
   const a=qState(q),rev=X.done||(X.mode==='practice'&&a!=null);
@@ -397,8 +390,7 @@ function rSet(){
   else top=`<div class="sticky"><span>Đã làm ${answered}/${X.qs.length}</span><span>✅ ${sc.c} đúng</span><button class="btn sec" data-a="x-reveal" style="margin-left:auto">Hiện tất cả đáp án</button><button class="btn sec" data-a="x-reset">↺ Làm lại</button></div>`;
   const P=PARTS.find(p=>p.k===X.part),title=X.kind==='dc'?'ĐỀ CƯƠNG ÔN TẬP CUỐI HỌC KỲ I':X.set.title;
   view.innerHTML=`<div class="card"><div class="row"><button class="btn sec" data-a="x-back">← Quay lại</button><h2 style="margin:0">${esc(title)}</h2></div>
-    <p class="sub" style="margin-top:6px">${X.mode==='test'?'Chế độ thi thử: làm hết rồi nộp bài mới có đáp án.':'Chế độ luyện tập: chọn đáp án là có lời giải ngay.'}</p><div class="subtabs">${sub}</div>${trBar()}</div>${top}<div class="card"><h2 style="margin-bottom:8px">${P.n}. ${P.t}</h2>${partHtml(P)}</div>`;
-  trDecorate();
+    <p class="sub" style="margin-top:6px">${X.mode==='test'?'Chế độ thi thử: làm hết rồi nộp bài mới có đáp án.':'Chế độ luyện tập: chọn đáp án là có lời giải ngay.'}</p><div class="subtabs">${sub}</div></div>${top}<div class="card"><h2 style="margin-bottom:8px">${P.n}. ${P.t}</h2>${partHtml(P)}</div>`;
 }
 function xPick(id,i){
   if(X.done)return;const q=X.byId[id];
@@ -437,20 +429,13 @@ function loadExams(){
   return _ex;
 }
 
-/* ================= CHẾ ĐỘ DỊCH (từng từ / cả câu) ================= */
+/* ================= BÔI ĐEN ĐỂ DỊCH (giống THPT QG): kéo chọn chữ trong bài / câu hỏi / đáp án ================= */
 const TRK='hk1l11.tr.v1';
 let TC={};try{TC=JSON.parse(localStorage.getItem(TRK)||'{}')}catch(e){}
 const trSave=()=>{try{const k=Object.keys(TC);if(k.length>3000)k.slice(0,1000).forEach(x=>delete TC[x]);localStorage.setItem(TRK,JSON.stringify(TC))}catch(e){}};
-let trTok=0;
-const BLK='p,h4,.lines>div,.qt';
-const trBar=()=>{
-  const m=S.tr||'off';
-  return `<div class="row" style="margin-top:8px"><b style="font-size:13.5px">🌐 Dịch:</b>`+
-    [['off','Tắt'],['word','Từng từ'],['sent','Cả câu']].map(([k,t])=>`<button class="chip ${m===k?'on':''}" data-a="tr-mode" data-v="${k}">${t}</button>`).join('')+
-    (m!=='off'?`<span class="sub" style="margin:0">${m==='word'?'Bấm vào một từ trong bài để xem nghĩa.':'Bấm vào một câu trong bài để dịch cả câu.'} Với đáp án, bấm nút 🌐 bên phải.</span>`:'')+`</div>`;
-};
+let trTok=0,trTimer=0,mouseDown=false,trText='';
 function localMeaning(w){
-  const l=w.toLowerCase();
+  const l=w.toLowerCase().trim();
   const cand=[l,l.replace(/ies$/,'y'),l.replace(/(es|s|ed|d|ing)$/,''),l.replace(/ing$/,'e'),l.replace(/ed$/,'')];
   for(const c of cand){const v=D.vocab.find(v=>v.w.toLowerCase()===c);if(v)return v}
   return null;
@@ -477,85 +462,47 @@ async function translate(q,dict){
   if(!res.text)throw new Error('empty');
   TC[key]=res;trSave();return res;
 }
-function trOpen(html){$('#trin').innerHTML=html;$('#trbox').style.display='block'}
-function trClose(){trTok++;$('#trbox').style.display='none';view.querySelectorAll('.tw.hl').forEach(e=>e.classList.remove('hl'))}
-const trHead=(t,say)=>`<div class="hd"><b>${esc(t)}</b><button data-a="tr-say" data-v="${esc(say||t)}" title="Nghe">🔊</button><button data-a="tr-close" title="Đóng">✕</button></div>`;
-const OFFMSG='<div class="vi" style="font-size:14px;font-weight:500">Chưa dịch được – cần kết nối mạng (từ đã tra rồi thì dùng offline được).</div>';
-async function trShowWord(word,node){
-  const tok=++trTok;
-  view.querySelectorAll('.tw.hl').forEach(e=>e.classList.remove('hl'));
-  if(node)node.classList.add('hl');
-  const lm=localMeaning(word);
+const sayAcc=(t,lang)=>{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=lang;u.rate=.85;speechSynthesis.speak(u)}catch(e){}};
+function trClose(){trTok++;trText='';$('#trbox').style.display='none'}
+function trPlace(rect){
+  const b=$('#trbox');b.style.display='block';
+  const w=b.offsetWidth,h=b.offsetHeight,vw=innerWidth,vh=innerHeight;
+  let x=Math.min(Math.max(8,rect.left),vw-w-8);
+  let y=rect.bottom+8;if(y+h>vh-8)y=Math.max(8,rect.top-h-8);
+  b.style.left=x+'px';b.style.top=y+'px';
+}
+async function trShow(text,rect){
+  const tok=++trTok;trText=text;
+  const one=!/\s/.test(text);
+  const head=`<div class="hd"><b>${esc(text)}</b><button data-a="tr-say" data-v="en-GB">🇬🇧 UK 🔊</button><button data-a="tr-say" data-v="en-US">🇺🇸 US 🔊</button><button data-a="tr-close">✕</button></div>`;
+  const lm=one?localMeaning(text):null;
   const loc=lm?`<div class="loc">📘 <b>${esc(lm.vi)}</b> <small>(${esc(lm.p||'')}) · từ vựng của bài</small></div>`:'';
-  trOpen(trHead(word)+loc+'<div class="vi" style="font-size:14px;font-weight:500">Đang dịch…</div>');
+  const set=h=>{if(tok!==trTok)return;$('#trbox').innerHTML=h;trPlace(rect)};
+  set(head+loc+'<div class="vi" style="font-size:14px;font-weight:500">Đang dịch…</div>');
   try{
-    const r=await translate(word,true);if(tok!==trTok)return;
-    const defs=r.defs.length?r.defs.map(d=>`<div class="def"><i>${esc(d.p)}</i>${esc(d.w)}</div>`).join(''):'';
-    trOpen(trHead(word)+loc+`<div class="vi">${esc(r.text)}</div>${defs}`);
-  }catch(e){if(tok===trTok)trOpen(trHead(word)+loc+(lm?'':OFFMSG))}
+    const r=await translate(text,one);
+    const defs=r.defs&&r.defs.length?r.defs.map(d=>`<div class="def"><i>${esc(d.p)}</i>${esc(d.w)}</div>`).join(''):'';
+    set(head+loc+`<div class="vi">${esc(r.text)}</div>${defs}`);
+  }catch(e){set(head+loc+(lm?'':'<div class="vi" style="font-size:14px;font-weight:500">Chưa dịch được – cần kết nối mạng (từ đã tra rồi thì dùng offline được).</div>'))}
 }
-async function trShowSent(text,nodes){
-  const tok=++trTok;
-  view.querySelectorAll('.tw.hl').forEach(e=>e.classList.remove('hl'));
-  (nodes||[]).forEach(n=>n.classList.add('hl'));
-  const head=`<div class="hd"><span style="flex:1"></span><button data-a="tr-say" data-v="${esc(text)}" title="Nghe">🔊</button><button data-a="tr-close" title="Đóng">✕</button></div><div class="org">${esc(text)}</div>`;
-  trOpen(head+'<div class="vi" style="font-size:14px;font-weight:500">Đang dịch…</div>');
-  try{const r=await translate(text,false);if(tok!==trTok)return;trOpen(head+`<div class="vi">${esc(r.text)}</div>`)}
-  catch(e){if(tok===trTok)trOpen(head+OFFMSG)}
+function trCheck(){
+  const sel=getSelection();
+  if(!sel||sel.isCollapsed||!sel.rangeCount){return}
+  const text=sel.toString().replace(/\s+/g,' ').trim();
+  if(text.length<2||text.length>400||!/[A-Za-z]/.test(text))return;
+  const r=sel.getRangeAt(0);
+  const root=r.commonAncestorContainer.nodeType===1?r.commonAncestorContainer:r.commonAncestorContainer.parentElement;
+  if(!root||!view.contains(root)||!root.closest('.passage,.qt,.opt,.lines,.exp,.ex-card,.q,.card'))return;
+  if(root.closest('input,textarea,.tin'))return;
+  if(text===trText)return;
+  const rects=r.getClientRects();const rect=rects.length?rects[rects.length-1]:r.getBoundingClientRect();
+  trShow(text.replace(/^[^A-Za-z]+|[^A-Za-z.!?]+$/g,'')||text,rect);
 }
-/* bọc từng từ tiếng Anh trong bài thành span.tw để bấm được */
-function trDecorate(){
-  trClose();
-  const m=S.tr||'off';view.dataset.tr=m;
-  if(m==='off')return;
-  view.querySelectorAll('.passage,.qt,.lines').forEach(root=>{
-    const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.blank,.ins,.tw,.lines b,.qt>b')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
-    const ns=[];while(w.nextNode())ns.push(w.currentNode);
-    ns.forEach(n=>{
-      const t=n.nodeValue;if(!/[A-Za-z]/.test(t))return;
-      const f=document.createDocumentFragment();
-      t.split(/([A-Za-z][A-Za-z'’-]*)/).forEach(p=>{
-        if(!p)return;
-        if(/^[A-Za-z]/.test(p)){const s=document.createElement('span');s.className='tw';s.textContent=p;f.appendChild(s)}
-        else f.appendChild(document.createTextNode(p));
-      });
-      n.parentNode.replaceChild(f,n);
-    });
-  });
-}
-/* ghép chữ của một khối (đoạn/dòng/câu hỏi) và vị trí từng từ; chỗ trống → ___ */
-function blockText(blk){
-  let text='';const pos=new Map();
-  const walk=n=>n.childNodes.forEach(c=>{
-    if(c.nodeType===3){text+=c.nodeValue;return}
-    const cl=c.classList;if(!cl)return;
-    if(cl.contains('blank'))text+='___';
-    else if(cl.contains('tw')){pos.set(c,text.length);text+=c.textContent}
-    else if(cl.contains('tr-opt'))return;
-    else if(c.tagName==='B'&&(blk.classList.contains('qt')||blk.parentElement.classList.contains('lines')))return;
-    else walk(c);
-  });
-  walk(blk);return {text,pos};
-}
-function trSent(w){
-  const blk=w.closest(BLK)||w.closest('.passage,.qt,.lines');if(!blk)return trShowWord(w.textContent,w);
-  const {text,pos}=blockText(blk),st=pos.get(w);
-  const b=[0];text.replace(/[.!?]+["”')\]]*\s+/g,(m,off)=>{b.push(off+m.length);return m});b.push(text.length);
-  let a=0,z=text.length;
-  for(let i=0;i<b.length-1;i++){if(st>=b[i]&&st<b[i+1]){a=b[i];z=b[i+1];break}}
-  const nodes=[];pos.forEach((p,el)=>{if(p>=a&&p<z)nodes.push(el)});
-  const s=text.slice(a,z).replace(/\s+/g,' ').trim();
-  if(s.length<2)return;
-  trShowSent(s,nodes);
-}
-view.addEventListener('click',e=>{
-  const op=e.target.closest('.tr-opt');
-  if(op){e.stopPropagation();e.preventDefault();const t=op.dataset.t||'';/\s/.test(t.trim())?trShowSent(t,[]):trShowWord(t.trim(),null);return}
-  const m=S.tr||'off';if(m==='off')return;
-  const w=e.target.closest('.tw');if(!w)return;
-  e.stopPropagation();
-  m==='word'?trShowWord(w.textContent.replace(/['’]s$/,''),w):trSent(w);
-},true);
+document.addEventListener('mousedown',e=>{mouseDown=true;if(!e.target.closest('#trbox'))trClose()});
+document.addEventListener('mouseup',()=>{mouseDown=false;clearTimeout(trTimer);trTimer=setTimeout(trCheck,60)});
+document.addEventListener('selectionchange',()=>{clearTimeout(trTimer);if(mouseDown)return;trTimer=setTimeout(trCheck,450)}); /* cảm ứng / chọn bằng bàn phím */
+$('#trbox').addEventListener('mousedown',e=>e.preventDefault());
+$('#trbox').addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;if(b.dataset.a==='tr-close')trClose();else if(b.dataset.a==='tr-say')sayAcc(trText,b.dataset.v)}); /* giữ nguyên vùng bôi đen khi bấm nút trong hộp */
 document.addEventListener('keydown',e=>{if(e.key==='Escape')trClose()});
 
 /* ================= sự kiện ================= */
@@ -585,10 +532,7 @@ view.addEventListener('click',e=>{
     case 'g-tile':gTile(+v);break;
     case 'dc-start':startSet('dc',D,v);break;
     case 'de-start':{const [i,m]=v.split(':');startSet('de',D.exams[+i],m);break}
-    case 'tr-mode':{S.tr=v;save();const y=window.scrollY;rSet();window.scrollTo({top:y});break}
-    case 'tr-close':trClose();break;
-    case 'tr-say':say(v);break;
-    case 'x-pick':xPick(el.dataset.q,+v);break;
+    case 'x-pick':if(String(getSelection()).trim().length>=2)break;xPick(el.dataset.q,+v);break;
     case 'x-part':X.part=v;rSet();window.scrollTo({top:0});break;
     case 'x-submit':if(confirm('Nộp bài ngay?'))submitSet();break;
     case 'x-reveal':xReveal();break;
