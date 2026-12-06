@@ -125,6 +125,7 @@ table.vt tr.k td{background:#ecfdf5}
 .split .opts{grid-template-columns:1fr}
 /* bôi đen để dịch */
 .opt,.opt span,.passage,.qt,.lines,.exp{user-select:text;-webkit-user-select:text}
+mark.hl,.hl-save{background:#fde047;color:#1f1d4a;border-radius:3px;cursor:pointer;padding:0 1px}
 #trbox{position:fixed;z-index:60;display:none;width:min(340px,calc(100vw - 16px));background:#1f1d4a;color:#fff;border-radius:14px;padding:10px 12px;box-shadow:0 8px 28px rgba(0,0,0,.4);border:2px solid var(--g11b);max-height:55vh;overflow:auto}
 #trbox .hd{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
 #trbox .hd b{font-family:'Baloo 2';font-size:18px;flex:1 1 100%;word-break:break-word;line-height:1.25}
@@ -349,7 +350,7 @@ function optHtml(q,i){
   let c='';
   if(rev){c=i===q.a?'ok':(a===i?'no':'')}else if(a===i)c='sel';
   const txt=q.part==='part2'?esc(q.o[i]):esc(q.o[i]);
-  return `<button class="opt ${c}" ${rev?'disabled':''} data-a="x-pick" data-q="${q.id}" data-v="${i}"><b>${L[i]}</b><span>${txt}</span></button>`;
+  return `<button class="opt ${c}" ${rev?'disabled':''} data-a="x-pick" data-q="${q.id}" data-v="${i}"><b>${L[i]}</b><span data-hk="o:${q.id}:${i}">${txt}</span></button>`;
 }
 function expHtml(q){
   const a=qState(q),rev=X.done||(X.mode==='practice'&&a!=null);
@@ -358,7 +359,7 @@ function expHtml(q){
   return `<div class="exp ${good?'':'bad'}">${(a==null||a===-1)?'⚠️ Chưa trả lời. ':good?'✅ Chính xác. ':'❌ Chưa đúng. '}Đáp án: <b>${L[q.a]}</b>. ${q.e?esc(q.e):''}</div>`;
 }
 function qBlock(q,label,text){
-  return `<div class="q" id="q-${q.id.replace(/[^\w]/g,'_')}"><div class="qt"><b>${label}</b>${text?' '+text:''}</div><div class="opts">${[0,1,2,3].map(i=>optHtml(q,i)).join('')}</div>${expHtml(q)}</div>`;
+  return `<div class="q" id="q-${q.id.replace(/[^\w]/g,'_')}"><div class="qt" data-hk="t:${q.id}"><b>${label}</b>${text?' '+text:''}</div><div class="opts">${[0,1,2,3].map(i=>optHtml(q,i)).join('')}</div>${expHtml(q)}</div>`;
 }
 function partHtml(P){
   const set=X.set;let h='';const list=set[P.k]||[];
@@ -366,11 +367,11 @@ function partHtml(P){
   list.forEach((b,bi)=>{
     if(P.k==='part2'){
       const q=get('part2:'+b.id),lines=b.lines.map(l=>`<div><b>${l.k}.</b> ${esc(l.t)}</div>`).join('');
-      h+=`<div class="ex-card"><span class="badge">Unit ${b.unit||''}</span><div class="lines">${b.intro?`<div><i>${esc(b.intro)}</i></div>`:''}${lines}${b.outro?`<div><i>${esc(b.outro)}</i></div>`:''}</div>${b.flag?`<div class="note">⚠️ Phương án B, C, D trong ảnh đề cương bị khuất – đã bổ sung hợp lý.</div>`:''}${qBlock(q,'Question '+(bi+1)+'.','Chọn thứ tự đúng.')}</div>`;
+      h+=`<div class="ex-card"><span class="badge">Unit ${b.unit||''}</span><div class="lines" data-hk="l:${b.id}">${b.intro?`<div><i>${esc(b.intro)}</i></div>`:''}${lines}${b.outro?`<div><i>${esc(b.outro)}</i></div>`:''}</div>${b.flag?`<div class="note">⚠️ Phương án B, C, D trong ảnh đề cương bị khuất – đã bổ sung hợp lý.</div>`:''}${qBlock(q,'Question '+(bi+1)+'.','Chọn thứ tự đúng.')}</div>`;
     }else{
       const head=P.k==='part4'?esc(b.title):(P.k==='part1'?'Exercise '+(bi+1)+' (Unit '+b.unit+'): '+esc(b.title):esc(b.title));
       const body=P.k==='part4'?b.paras.map(fmtPassage).join(''):fmtPassage(b.html);
-      h+=`<div class="ex-card"><h3>${head}</h3>${b.note?`<div class="note">⚠️ ${esc(b.note)}</div>`:''}<div class="split"><div class="passage">${body}</div><div class="qs">`+
+      h+=`<div class="ex-card"><h3>${head}</h3>${b.note?`<div class="note">⚠️ ${esc(b.note)}</div>`:''}<div class="split"><div class="passage" data-hk="p:${P.k}:${b.id}">${body}</div><div class="qs">`+
         b.qs.map((qq,i)=>{
           const q=get(P.k+':'+b.id+':'+i);
           const label=(P.k==='part4'?'Question '+(i+1)+'.':(X.kind==='dc'||X.mode==='practice'?'Question ':'Question ')+(i+1)+'.');
@@ -391,6 +392,7 @@ function rSet(){
   const P=PARTS.find(p=>p.k===X.part),title=X.kind==='dc'?'ĐỀ CƯƠNG ÔN TẬP CUỐI HỌC KỲ I':X.set.title;
   view.innerHTML=`<div class="card"><div class="row"><button class="btn sec" data-a="x-back">← Quay lại</button><h2 style="margin:0">${esc(title)}</h2></div>
     <p class="sub" style="margin-top:6px">${X.mode==='test'?'Chế độ thi thử: làm hết rồi nộp bài mới có đáp án.':'Chế độ luyện tập: chọn đáp án là có lời giải ngay.'}</p><div class="subtabs">${sub}</div></div>${top}<div class="card"><h2 style="margin-bottom:8px">${P.n}. ${P.t}</h2>${partHtml(P)}</div>`;
+  hlApply();
 }
 function xPick(id,i){
   if(X.done)return;const q=X.byId[id];
@@ -471,10 +473,47 @@ function trPlace(rect){
   let y=rect.bottom+8;if(y+h>vh-8)y=Math.max(8,rect.top-h-8);
   b.style.left=x+'px';b.style.top=y+'px';
 }
-async function trShow(text,rect){
-  const tok=++trTok;trText=text;
+/* ---- tô vàng + lưu lại (localStorage, theo từng đề) ---- */
+const hkey=()=>X?X.kind+':'+(X.set.id||'dc'):'';
+const hlList=()=>{S.hl=S.hl||{};return S.hl[hkey()]=S.hl[hkey()]||[]};
+function hlWrap(el,s0,e0,id){
+  const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);let pos=0,n;const todo=[];
+  while(n=w.nextNode()){const len=n.nodeValue.length,a=Math.max(s0,pos),b=Math.min(e0,pos+len);if(a<b)todo.push([n,a-pos,b-pos]);pos+=len}
+  todo.forEach(([n,a,b])=>{
+    const t=n.nodeValue,sp=document.createElement('span');sp.className='hl-save';sp.dataset.hid=id;sp.textContent=t.slice(a,b);
+    const f=document.createDocumentFragment();
+    if(a>0)f.appendChild(document.createTextNode(t.slice(0,a)));
+    f.appendChild(sp);
+    if(b<t.length)f.appendChild(document.createTextNode(t.slice(b)));
+    n.parentNode.replaceChild(f,n);
+  });
+}
+function hlApply(){
+  if(!X)return;
+  hlList().forEach(h=>{const el=view.querySelector('[data-hk="'+h.k+'"]');if(el&&!el.querySelector('[data-hid="'+h.id+'"]'))hlWrap(el,h.s,h.e,h.id)});
+}
+function hlRemove(id){
+  const l=hlList(),i=l.findIndex(h=>h.id===id);if(i>=0)l.splice(i,1);save();
+  view.querySelectorAll('[data-hid="'+id+'"]').forEach(sp=>{const p=sp.parentNode;sp.replaceWith(document.createTextNode(sp.textContent));p.normalize()});
+}
+function hlFromRange(r){
+  if(!X)return 0;
+  const sc=r.startContainer.nodeType===1?r.startContainer:r.startContainer.parentElement;
+  const ec=r.endContainer.nodeType===1?r.endContainer:r.endContainer.parentElement;
+  const el=sc&&sc.closest('[data-hk]');if(!el||el!==(ec&&ec.closest('[data-hk]')))return 0;
+  if(sc.closest('.hl-save')||ec.closest('.hl-save')||r.cloneContents().querySelector('.hl-save'))return 0;
+  const r2=document.createRange();r2.selectNodeContents(el);r2.setEnd(r.startContainer,r.startOffset);
+  const s0=r2.toString().length,len=r.toString().length;if(!len)return 0;
+  const id=Date.now()%1e9*10+Math.floor(Math.random()*10);
+  hlList().push({id,k:el.dataset.hk,s:s0,e:s0+len});save();
+  getSelection().removeAllRanges();
+  hlWrap(el,s0,s0+len,id);return id;
+}
+let trHid=0;
+async function trShow(text,rect,hid){
+  const tok=++trTok;trText=text;trHid=hid||0;
   const one=!/\s/.test(text);
-  const head=`<div class="hd"><b>${esc(text)}</b><button data-a="tr-say" data-v="en-GB">🇬🇧 UK 🔊</button><button data-a="tr-say" data-v="en-US">🇺🇸 US 🔊</button><button data-a="tr-close">✕</button></div>`;
+  const head=`<div class="hd"><b>${esc(text)}</b><button data-a="tr-say" data-v="en-GB">🇬🇧 UK 🔊</button><button data-a="tr-say" data-v="en-US">🇺🇸 US 🔊</button>${hid?'<button data-a="tr-unhl">🧽 Bỏ tô</button>':''}<button data-a="tr-close">✕</button></div>`;
   const lm=one?localMeaning(text):null;
   const loc=lm?`<div class="loc">📘 <b>${esc(lm.vi)}</b> <small>(${esc(lm.p||'')}) · từ vựng của bài</small></div>`:'';
   const set=h=>{if(tok!==trTok)return;$('#trbox').innerHTML=h;trPlace(rect)};
@@ -495,14 +534,25 @@ function trCheck(){
   if(!root||!view.contains(root)||!root.closest('.passage,.qt,.opt,.lines,.exp,.ex-card,.q,.card'))return;
   if(root.closest('input,textarea,.tin'))return;
   if(text===trText)return;
-  const rects=r.getClientRects();const rect=rects.length?rects[rects.length-1]:r.getBoundingClientRect();
-  trShow(text.replace(/^[^A-Za-z]+|[^A-Za-z.!?]+$/g,'')||text,rect);
+  const rects=r.getClientRects();const rr=rects.length?rects[rects.length-1]:r.getBoundingClientRect();
+  const rect={left:rr.left,right:rr.right,top:rr.top,bottom:rr.bottom};
+  const hid=hlFromRange(r);
+  trShow(text.replace(/^[^A-Za-z]+|[^A-Za-z.!?]+$/g,'')||text,rect,hid);
 }
+/* bấm vào chỗ đã tô → mở lại nghĩa / bỏ tô */
+view.addEventListener('click',e=>{
+  const sp=e.target.closest('.hl-save');if(!sp)return;
+  if(!getSelection().isCollapsed)return;
+  const id=sp.dataset.hid,all=[...view.querySelectorAll('[data-hid="'+id+'"]')];
+  const text=all.map(x=>x.textContent).join('').replace(/\s+/g,' ').trim();
+  const rr=sp.getBoundingClientRect();
+  trShow(text,{left:rr.left,right:rr.right,top:rr.top,bottom:rr.bottom},+id);
+},true);
 document.addEventListener('mousedown',e=>{mouseDown=true;if(!e.target.closest('#trbox'))trClose()});
 document.addEventListener('mouseup',()=>{mouseDown=false;clearTimeout(trTimer);trTimer=setTimeout(trCheck,60)});
-document.addEventListener('selectionchange',()=>{clearTimeout(trTimer);if(mouseDown)return;trTimer=setTimeout(trCheck,450)}); /* cảm ứng / chọn bằng bàn phím */
+document.addEventListener('selectionchange',()=>{clearTimeout(trTimer);if(mouseDown)return;trTimer=setTimeout(trCheck,450)});
 $('#trbox').addEventListener('mousedown',e=>e.preventDefault());
-$('#trbox').addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;if(b.dataset.a==='tr-close')trClose();else if(b.dataset.a==='tr-say')sayAcc(trText,b.dataset.v)}); /* giữ nguyên vùng bôi đen khi bấm nút trong hộp */
+$('#trbox').addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;if(b.dataset.a==='tr-close')trClose();else if(b.dataset.a==='tr-say')sayAcc(trText,b.dataset.v);else if(b.dataset.a==='tr-unhl'){hlRemove(trHid);trClose()}}); /* giữ nguyên vùng bôi đen khi bấm nút trong hộp */
 document.addEventListener('keydown',e=>{if(e.key==='Escape')trClose()});
 
 /* ================= sự kiện ================= */
@@ -532,7 +582,7 @@ view.addEventListener('click',e=>{
     case 'g-tile':gTile(+v);break;
     case 'dc-start':startSet('dc',D,v);break;
     case 'de-start':{const [i,m]=v.split(':');startSet('de',D.exams[+i],m);break}
-    case 'x-pick':if(String(getSelection()).trim().length>=2)break;xPick(el.dataset.q,+v);break;
+    case 'x-pick':if(String(getSelection()).trim().length>=2||e.target.closest('.hl-save'))break;xPick(el.dataset.q,+v);break;
     case 'x-part':X.part=v;rSet();window.scrollTo({top:0});break;
     case 'x-submit':if(confirm('Nộp bài ngay?'))submitSet();break;
     case 'x-reveal':xReveal();break;
