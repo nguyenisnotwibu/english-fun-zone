@@ -1,21 +1,24 @@
-# Security Policy
+# Chính sách bảo mật
 
-## Supported Versions
+## Báo lỗ hổng
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+Nếu bạn tìm thấy lỗ hổng bảo mật (ví dụ đọc được dữ liệu của người khác, vào được trang quản trị khi không có quyền, sửa được bảng vàng của người khác), **đừng mở issue công khai**.
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+Hãy báo riêng qua [GitHub Security Advisories](https://github.com/nguyenisnotwibu/english-fun-zone/security/advisories/new). Ghi rõ:
 
-## Reporting a Vulnerability
+- Lỗ hổng là gì, nằm ở trang hoặc file nào
+- Các bước tái hiện
+- Ảnh hưởng có thể xảy ra
 
-Use this section to tell people how to report a vulnerability.
+Chúng tôi sẽ phản hồi trong khoảng 7 ngày và báo lại khi đã sửa.
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+## Phạm vi
+
+- Mã trong repo này và trang <https://nguyenisnotwibu.github.io/english-fun-zone/>
+- Cách trang dùng Firebase Authentication và Firestore
+
+Khoá cấu hình Firebase phía trình duyệt (`apiKey`, `projectId`) là thông tin công khai theo thiết kế của Firebase. Dữ liệu được bảo vệ bằng Firestore Security Rules, không phải bằng việc giấu khoá này. Báo cáo chỉ nêu việc khoá xuất hiện trong mã sẽ không được tính là lỗ hổng, trừ khi kèm cách vượt qua Security Rules.
+
+## Phiên bản được hỗ trợ
+
+Chỉ bản đang chạy trên nhánh `main` (cũng là bản trên GitHub Pages) được sửa lỗi bảo mật.

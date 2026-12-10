@@ -1,0 +1,20 @@
+name: "💡 Đề xuất"
+description: Bài học, game hoặc tính năng muốn có
+title: "[Đề xuất] "
+labels: ["de-xuat"]
+body:
+  - type: textarea
+    id: mo-ta
+    attributes:
+      label: Bạn muốn có gì?
+    validations:
+      required: true
+  - type: textarea
+    id: ly-do
+    attributes:
+      label: Nó giúp việc học thế nào?
+  - type: input
+    id: lop
+    attributes:
+      label: Dành cho lớp / kỳ thi nào?
+      placeholder: "VD: Lớp 9, IELTS, THPT"

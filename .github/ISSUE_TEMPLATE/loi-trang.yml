@@ -1,0 +1,50 @@
+name: "🐞 Lỗi trang"
+description: Nút không bấm được, giao diện vỡ, game bị treo
+title: "[Lỗi] "
+labels: ["bug"]
+body:
+  - type: input
+    id: trang
+    attributes:
+      label: Trang nào?
+      placeholder: "VD: Word Strike 3D, ải 3"
+    validations:
+      required: true
+  - type: textarea
+    id: cac-buoc
+    attributes:
+      label: Các bước để gặp lỗi
+      placeholder: |
+        1. Mở ...
+        2. Bấm ...
+        3. Thấy ...
+    validations:
+      required: true
+  - type: textarea
+    id: mong-doi
+    attributes:
+      label: Lẽ ra phải thế nào?
+    validations:
+      required: true
+  - type: dropdown
+    id: thiet-bi
+    attributes:
+      label: Thiết bị
+      options:
+        - Điện thoại Android
+        - iPhone / iPad
+        - Máy tính Windows
+        - Máy Mac
+        - Khác
+    validations:
+      required: true
+  - type: input
+    id: trinh-duyet
+    attributes:
+      label: Trình duyệt
+      placeholder: "VD: Chrome, Safari, Cốc Cốc"
+  - type: textarea
+    id: anh
+    attributes:
+      label: Ảnh chụp màn hình (nếu có)
+      description: Kéo thả ảnh vào đây

@@ -1,0 +1,27 @@
+name: "📝 Sai nội dung"
+description: Đáp án sai, giải thích sai, lỗi chính tả trong bài học hoặc đề thi
+title: "[Nội dung] "
+labels: ["noi-dung"]
+body:
+  - type: input
+    id: vi-tri
+    attributes:
+      label: Ở đâu?
+      description: Trang, lớp, đề và câu số mấy
+      placeholder: "VD: Đề THPT số 12, câu 25"
+    validations:
+      required: true
+  - type: textarea
+    id: hien-tai
+    attributes:
+      label: Trang đang ghi gì?
+      description: Chép câu hỏi và đáp án trang đang cho là đúng
+    validations:
+      required: true
+  - type: textarea
+    id: dung
+    attributes:
+      label: Đúng phải là gì, vì sao?
+      description: Đáp án hoặc cách viết đúng, kèm lý do hay nguồn nếu có
+    validations:
+      required: true

@@ -1,0 +1,23 @@
+# Chuẩn hoá xuống dòng cho file chữ (LF trong repo)
+* text=auto
+
+# Script Windows giữ nguyên như hiện có
+*.bat -text
+
+# File nhị phân
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.ico binary
+*.mp3 binary
+*.wav binary
+*.ogg binary
+*.zip binary
+*.glb binary
+*.woff binary
+*.woff2 binary
+
+# Thư viện bên ngoài: không tính vào thống kê ngôn ngữ của GitHub
+js/vendor/** linguist-vendored
