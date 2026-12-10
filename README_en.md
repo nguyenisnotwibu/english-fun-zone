@@ -24,7 +24,7 @@
 
 English Fun Zone is an English-learning site for Vietnamese students from grade 4 to grade 12. Each grade has theory, reading, listening, writing and multiple-choice practice. The site also covers 33 grammar topics, an IELTS vocabulary hub, HSA (Vietnam National University aptitude test) papers and practice papers for the national high-school graduation exam (THPT).
 
-Students earn points, unlock badges and climb the leaderboard, so revision feels more like a game than homework. The interface is in Vietnamese.
+Correct answers earn XP and unlock badges; scores are saved so students can track their progress and compare on the leaderboard. The interface is in Vietnamese.
 
 <table>
 <tr>

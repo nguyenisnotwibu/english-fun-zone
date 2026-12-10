@@ -24,7 +24,7 @@ Tiếng Việt · [English](README_en.md)
 
 English Fun Zone là trang web học tiếng Anh cho học sinh Việt Nam từ lớp 4 đến lớp 12. Mỗi khối lớp có lý thuyết, bài đọc, bài nghe, bài viết và câu hỏi trắc nghiệm. Trang còn có 33 chuyên đề ngữ pháp, kho từ vựng IELTS, đề HSA (Đánh giá năng lực) và đề luyện thi tốt nghiệp THPT.
 
-Học sinh được cộng điểm, mở huy hiệu và lên bảng vàng, nên việc ôn bài giống chơi game hơn là làm bài tập.
+Làm bài đúng được cộng điểm XP và mở huy hiệu; điểm được lưu lại để học sinh theo dõi tiến độ và so trên bảng vàng.
 
 <table>
 <tr>
