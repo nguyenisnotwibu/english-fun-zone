@@ -7,3 +7,6 @@ index.backup-*.html
 .~lock.*#
 *.tmp
 index.bak-*.html
+
+# Nhap va file tam cua Claude (giu tren may, khong day len GitHub)
+Claude outputs/

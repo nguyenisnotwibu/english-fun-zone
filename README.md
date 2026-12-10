@@ -89,6 +89,8 @@ node tools/check-data.js     # báo LỖI / CẢNH BÁO, thoát mã 1 nếu có 
 │   └── vendor/three/        three.js (MIT)
 ├── data/                    Đề HSA, THPT, HK1 và ngân hàng câu hỏi Word Strike
 ├── tools/                   Script kiểm tra dữ liệu
+├── scripts/                 Script đăng trang (DEPLOY.bat, DEPLOY-AUTO.bat)
+├── assets/readme/           Ảnh minh hoạ cho README
 ├── sw.js                    Service worker (bộ nhớ đệm để dùng khi mạng yếu)
 └── manifest.webmanifest     Thông tin PWA
 ```

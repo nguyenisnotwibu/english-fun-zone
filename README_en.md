@@ -89,6 +89,8 @@ node tools/check-data.js     # prints errors / warnings, exits 1 on any error
 │   └── vendor/three/        three.js (MIT)
 ├── data/                    HSA, THPT, term-review papers and the Word Strike question bank
 ├── tools/                   Data validation script
+├── scripts/                 Deploy scripts (DEPLOY.bat, DEPLOY-AUTO.bat)
+├── assets/readme/           Screenshots for the README
 ├── sw.js                    Service worker (cache for weak connections)
 └── manifest.webmanifest     PWA manifest
 ```
