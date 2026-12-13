@@ -18,6 +18,7 @@ TEN_DANG = {"phat-am-khac": "Phát âm", "trong-am": "Trọng âm", "tu-vung-ngu
             "tim-loi-sai": "Tìm lỗi sai", "bien-bao": "Biển báo, thông báo", "dien-doan-van": "Điền từ vào đoạn văn",
             "doc-hieu": "Đọc hiểu", "sap-xep-cau": "Sắp xếp thành câu", "viet-lai-cau": "Viết lại câu"}
 THU_TU = list(TEN_DANG)
+BIEN = json.loads((DAY / "bien.json").read_text(encoding="utf-8"))  # kiểu biển + biểu tượng cho dạng biển báo
 HUONG_DAN = {
     "phat-am-khac": "Chọn từ có phần gạch chân phát âm khác các từ còn lại.",
     "trong-am": "Chọn từ có trọng âm chính khác các từ còn lại.",
@@ -58,7 +59,10 @@ def cau(x, dang):
         return {"t": "tf", "q": q, "a": bool(x["dap_an"]), "e": e}
     c = {"t": "mc", "q": q, "o": x["lua_chon"], "a": x["dap_an"], "e": e}
     if x.get("bien"):
-        c["sign"] = x["bien"]
+        b = BIEN.get(x["bien"])
+        if not b:
+            raise ValueError(f"thiếu hình biển trong tools/hk1-l6/bien.json: {x['bien']}")
+        c["sign"], c["sk"], c["si"] = x["bien"], b["k"], b["i"]
     return c
 
 
