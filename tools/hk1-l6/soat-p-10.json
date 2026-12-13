@@ -1,0 +1,253 @@
+[
+ {
+  "i": 9,
+  "van_de": "Phương án \"opposite\" vẫn đúng ngữ pháp khi đi với \"A and B\" (dù ít hợp bố cục phòng khách), đồng thời lời giải thích khẳng định \"opposite\" không đi với \"A and B\" là chưa chính xác.",
+  "sua": {
+   "lua_chon": [
+    "next",
+    "in front",
+    "in",
+    "between"
+   ],
+   "giai_thich": "Cấu trúc chỉ vị trí ở giữa hai vật là \"between A and B\" (ở giữa ghế sô-pha và ti vi). \"next\" thiếu \"to\", \"in front\" thiếu \"of\", còn \"in\" (ở trong) không hợp nghĩa."
+  },
+  "model": "gemini-4-neon-high"
+ },
+ {
+  "i": 23,
+  "van_de": "Ở chỗ trống (2) 'a large park (2)___ to my house', phương án 'near' (và đôi khi 'opposite') cũng có thể đi với 'to' trong tiếng Anh-Anh ('near to my house'), gây mơ hồ với đáp án 'next'. Nên đổi thành 'between' và 'under'.",
+  "sua": {
+   "cau": [
+    {
+     "lua_chon": [
+      "clean",
+      "cleaner",
+      "cleanest",
+      "more clean"
+     ],
+     "dap_an": 1,
+     "giai_thich": "Phía sau có \"than\" là cấu trúc so sánh hơn. \"clean\" là tính từ ngắn một âm tiết nên thêm \"-er\" thành \"cleaner\"."
+    },
+    {
+     "lua_chon": [
+      "next",
+      "between",
+      "under",
+      "behind"
+     ],
+     "dap_an": 0,
+     "giai_thich": "Phía sau chỗ trống có giới từ \"to\" nên chỉ có \"next\" tạo thành cụm giới từ chỉ vị trí đúng \"next to\" (bên cạnh)."
+    },
+    {
+     "lua_chon": [
+      "temple",
+      "statue",
+      "bakery",
+      "cathedral"
+     ],
+     "dap_an": 2,
+     "giai_thich": "Cửa hàng có bánh mì ấm và bánh ngọt (\"warm bread and sweet cakes\") mỗi sáng là tiệm bánh: \"bakery\"."
+    },
+    {
+     "lua_chon": [
+      "some",
+      "a",
+      "much",
+      "any"
+     ],
+     "dap_an": 3,
+     "giai_thich": "Câu phủ định \"There aren't\" đi với danh từ đếm được số nhiều \"noisy factories\" nên phải dùng \"any\"."
+    },
+    {
+     "lua_chon": [
+      "is",
+      "do",
+      "does",
+      "are"
+     ],
+     "dap_an": 3,
+     "giai_thich": "Chủ ngữ \"People\" là danh từ số nhiều và phía sau là tính từ \"friendly and helpful\" nên cần động từ to be số nhiều \"are\"."
+    }
+   ]
+  },
+  "model": "gemini-4-neon-high"
+ },
+ {
+  "i": 26,
+  "van_de": "Còn một cách sắp xếp đúng ngữ pháp và hợp nghĩa khác là 'My brother's blue bedroom has a bookshelf.' cần được bổ sung vào danh sách đáp án.",
+  "sua": {
+   "dap_an": [
+    "My brother's bedroom has a blue bookshelf.",
+    "My brother's blue bedroom has a bookshelf."
+   ],
+   "giai_thich": "Sở hữu cách \"My brother's bedroom\" (Phòng ngủ của anh/em trai tôi) làm chủ ngữ số ít + động từ \"has\" + cụm danh từ \"a blue bookshelf\" (cũng có thể đặt tính từ \"blue\" trước \"bedroom\": \"My brother's blue bedroom has a bookshelf.\")."
+  },
+  "model": "gemini-4-neon-high"
+ },
+ {
+  "i": 28,
+  "van_de": "Bổ sung biến thể đúng ngữ pháp 'Hoa usually goes on foot to school with her classmates.' vào danh sách đáp án.",
+  "sua": {
+   "dap_an": [
+    "Hoa usually goes to school on foot with her classmates.",
+    "Hoa usually goes to school with her classmates on foot.",
+    "Hoa usually goes on foot to school with her classmates."
+   ]
+  },
+  "model": "gemini-4-neon-high"
+ },
+ {
+  "i": 30,
+  "van_de": "Phương án thứ hai 'That black backpack is more expensive than this blue one.' dùng đại từ 'one' sai đối tượng quy chiếu (sẽ quy chiếu về 'backpack' thay vì 'school bag', làm sai nghĩa câu gốc); đồng thời nên bổ sung biến thể 'is not / isn't as cheap as'.",
+  "sua": {
+   "dap_an": [
+    "That black backpack is more expensive than this blue school bag.",
+    "That black backpack is not as cheap as this blue school bag.",
+    "That black backpack isn't as cheap as this blue school bag."
+   ]
+  },
+  "model": "gemini-4-neon-high"
+ },
+ {
+  "i": 41,
+  "van_de": "Phương án nhiễu \"near\" gây mơ hồ vì trong tiếng Anh (đặc biệt là Anh-Anh) cụm \"near to\" vẫn đúng ngữ pháp (\"is near to the window\"). Nên thay \"near\" bằng giới từ không thể đi với \"to\" như \"under\".",
+  "sua": {
+   "lua_chon": [
+    "under",
+    "behind",
+    "between",
+    "next"
+   ]
+  },
+  "model": "gemini-4-neon-high"
+ },
+ {
+  "i": 56,
+  "van_de": "Cụm \"high snow mountains\" ở câu hỏi 5 dịch sát từ tiếng Việt, thiếu tự nhiên trong tiếng Anh; nên sửa thành \"high snowy mountains\".",
+  "sua": {
+   "cau": [
+    {
+     "kieu": "dung-sai",
+     "de": "Phu Quoc Island is in northern Viet Nam.",
+     "dap_an": false,
+     "giai_thich": "Sai. Câu đầu bài đọc nêu rõ: \"Phu Quoc is a famous island in southern Viet Nam\" (ở miền Nam, không phải miền Bắc Việt Nam)."
+    },
+    {
+     "kieu": "dung-sai",
+     "de": "Tourists should bring suncream because it is very sunny on the island.",
+     "dap_an": true,
+     "giai_thich": "Đúng. Bài đọc viết: \"you should pack a hat, sunglasses, and some suncream in your backpack because the weather is very sunny.\""
+    },
+    {
+     "kieu": "dung-sai",
+     "de": "Visitors can pick wild plants when they walk in the forest.",
+     "dap_an": false,
+     "giai_thich": "Sai. Bài đọc quy định rõ: \"You mustn't litter on the beach or pick wild plants in the forest\" (không được hái cây dại)."
+    },
+    {
+     "kieu": "chon",
+     "de": "What must visitors bring when exploring the national park?",
+     "lua_chon": [
+      "A heavy sleeping bag.",
+      "A pair of scissors.",
+      "A bottle of drinking water.",
+      "A warm winter coat."
+     ],
+     "dap_an": 2,
+     "giai_thich": "Thông tin nằm ở câu: \"If you explore the national park on the island, you must bring a bottle of drinking water and follow the guide.\""
+    },
+    {
+     "kieu": "chon",
+     "de": "Which activity is NOT mentioned in the passage?",
+     "lua_chon": [
+      "Swimming in the sea.",
+      "Climbing high snowy mountains.",
+      "Walking along the quiet coast.",
+      "Eating fresh seafood at local markets."
+     ],
+     "dap_an": 1,
+     "giai_thich": "Bài đọc nhắc tới bơi biển, đi dạo dọc bờ biển và ăn hải sản tươi ở chợ; không hề nhắc tới leo núi tuyết (\"Climbing high snowy mountains\")."
+    }
+   ]
+  },
+  "model": "gemini-4-neon-high"
+ },
+ {
+  "i": 57,
+  "van_de": "Thiếu phương án sắp xếp hợp lệ thứ hai: \"My English classmates are preparing for the exam.\" cũng đúng ngữ pháp và dùng đủ các từ đã cho.",
+  "sua": {
+   "dap_an": [
+    "My classmates are preparing for the English exam.",
+    "My English classmates are preparing for the exam."
+   ]
+  },
+  "model": "gemini-4-neon-high"
+ },
+ {
+  "i": 62,
+  "van_de": "Câu gốc có cụm \"My new classmate\" nhưng câu viết lại với gợi ý \"Mary's\" làm mất thông tin này; nên rút gọn câu gốc thành \"Mary has curly hair.\" để đảm bảo giữ nguyên nghĩa.",
+  "sua": {
+   "de_cau": "Mary has curly hair."
+  },
+  "model": "gemini-4-neon-high"
+ },
+ {
+  "i": 87,
+  "van_de": "Ở chỗ trống (2), phương án \"opposite\" cũng đúng ngữ pháp và hợp nghĩa (\"a modern fridge opposite the cupboard and the sink\"), gây mơ hồ có 2 đáp án đúng. Cần đổi \"opposite\" thành \"on\".",
+  "sua": {
+   "cau": [
+    {
+     "lua_chon": [
+      "mother",
+      "mothers",
+      "mother's",
+      "of mother"
+     ],
+     "dap_an": 2,
+     "giai_thich": "Đại từ \"she\" ở vế sau chỉ người mẹ số ít; trước cụm danh từ \"favourite room\" cần sở hữu cách \"mother's\"."
+    },
+    {
+     "lua_chon": [
+      "between",
+      "in front",
+      "next",
+      "on"
+     ],
+     "dap_an": 0,
+     "giai_thich": "Phía sau có \"the cupboard and the sink\" (hai vật nối bằng \"and\") nên dùng giới từ \"between\" (ở giữa)."
+    },
+    {
+     "lua_chon": [
+      "as",
+      "from",
+      "to",
+      "than"
+     ],
+     "dap_an": 3,
+     "giai_thich": "Sau tính từ so sánh hơn \"smaller\" ta phải dùng từ \"than\" (nhỏ hơn phòng ngủ của bố mẹ tôi)."
+    },
+    {
+     "lua_chon": [
+      "dishwasher",
+      "wardrobe",
+      "sink",
+      "microwave"
+     ],
+     "dap_an": 1,
+     "giai_thich": "Đồ nội thất cao trong phòng ngủ dùng để cất quần áo (\"for all my clothes\") là tủ quần áo: \"wardrobe\"."
+    },
+    {
+     "lua_chon": [
+      "should",
+      "shouldn't",
+      "mustn't",
+      "aren't"
+     ],
+     "dap_an": 0,
+     "giai_thich": "Dọn phòng mỗi cuối tuần để giữ phòng gọn gàng (\"to keep it tidy\") là lời khuyên tích cực nên làm: dùng \"should\"."
+    }
+   ]
+  },
+  "model": "gemini-4-neon-high"
+ }
+]
