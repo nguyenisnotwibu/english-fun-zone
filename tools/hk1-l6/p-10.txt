@@ -1,0 +1,17 @@
+TASK: write 3 complete, DIFFERENT first-term mock tests ("de": 1, 2, 3), each mixing Units 1-6 evenly, exactly 40 questions in this order:
+- 4 "phat-am-khac" (one per sound pair from different units), 2 "trong-am",
+- 12 "tu-vung-ngu-phap" (cover all 6 units' grammar: present simple + adverbs of frequency, possessive & prepositions, present continuous, comparatives, countable/uncountable + must/mustn't, should/shouldn't + some/any; plus vocabulary),
+- 3 "tim-loi-sai", 2 "bien-bao",
+- 1 "dien-doan-van" passage with 5 gaps, 1 "doc-hieu" passage with 3 True/False + 2 multiple-choice,
+- 3 "sap-xep-cau", 4 "viet-lai-cau".
+Use EXACTLY the same object formats as below, and add "de": <test number> to every object (unit = the main unit tested, 1-6):
+phat-am-khac: {"de":1,"unit":1,"dang":"phat-am-khac","lua_chon":["sm<u>a</u>rt","st<u>a</u>rt","c<u>o</u>me","<u>a</u>sk"],"dap_an":2,"giai_thich":"..."}
+trong-am: {"de":1,"unit":2,"dang":"trong-am","lua_chon":["kitchen","bedroom","hotel","sofa"],"dap_an":2,"giai_thich":"..."}
+tu-vung-ngu-phap: {"de":1,"unit":1,"dang":"tu-vung-ngu-phap","de_cau":"My brother usually ___ his homework after dinner.","lua_chon":["do","does","is doing","doing"],"dap_an":1,"giai_thich":"..."}
+tim-loi-sai: {"de":1,"unit":3,"dang":"tim-loi-sai","de_cau":"Look! The children [A]plays[/A] [B]in[/B] the [C]garden[/C] [D]now[/D].","lua_chon":["plays","in","garden","now"],"dap_an":0,"sua":"are playing","giai_thich":"..."}
+bien-bao: {"de":1,"unit":5,"dang":"bien-bao","bien":"NO SWIMMING","de_cau":"What does the sign say?","lua_chon":["...","...","...","..."],"dap_an":1,"giai_thich":"..."}
+dien-doan-van: {"de":1,"unit":4,"dang":"dien-doan-van","doan":"... (1)___ ... (5)___ ...","cau":[{"lua_chon":["A","B","C","D"],"dap_an":0,"giai_thich":"..."} x5]}
+doc-hieu: {"de":1,"unit":6,"dang":"doc-hieu","doan":"...100-140 words...","cau":[{"kieu":"dung-sai","de":"...","dap_an":true,"giai_thich":"..."} x3, {"kieu":"chon","de":"...?","lua_chon":[4 options],"dap_an":2,"giai_thich":"..."} x2]}
+sap-xep-cau: {"de":1,"unit":1,"dang":"sap-xep-cau","de_cau":"always / school / walks / to / Nam","dap_an":["Nam always walks to school."],"giai_thich":"..."}
+viet-lai-cau: {"de":1,"unit":4,"dang":"viet-lai-cau","de_cau":"My house is bigger than your house.","goi_y":"Your house","dap_an":["Your house is smaller than my house.","Your house is smaller than mine."],"giai_thich":"..."}
+(note: in this task the question text field is "de_cau" because "de" is the test number). Vary the position of the key (A/B/C/D) evenly. Total: 3 tests x 32 objects (= 40 questions each), 96 objects.

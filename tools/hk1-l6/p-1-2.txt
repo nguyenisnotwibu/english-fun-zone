@@ -1,0 +1,4 @@
+TASK: for EACH unit 1-6 write:
+(a) 8 items "phat-am-khac": choose the word whose underlined part is pronounced differently. Use that unit's sounds and vocabulary where possible. Mark the underlined letters with <u></u>. Object: {"unit":1,"dang":"phat-am-khac","lua_chon":["sm<u>a</u>rt","st<u>a</u>rt","c<u>o</u>me","<u>a</u>sk"],"dap_an":2,"giai_thich":"..."}  (dap_an = 0-based index of the odd one). For U2 test -s/-es endings (/s/ /z/ /ɪz/), underline the ending, e.g. "cup<u>s</u>".
+(b) 6 items "trong-am": choose the word whose main stress is in a different position (all 4 words 2 syllables, common grade-6 words, prefer that unit's vocabulary). Object: {"unit":1,"dang":"trong-am","lua_chon":["pencil","teacher","compass","police"],"dap_an":3,"giai_thich":"pencil /ˈpensl/ ... police /pəˈliːs/ nhấn âm 2, ..."}
+Total 84 objects.

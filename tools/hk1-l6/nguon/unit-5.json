@@ -1,0 +1,478 @@
+[
+ {
+  "id": "g6_u5_beach",
+  "word": "beach",
+  "note": "",
+  "pos": "n",
+  "ipa": "biːtʃ",
+  "meaning_vi": "bãi biển",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-5",
+  "topic_en": "Unit 5: Natural wonders of Viet Nam",
+  "image": "media/img/starters/cam_st_sports_leisure_beach.webp",
+  "audio": "",
+  "example": "Children love building sandcastles on the beach.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u5_cave",
+  "word": "cave",
+  "note": "",
+  "pos": "n",
+  "ipa": "keɪv",
+  "meaning_vi": "hang động",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-5",
+  "topic_en": "Unit 5: Natural wonders of Viet Nam",
+  "image": "media/img/flyers/cam_fl_world_around_us_cave.webp",
+  "audio": "",
+  "example": "Son Doong is the largest natural cave in the world.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u5_desert",
+  "word": "desert",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈdezət",
+  "meaning_vi": "sa mạc",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-5",
+  "topic_en": "Unit 5: Natural wonders of Viet Nam",
+  "image": "media/img/flyers/cam_fl_world_around_us_desert.webp",
+  "audio": "",
+  "example": "It is very dry and hot in a desert.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u5_forest",
+  "word": "forest",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈfɒrɪst",
+  "meaning_vi": "khu rừng",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-5",
+  "topic_en": "Unit 5: Natural wonders of Viet Nam",
+  "image": "media/img/movers/cam_mv_world_around_us_forest.webp",
+  "audio": "",
+  "example": "Many wild birds and monkeys live in this forest.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u5_waterfall",
+  "word": "waterfall",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈwɔːtəfɔːl",
+  "meaning_vi": "thác nước",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-5",
+  "topic_en": "Unit 5: Natural wonders of Viet Nam",
+  "image": "media/img/movers/cam_mv_world_around_us_waterfall.webp",
+  "audio": "",
+  "example": "Ban Gioc is a famous waterfall in Cao Bang.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u5_island",
+  "word": "island",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈaɪlənd",
+  "meaning_vi": "hòn đảo",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-5",
+  "topic_en": "Unit 5: Natural wonders of Viet Nam",
+  "image": "media/img/movers/cam_mv_world_around_us_island.webp",
+  "audio": "",
+  "example": "Phu Quoc is a beautiful island in Viet Nam.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u5_mountain",
+  "word": "mountain",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈmaʊntən",
+  "meaning_vi": "ngọn núi",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-5",
+  "topic_en": "Unit 5: Natural wonders of Viet Nam",
+  "image": "media/img/movers/cam_mv_world_around_us_mountain.webp",
+  "audio": "",
+  "example": "Fansipan is the highest mountain in our country.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u5_mountain_range",
+  "word": "mountain range",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈmaʊntən reɪndʒ",
+  "meaning_vi": "dãy núi",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-5",
+  "topic_en": "Unit 5: Natural wonders of Viet Nam",
+  "image": "",
+  "audio": "",
+  "example": "Hoang Lien Son is a great mountain range in the north.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u5_valley",
+  "word": "valley",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈvæli",
+  "meaning_vi": "thung lũng",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-5",
+  "topic_en": "Unit 5: Natural wonders of Viet Nam",
+  "image": "",
+  "audio": "",
+  "example": "Green rice fields cover the whole valley.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u5_river",
+  "word": "river",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈrɪvə(r)",
+  "meaning_vi": "dòng sông",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-5",
+  "topic_en": "Unit 5: Natural wonders of Viet Nam",
+  "image": "media/img/movers/cam_mv_world_around_us_river.webp",
+  "audio": "",
+  "example": "Boats travel slowly along the Perfume River.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u5_bay",
+  "word": "bay",
+  "note": "",
+  "pos": "n",
+  "ipa": "beɪ",
+  "meaning_vi": "vịnh",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-5",
+  "topic_en": "Unit 5: Natural wonders of Viet Nam",
+  "image": "",
+  "audio": "",
+  "example": "Thousands of tourists visit Ha Long Bay every year.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u5_rock",
+  "word": "rock",
+  "note": "",
+  "pos": "n",
+  "ipa": "rɒk",
+  "meaning_vi": "tảng đá",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-5",
+  "topic_en": "Unit 5: Natural wonders of Viet Nam",
+  "image": "media/img/movers/cam_mv_world_around_us_rock.webp",
+  "audio": "",
+  "example": "A big rock stands near the entrance of the grotto.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u5_sand_dune",
+  "word": "sand dune",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈsænd djuːn",
+  "meaning_vi": "đồi cát",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-5",
+  "topic_en": "Unit 5: Natural wonders of Viet Nam",
+  "image": "",
+  "audio": "",
+  "example": "Visitors enjoy walking on the red sand dune in Mui Ne.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u5_landscape",
+  "word": "landscape",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈlændskeɪp",
+  "meaning_vi": "phong cảnh",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-5",
+  "topic_en": "Unit 5: Natural wonders of Viet Nam",
+  "image": "",
+  "audio": "",
+  "example": "Ninh Binh has a wonderful landscape of rivers and hills.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u5_wonder",
+  "word": "wonder",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈwʌndə(r)",
+  "meaning_vi": "kỳ quan",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-5",
+  "topic_en": "Unit 5: Natural wonders of Viet Nam",
+  "image": "",
+  "audio": "",
+  "example": "Ha Long Bay is a famous natural wonder of Viet Nam.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u5_natural",
+  "word": "natural",
+  "note": "",
+  "pos": "adj",
+  "ipa": "ˈnætʃrəl",
+  "meaning_vi": "thuộc về tự nhiên",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-5",
+  "topic_en": "Unit 5: Natural wonders of Viet Nam",
+  "image": "",
+  "audio": "",
+  "example": "We must protect the natural beauty of our parks.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u5_amazing",
+  "word": "amazing",
+  "note": "",
+  "pos": "adj",
+  "ipa": "əˈmeɪzɪŋ",
+  "meaning_vi": "tuyệt vời, đáng kinh ngạc",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-5",
+  "topic_en": "Unit 5: Natural wonders of Viet Nam",
+  "image": "",
+  "audio": "",
+  "example": "The view from the top of the hill is amazing.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u5_litter",
+  "word": "litter",
+  "note": "",
+  "pos": "v",
+  "ipa": "ˈlɪtə(r)",
+  "meaning_vi": "xả rác",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-5",
+  "topic_en": "Unit 5: Natural wonders of Viet Nam",
+  "image": "",
+  "audio": "",
+  "example": "Visitors must not litter in the national park.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u5_backpack",
+  "word": "backpack",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈbækpæk",
+  "meaning_vi": "ba lô",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-5",
+  "topic_en": "Unit 5: Natural wonders of Viet Nam",
+  "image": "media/img/flyers/cam_fl_school_backpack.webp",
+  "audio": "",
+  "example": "Pack a bottle of water in your backpack.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u5_compass",
+  "word": "compass",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈkʌmpəs",
+  "meaning_vi": "la bàn",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-5",
+  "topic_en": "Unit 5: Natural wonders of Viet Nam",
+  "image": "",
+  "audio": "",
+  "example": "You need a compass when walking through the woods.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u5_painkiller",
+  "word": "painkiller",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈpeɪnkɪlə(r)",
+  "meaning_vi": "thuốc giảm đau",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-5",
+  "topic_en": "Unit 5: Natural wonders of Viet Nam",
+  "image": "",
+  "audio": "",
+  "example": "Take a painkiller with you in case of a headache.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u5_plaster",
+  "word": "plaster",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈplɑːstə(r)",
+  "meaning_vi": "băng cá nhân",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-5",
+  "topic_en": "Unit 5: Natural wonders of Viet Nam",
+  "image": "",
+  "audio": "",
+  "example": "Put a clean plaster on that small cut.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u5_suncream",
+  "word": "suncream",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈsʌnkriːm",
+  "meaning_vi": "kem chống nắng",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-5",
+  "topic_en": "Unit 5: Natural wonders of Viet Nam",
+  "image": "",
+  "audio": "",
+  "example": "Remember to put on some suncream before swimming.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u5_sleeping_bag",
+  "word": "sleeping bag",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈsliːpɪŋ bæɡ",
+  "meaning_vi": "túi ngủ",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-5",
+  "topic_en": "Unit 5: Natural wonders of Viet Nam",
+  "image": "",
+  "audio": "",
+  "example": "A warm sleeping bag is useful for overnight camping.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u5_scissors",
+  "word": "scissors",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈsɪzəz",
+  "meaning_vi": "cái kéo",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-5",
+  "topic_en": "Unit 5: Natural wonders of Viet Nam",
+  "image": "media/img/flyers/cam_fl_school_scissors.webp",
+  "audio": "",
+  "example": "Bring a pair of scissors in your camping box.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u5_waterproof_coat",
+  "word": "waterproof coat",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˌwɔːtəpruːf ˈkəʊt",
+  "meaning_vi": "áo khoác chống thấm nước",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-5",
+  "topic_en": "Unit 5: Natural wonders of Viet Nam",
+  "image": "",
+  "audio": "",
+  "example": "Wear a waterproof coat because it often rains there.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u5_tent",
+  "word": "tent",
+  "note": "",
+  "pos": "n",
+  "ipa": "tent",
+  "meaning_vi": "cái lều",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-5",
+  "topic_en": "Unit 5: Natural wonders of Viet Nam",
+  "image": "media/img/flyers/cam_fl_sports_leisure_tent.webp",
+  "audio": "",
+  "example": "We put up our tent near the quiet lake.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u5_torch",
+  "word": "torch",
+  "note": "",
+  "pos": "n",
+  "ipa": "tɔːtʃ",
+  "meaning_vi": "đèn pin",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-5",
+  "topic_en": "Unit 5: Natural wonders of Viet Nam",
+  "image": "media/img/flyers/cam_fl_sports_leisure_torch.webp",
+  "audio": "",
+  "example": "Use a torch to see inside the dark grotto.",
+  "trang_thai": "dung"
+ }
+]

@@ -1,0 +1,478 @@
+[
+ {
+  "id": "g6_u1_bicycle",
+  "word": "bicycle",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈbaɪsɪkl",
+  "meaning_vi": "xe đạp",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-1",
+  "topic_en": "Unit 1: My new school",
+  "image": "media/img/flyers/cam_fl_transport_bicycle.webp",
+  "audio": "",
+  "example": "I ride my bicycle to school every morning.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u1_calculator",
+  "word": "calculator",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈkælkjuleɪtə(r)",
+  "meaning_vi": "máy tính cầm tay",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-1",
+  "topic_en": "Unit 1: My new school",
+  "image": "",
+  "audio": "",
+  "example": "I use a calculator in maths lessons.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u1_compass",
+  "word": "compass",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈkʌmpəs",
+  "meaning_vi": "com-pa",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-1",
+  "topic_en": "Unit 1: My new school",
+  "image": "",
+  "audio": "",
+  "example": "Can I borrow your compass to draw a circle?",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u1_uniform",
+  "word": "uniform",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈjuːnɪfɔːm",
+  "meaning_vi": "đồng phục",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-1",
+  "topic_en": "Unit 1: My new school",
+  "image": "media/img/flyers/cam_fl_clothes_uniform.webp",
+  "audio": "",
+  "example": "Students at my school wear a smart uniform on Mondays.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u1_pencil_sharpener",
+  "word": "pencil sharpener",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈpensl ˌʃɑːpnə(r)",
+  "meaning_vi": "cái gọt bút chì",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-1",
+  "topic_en": "Unit 1: My new school",
+  "image": "",
+  "audio": "",
+  "example": "There is a small pencil sharpener in my bag.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u1_pencil_case",
+  "word": "pencil case",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈpensl keɪs",
+  "meaning_vi": "hộp bút",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-1",
+  "topic_en": "Unit 1: My new school",
+  "image": "",
+  "audio": "",
+  "example": "She keeps her pens in a blue pencil case.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u1_rubber",
+  "word": "rubber",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈrʌbə(r)",
+  "meaning_vi": "cục tẩy",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-1",
+  "topic_en": "Unit 1: My new school",
+  "image": "media/img/starters/cam_st_school_rubber.webp",
+  "audio": "",
+  "example": "He uses a rubber to clean a pencil mark.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u1_ruler",
+  "word": "ruler",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈruːlə(r)",
+  "meaning_vi": "thước kẻ",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-1",
+  "topic_en": "Unit 1: My new school",
+  "image": "media/img/starters/cam_st_school_ruler.webp",
+  "audio": "",
+  "example": "Draw a straight line with your ruler.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u1_notebook",
+  "word": "notebook",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈnəʊtbʊk",
+  "meaning_vi": "quyển vở",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-1",
+  "topic_en": "Unit 1: My new school",
+  "image": "",
+  "audio": "",
+  "example": "I write new English words in my notebook.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u1_textbook",
+  "word": "textbook",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈtekstbʊk",
+  "meaning_vi": "sách giáo khoa",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-1",
+  "topic_en": "Unit 1: My new school",
+  "image": "",
+  "audio": "",
+  "example": "Please open your history textbook at page ten.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u1_school_bag",
+  "word": "school bag",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈskuːl bæɡ",
+  "meaning_vi": "cặp sách",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-1",
+  "topic_en": "Unit 1: My new school",
+  "image": "",
+  "audio": "",
+  "example": "My new school bag is light and colourful.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u1_subject",
+  "word": "subject",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈsʌbdʒɪkt",
+  "meaning_vi": "môn học",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-1",
+  "topic_en": "Unit 1: My new school",
+  "image": "media/img/flyers/cam_fl_school_subject.webp",
+  "audio": "",
+  "example": "English is my favourite subject at school.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u1_history",
+  "word": "history",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈhɪstri",
+  "meaning_vi": "môn lịch sử",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-1",
+  "topic_en": "Unit 1: My new school",
+  "image": "media/img/flyers/cam_fl_school_history.webp",
+  "audio": "",
+  "example": "We learn about past events in history lessons.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u1_science",
+  "word": "science",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈsaɪəns",
+  "meaning_vi": "môn khoa học",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-1",
+  "topic_en": "Unit 1: My new school",
+  "image": "media/img/flyers/cam_fl_school_science.webp",
+  "audio": "",
+  "example": "Our class does fun experiments in science club.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u1_boarding_school",
+  "word": "boarding school",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈbɔːdɪŋ skuːl",
+  "meaning_vi": "trường nội trú",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-1",
+  "topic_en": "Unit 1: My new school",
+  "image": "",
+  "audio": "",
+  "example": "Students live and study together at a boarding school.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u1_international",
+  "word": "international",
+  "note": "",
+  "pos": "adj",
+  "ipa": "ˌɪntəˈnæʃnəl",
+  "meaning_vi": "quốc tế",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-1",
+  "topic_en": "Unit 1: My new school",
+  "image": "",
+  "audio": "",
+  "example": "My cousin studies at an international school in Hanoi.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u1_classmate",
+  "word": "classmate",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈklɑːsmeɪt",
+  "meaning_vi": "bạn cùng lớp",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-1",
+  "topic_en": "Unit 1: My new school",
+  "image": "media/img/starters/cam_st_family_friends_classmate.webp",
+  "audio": "",
+  "example": "Nam is a helpful classmate in grade six.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u1_smart",
+  "word": "smart",
+  "note": "",
+  "pos": "adj",
+  "ipa": "smɑːt",
+  "meaning_vi": "bảnh bao, gọn gàng",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-1",
+  "topic_en": "Unit 1: My new school",
+  "image": "",
+  "audio": "",
+  "example": "You look very smart in your new shirt.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u1_pocket_money",
+  "word": "pocket money",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈpɒkɪt ˌmʌni",
+  "meaning_vi": "tiền tiêu vặt",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-1",
+  "topic_en": "Unit 1: My new school",
+  "image": "",
+  "audio": "",
+  "example": "I save my pocket money to buy storybooks.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u1_remember",
+  "word": "remember",
+  "note": "",
+  "pos": "v",
+  "ipa": "rɪˈmembə(r)",
+  "meaning_vi": "nhớ, ghi nhớ",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-1",
+  "topic_en": "Unit 1: My new school",
+  "image": "",
+  "audio": "",
+  "example": "I always remember to bring my books to class.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u1_share",
+  "word": "share",
+  "note": "",
+  "pos": "v",
+  "ipa": "ʃeə(r)",
+  "meaning_vi": "chia sẻ",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-1",
+  "topic_en": "Unit 1: My new school",
+  "image": "",
+  "audio": "",
+  "example": "Good friends often share school things with each other.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u1_study",
+  "word": "study",
+  "note": "",
+  "pos": "v",
+  "ipa": "ˈstʌdi",
+  "meaning_vi": "học, nghiên cứu",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-1",
+  "topic_en": "Unit 1: My new school",
+  "image": "media/img/flyers/cam_fl_school_study.webp",
+  "audio": "",
+  "example": "We study English four times a week.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u1_do_homework",
+  "word": "do homework",
+  "note": "",
+  "pos": "phr",
+  "ipa": "duː ˈhəʊmwɜːk",
+  "meaning_vi": "làm bài tập về nhà",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-1",
+  "topic_en": "Unit 1: My new school",
+  "image": "",
+  "audio": "",
+  "example": "I always do homework after dinner.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u1_do_exercise",
+  "word": "do exercise",
+  "note": "",
+  "pos": "phr",
+  "ipa": "duː ˈeksəsaɪz",
+  "meaning_vi": "tập thể dục",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-1",
+  "topic_en": "Unit 1: My new school",
+  "image": "",
+  "audio": "",
+  "example": "We do exercise every morning to stay healthy.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u1_have_lessons",
+  "word": "have lessons",
+  "note": "",
+  "pos": "phr",
+  "ipa": "hæv ˈlesnz",
+  "meaning_vi": "có tiết học",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-1",
+  "topic_en": "Unit 1: My new school",
+  "image": "",
+  "audio": "",
+  "example": "We have lessons from Monday to Friday.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u1_have_school_lunch",
+  "word": "have school lunch",
+  "note": "",
+  "pos": "phr",
+  "ipa": "hæv ˌskuːl ˈlʌntʃ",
+  "meaning_vi": "ăn trưa ở trường",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-1",
+  "topic_en": "Unit 1: My new school",
+  "image": "",
+  "audio": "",
+  "example": "My friends and I have school lunch in the canteen.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u1_play_football",
+  "word": "play football",
+  "note": "",
+  "pos": "phr",
+  "ipa": "pleɪ ˈfʊtbɔːl",
+  "meaning_vi": "chơi bóng đá",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-1",
+  "topic_en": "Unit 1: My new school",
+  "image": "",
+  "audio": "",
+  "example": "The boys often play football in the schoolyard.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u1_play_music",
+  "word": "play music",
+  "note": "",
+  "pos": "phr",
+  "ipa": "pleɪ ˈmjuːzɪk",
+  "meaning_vi": "chơi nhạc",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-1",
+  "topic_en": "Unit 1: My new school",
+  "image": "",
+  "audio": "",
+  "example": "They play music together in the school club.",
+  "trang_thai": "dung"
+ }
+]

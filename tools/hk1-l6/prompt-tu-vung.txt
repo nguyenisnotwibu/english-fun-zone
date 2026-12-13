@@ -1,0 +1,12 @@
+You are an experienced Vietnamese secondary-school English teacher. Write the core vocabulary list for "Tiếng Anh 6 - Global Success" (Vietnam MOET), Units 1-6, for first-term exam revision.
+Units and topics (from the school's revision sheet):
+1 My new school — school things and activities (e.g. bicycle, calculator, compass, uniform, do homework, have lessons, play football, share)
+2 My house — types of house, rooms and furniture (town house, country house, flat, kitchen, bathroom, hall, chest of drawers, wardrobe, sink)
+3 My friends — body parts, appearance, personality (cheek, shoulder, blonde, curly, chubby, sporty, active, caring, clever, confident, creative)
+4 My neighbourhood — places in a neighbourhood + adjectives (antique shop, art gallery, backyard, bakery, barber's, beauty salon, boring, bus stop)
+5 Natural wonders of Viet Nam — things in nature + travel items (beach, cave, desert, forest, backpack, compass, painkiller)
+6 Our Tet holiday — things and activities at Tet (apricot blossom, calendar, dragon dance, dress up, go to pagodas to pray for, wish)
+Give 28 words/phrases per unit, including all the examples above, choosing the most exam-relevant words of each textbook unit.
+Output ONLY a JSON array (no markdown fence), one object per word:
+{"unit":1,"word":"calculator","pos":"n","ipa":"ˈkælkjuleɪtə(r)","meaning_vi":"máy tính cầm tay","example":"I use a calculator in maths lessons."}
+Rules: pos one of n, v, adj, adv, phr (phrase). IPA British, without slashes. meaning_vi short, natural Vietnamese. example: one simple sentence (A1-A2) suitable for 11-year-olds, using the word exactly. No duplicates within a unit.

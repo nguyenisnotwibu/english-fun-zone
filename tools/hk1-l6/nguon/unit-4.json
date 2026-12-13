@@ -1,0 +1,478 @@
+[
+ {
+  "id": "g6_u4_antique_shop",
+  "word": "antique shop",
+  "note": "",
+  "pos": "n",
+  "ipa": "ænˈtiːk ʃɒp",
+  "meaning_vi": "cửa hàng đồ cổ",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-4",
+  "topic_en": "Unit 4: My neighbourhood",
+  "image": "",
+  "audio": "",
+  "example": "We saw old clocks in that small antique shop.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u4_art_gallery",
+  "word": "art gallery",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈɑːt ˌɡæləri",
+  "meaning_vi": "phòng trưng bày nghệ thuật",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-4",
+  "topic_en": "Unit 4: My neighbourhood",
+  "image": "",
+  "audio": "",
+  "example": "Our class visited a famous art gallery last Sunday.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u4_backyard",
+  "word": "backyard",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˌbækˈjɑːd",
+  "meaning_vi": "sân sau",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-4",
+  "topic_en": "Unit 4: My neighbourhood",
+  "image": "",
+  "audio": "",
+  "example": "We grow vegetables and flowers in our backyard.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u4_bakery",
+  "word": "bakery",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈbeɪkəri",
+  "meaning_vi": "tiệm bánh mì",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-4",
+  "topic_en": "Unit 4: My neighbourhood",
+  "image": "",
+  "audio": "",
+  "example": "Fresh bread from the corner bakery smells delicious.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u4_barber_s",
+  "word": "barber's",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈbɑːbəz",
+  "meaning_vi": "tiệm cắt tóc nam",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-4",
+  "topic_en": "Unit 4: My neighbourhood",
+  "image": "",
+  "audio": "",
+  "example": "My dad goes to the barber's once a month.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u4_beauty_salon",
+  "word": "beauty salon",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈbjuːti ˌsælɒn",
+  "meaning_vi": "tiệm làm đẹp",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-4",
+  "topic_en": "Unit 4: My neighbourhood",
+  "image": "",
+  "audio": "",
+  "example": "My aunt works at a beauty salon near the market.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u4_boring",
+  "word": "boring",
+  "note": "",
+  "pos": "adj",
+  "ipa": "ˈbɔːrɪŋ",
+  "meaning_vi": "nhàm chán",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-4",
+  "topic_en": "Unit 4: My neighbourhood",
+  "image": "",
+  "audio": "",
+  "example": "Life in this quiet village is never boring to me.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u4_bus_stop",
+  "word": "bus stop",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈbʌs stɒp",
+  "meaning_vi": "trạm xe buýt",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-4",
+  "topic_en": "Unit 4: My neighbourhood",
+  "image": "media/img/movers/cam_mv_places_directions_bus_stop.webp",
+  "audio": "",
+  "example": "Wait for me at the bus stop opposite the park.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u4_square",
+  "word": "square",
+  "note": "",
+  "pos": "n",
+  "ipa": "skweə(r)",
+  "meaning_vi": "quảng trường",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-4",
+  "topic_en": "Unit 4: My neighbourhood",
+  "image": "media/img/movers/cam_mv_places_directions_square.webp",
+  "audio": "",
+  "example": "Many people walk around the central square in the evening.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u4_cathedral",
+  "word": "cathedral",
+  "note": "",
+  "pos": "n",
+  "ipa": "kəˈθiːdrəl",
+  "meaning_vi": "nhà thờ lớn",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-4",
+  "topic_en": "Unit 4: My neighbourhood",
+  "image": "",
+  "audio": "",
+  "example": "Tourists take photos in front of the old cathedral.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u4_railway_station",
+  "word": "railway station",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈreɪlweɪ ˌsteɪʃn",
+  "meaning_vi": "ga tàu hỏa",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-4",
+  "topic_en": "Unit 4: My neighbourhood",
+  "image": "",
+  "audio": "",
+  "example": "Go straight ahead to reach the railway station.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u4_temple",
+  "word": "temple",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈtempl",
+  "meaning_vi": "ngôi đền",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-4",
+  "topic_en": "Unit 4: My neighbourhood",
+  "image": "",
+  "audio": "",
+  "example": "There is an ancient temple beside the river.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u4_memorial",
+  "word": "memorial",
+  "note": "",
+  "pos": "n",
+  "ipa": "məˈmɔːriəl",
+  "meaning_vi": "đài tưởng niệm",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-4",
+  "topic_en": "Unit 4: My neighbourhood",
+  "image": "",
+  "audio": "",
+  "example": "Students laid flowers at the war memorial yesterday.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u4_palace",
+  "word": "palace",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈpælɪs",
+  "meaning_vi": "cung điện",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-4",
+  "topic_en": "Unit 4: My neighbourhood",
+  "image": "",
+  "audio": "",
+  "example": "We visited the royal palace in Hue last summer.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u4_statue",
+  "word": "statue",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈstætʃuː",
+  "meaning_vi": "bức tượng",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-4",
+  "topic_en": "Unit 4: My neighbourhood",
+  "image": "",
+  "audio": "",
+  "example": "A tall stone statue stands in the middle of the park.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u4_suburb",
+  "word": "suburb",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈsʌbɜːb",
+  "meaning_vi": "vùng ngoại ô",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-4",
+  "topic_en": "Unit 4: My neighbourhood",
+  "image": "",
+  "audio": "",
+  "example": "Khang lives in a green suburb outside the city.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u4_turning",
+  "word": "turning",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈtɜːnɪŋ",
+  "meaning_vi": "chỗ rẽ, ngã rẽ",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-4",
+  "topic_en": "Unit 4: My neighbourhood",
+  "image": "",
+  "audio": "",
+  "example": "Take the second turning on the left.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u4_crowded",
+  "word": "crowded",
+  "note": "",
+  "pos": "adj",
+  "ipa": "ˈkraʊdɪd",
+  "meaning_vi": "đông đúc",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-4",
+  "topic_en": "Unit 4: My neighbourhood",
+  "image": "",
+  "audio": "",
+  "example": "The streets are very crowded during rush hour.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u4_noisy",
+  "word": "noisy",
+  "note": "",
+  "pos": "adj",
+  "ipa": "ˈnɔɪzi",
+  "meaning_vi": "ồn ào",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-4",
+  "topic_en": "Unit 4: My neighbourhood",
+  "image": "",
+  "audio": "",
+  "example": "Living near a big road is quite noisy.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u4_quiet",
+  "word": "quiet",
+  "note": "",
+  "pos": "adj",
+  "ipa": "ˈkwaɪət",
+  "meaning_vi": "yên tĩnh",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-4",
+  "topic_en": "Unit 4: My neighbourhood",
+  "image": "",
+  "audio": "",
+  "example": "The library is a quiet place for reading.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u4_peaceful",
+  "word": "peaceful",
+  "note": "",
+  "pos": "adj",
+  "ipa": "ˈpiːsfl",
+  "meaning_vi": "thanh bình, yên bình",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-4",
+  "topic_en": "Unit 4: My neighbourhood",
+  "image": "",
+  "audio": "",
+  "example": "Early morning in the countryside feels very peaceful.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u4_modern",
+  "word": "modern",
+  "note": "",
+  "pos": "adj",
+  "ipa": "ˈmɒdn",
+  "meaning_vi": "hiện đại",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-4",
+  "topic_en": "Unit 4: My neighbourhood",
+  "image": "",
+  "audio": "",
+  "example": "Our neighbourhood has a modern shopping centre.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u4_historic",
+  "word": "historic",
+  "note": "",
+  "pos": "adj",
+  "ipa": "hɪˈstɒrɪk",
+  "meaning_vi": "cổ kính, có giá trị lịch sử",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-4",
+  "topic_en": "Unit 4: My neighbourhood",
+  "image": "",
+  "audio": "",
+  "example": "Hoi An is famous for its historic houses.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u4_convenient",
+  "word": "convenient",
+  "note": "",
+  "pos": "adj",
+  "ipa": "kənˈviːniənt",
+  "meaning_vi": "thuận tiện, tiện lợi",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-4",
+  "topic_en": "Unit 4: My neighbourhood",
+  "image": "",
+  "audio": "",
+  "example": "This area is convenient because shops are nearby.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u4_polluted",
+  "word": "polluted",
+  "note": "",
+  "pos": "adj",
+  "ipa": "pəˈluːtɪd",
+  "meaning_vi": "bị ô nhiễm",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-4",
+  "topic_en": "Unit 4: My neighbourhood",
+  "image": "",
+  "audio": "",
+  "example": "The air in big cities is sometimes polluted.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u4_narrow",
+  "word": "narrow",
+  "note": "",
+  "pos": "adj",
+  "ipa": "ˈnærəʊ",
+  "meaning_vi": "chật hẹp, nhỏ hẹp",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-4",
+  "topic_en": "Unit 4: My neighbourhood",
+  "image": "",
+  "audio": "",
+  "example": "Cars cannot enter this narrow street.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u4_wide",
+  "word": "wide",
+  "note": "",
+  "pos": "adj",
+  "ipa": "waɪd",
+  "meaning_vi": "rộng rãi",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-4",
+  "topic_en": "Unit 4: My neighbourhood",
+  "image": "",
+  "audio": "",
+  "example": "The new avenue in front of my school is very wide.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u4_exciting",
+  "word": "exciting",
+  "note": "",
+  "pos": "adj",
+  "ipa": "ɪkˈsaɪtɪŋ",
+  "meaning_vi": "thú vị, sôi động",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-4",
+  "topic_en": "Unit 4: My neighbourhood",
+  "image": "",
+  "audio": "",
+  "example": "City life is exciting with many cinemas and parks.",
+  "trang_thai": "dung"
+ }
+]

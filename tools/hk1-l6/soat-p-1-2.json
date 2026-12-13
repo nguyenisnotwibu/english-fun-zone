@@ -1,0 +1,29 @@
+[
+ {
+  "i": 13,
+  "van_de": "Lời giải thích sai: /əʊ/ là nguyên âm đôi, không phải nguyên âm yếu. Đáp án và IPA vẫn đúng.",
+  "sua": {
+   "giai_thich": "\"borrow\" /ˈbɒrəʊ/ nhấn trọng âm ở âm tiết thứ 1. Đây là động từ hai âm tiết ngoại lệ, cần học thuộc. Ba động từ còn lại đều nhấn âm 2 theo quy tắc chung của động từ hai âm tiết: explain /ɪkˈspleɪn/, arrive /əˈraɪv/, collect /kəˈlekt/."
+  }
+ },
+ {
+  "i": 55,
+  "van_de": "Giải thích chưa chính xác: /əʊ/ là nguyên âm đôi, không phải âm yếu. Phiên âm Anh–Anh thông dụng của \"direct\" là /daɪˈrekt/ hoặc /dɪˈrekt/.",
+  "sua": {
+   "giai_thich": "\"follow\" /ˈfɒləʊ/ là động từ hai âm tiết tận cùng bằng \"-ow\" /əʊ/ (giống borrow, narrow) nên nhấn âm 1. Ba từ còn lại đều nhấn trọng âm ở âm 2: pollute /pəˈluːt/, direct /daɪˈrekt/, protect /prəˈtekt/."
+  }
+ },
+ {
+  "i": 57,
+  "van_de": "Từ \"plaster\" vượt trình độ lớp 6, nên thay bằng \"sister\" (chữ \"t\" vẫn phát âm là /t/).",
+  "sua": {
+   "lua_chon": [
+    "moun<u>t</u>ain",
+    "lis<u>t</u>en",
+    "wa<u>t</u>er",
+    "sis<u>t</u>er"
+   ],
+   "giai_thich": "Trong cụm \"-sten\", chữ \"t\" là âm câm nên \"listen\" phát âm là /ˈlɪsn/. Ba từ còn lại đều có chữ \"t\" phát âm là /t/: mountain /ˈmaʊntən/, water /ˈwɔːtə(r)/, sister /ˈsɪstə(r)/."
+  }
+ }
+]

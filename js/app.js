@@ -152,6 +152,7 @@ function go(s){
   document.querySelectorAll('section').forEach(x=>x.classList.remove('show'));
   $('sec-'+s).classList.add('show');
   const hk=$('miHK1');if(hk)hk.style.display=grade===11?'':'none';
+  const h6=$('miHK1L6');if(h6)h6.style.display=grade===6?'':'none';
   const hu=$('miUnit11');if(hu)hu.style.display=grade===11?'':'none';
   document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.dataset.s===s));
   sndNav();

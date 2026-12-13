@@ -1,0 +1,478 @@
+[
+ {
+  "id": "g6_u2_town_house",
+  "word": "town house",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈtaʊn haʊs",
+  "meaning_vi": "nhà phố",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-2",
+  "topic_en": "Unit 2: My house",
+  "image": "",
+  "audio": "",
+  "example": "My family lives in a tall town house in Hanoi.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u2_country_house",
+  "word": "country house",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈkʌntri haʊs",
+  "meaning_vi": "nhà ở vùng quê",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-2",
+  "topic_en": "Unit 2: My house",
+  "image": "",
+  "audio": "",
+  "example": "My grandparents have a quiet country house with a big garden.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u2_flat",
+  "word": "flat",
+  "note": "",
+  "pos": "n",
+  "ipa": "flæt",
+  "meaning_vi": "căn hộ",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-2",
+  "topic_en": "Unit 2: My house",
+  "image": "media/img/starters/cam_st_home_flat.webp",
+  "audio": "",
+  "example": "Aunt Mai lives in a modern flat on the fifth floor.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u2_villa",
+  "word": "villa",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈvɪlə",
+  "meaning_vi": "biệt thự",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-2",
+  "topic_en": "Unit 2: My house",
+  "image": "",
+  "audio": "",
+  "example": "There is a swimming pool behind that white villa.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u2_stilt_house",
+  "word": "stilt house",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈstɪlt haʊs",
+  "meaning_vi": "nhà sàn",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-2",
+  "topic_en": "Unit 2: My house",
+  "image": "",
+  "audio": "",
+  "example": "We stayed in a wooden stilt house in Hoa Binh.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u2_cottage",
+  "word": "cottage",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈkɒtɪdʒ",
+  "meaning_vi": "nhà nhỏ ở quê",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-2",
+  "topic_en": "Unit 2: My house",
+  "image": "",
+  "audio": "",
+  "example": "A small cottage stands next to the green field.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u2_kitchen",
+  "word": "kitchen",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈkɪtʃɪn",
+  "meaning_vi": "nhà bếp",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-2",
+  "topic_en": "Unit 2: My house",
+  "image": "media/img/starters/cam_st_home_kitchen.webp",
+  "audio": "",
+  "example": "My dad is cooking dinner in the kitchen.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u2_bathroom",
+  "word": "bathroom",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈbɑːθruːm",
+  "meaning_vi": "phòng tắm",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-2",
+  "topic_en": "Unit 2: My house",
+  "image": "media/img/starters/cam_st_home_bathroom.webp",
+  "audio": "",
+  "example": "Wash your hands in the bathroom before meals.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u2_hall",
+  "word": "hall",
+  "note": "",
+  "pos": "n",
+  "ipa": "hɔːl",
+  "meaning_vi": "sảnh, hành lang",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-2",
+  "topic_en": "Unit 2: My house",
+  "image": "media/img/starters/cam_st_home_hall.webp",
+  "audio": "",
+  "example": "Leave your wet umbrella in the hall.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u2_living_room",
+  "word": "living room",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈlɪvɪŋ ruːm",
+  "meaning_vi": "phòng khách",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-2",
+  "topic_en": "Unit 2: My house",
+  "image": "media/img/starters/cam_st_home_living_room.webp",
+  "audio": "",
+  "example": "Our family watches television together in the living room.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u2_bedroom",
+  "word": "bedroom",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈbedruːm",
+  "meaning_vi": "phòng ngủ",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-2",
+  "topic_en": "Unit 2: My house",
+  "image": "media/img/starters/cam_st_home_bedroom.webp",
+  "audio": "",
+  "example": "My bedroom has a big window near the desk.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u2_dining_room",
+  "word": "dining room",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈdaɪnɪŋ ruːm",
+  "meaning_vi": "phòng ăn",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-2",
+  "topic_en": "Unit 2: My house",
+  "image": "media/img/starters/cam_st_home_dining_room.webp",
+  "audio": "",
+  "example": "There are six chairs in our dining room.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u2_furniture",
+  "word": "furniture",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈfɜːnɪtʃə(r)",
+  "meaning_vi": "đồ nội thất",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-2",
+  "topic_en": "Unit 2: My house",
+  "image": "",
+  "audio": "",
+  "example": "My parents bought some new wooden furniture yesterday.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u2_chest_of_drawers",
+  "word": "chest of drawers",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˌtʃest əv ˈdrɔːz",
+  "meaning_vi": "tủ có ngăn kéo",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-2",
+  "topic_en": "Unit 2: My house",
+  "image": "",
+  "audio": "",
+  "example": "Put your socks in the chest of drawers.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u2_wardrobe",
+  "word": "wardrobe",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈwɔːdrəʊb",
+  "meaning_vi": "tủ quần áo",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-2",
+  "topic_en": "Unit 2: My house",
+  "image": "",
+  "audio": "",
+  "example": "My school uniform hangs inside the wardrobe.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u2_sink",
+  "word": "sink",
+  "note": "",
+  "pos": "n",
+  "ipa": "sɪŋk",
+  "meaning_vi": "bồn rửa",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-2",
+  "topic_en": "Unit 2: My house",
+  "image": "",
+  "audio": "",
+  "example": "Please put the dirty bowls in the sink.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u2_fridge",
+  "word": "fridge",
+  "note": "",
+  "pos": "n",
+  "ipa": "frɪdʒ",
+  "meaning_vi": "tủ lạnh",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-2",
+  "topic_en": "Unit 2: My house",
+  "image": "media/img/flyers/cam_fl_home_fridge.webp",
+  "audio": "",
+  "example": "There is cold milk and fresh fruit in the fridge.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u2_dishwasher",
+  "word": "dishwasher",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈdɪʃwɒʃə(r)",
+  "meaning_vi": "máy rửa bát",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-2",
+  "topic_en": "Unit 2: My house",
+  "image": "",
+  "audio": "",
+  "example": "A dishwasher saves a lot of time after family meals.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u2_cooker",
+  "word": "cooker",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈkʊkə(r)",
+  "meaning_vi": "bếp nấu (bếp điện, bếp ga)",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-2",
+  "topic_en": "Unit 2: My house",
+  "image": "media/img/flyers/cam_fl_home_cooker.webp",
+  "audio": "",
+  "example": "Be careful because the electric cooker is very hot.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u2_cupboard",
+  "word": "cupboard",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈkʌbəd",
+  "meaning_vi": "tủ chén bát",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-2",
+  "topic_en": "Unit 2: My house",
+  "image": "media/img/starters/cam_st_home_cupboard.webp",
+  "audio": "",
+  "example": "Clean plates and glasses are in the kitchen cupboard.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u2_microwave",
+  "word": "microwave",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈmaɪkrəweɪv",
+  "meaning_vi": "lò vi sóng",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-2",
+  "topic_en": "Unit 2: My house",
+  "image": "",
+  "audio": "",
+  "example": "You can warm the soup in the microwave.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u2_air_conditioner",
+  "word": "air conditioner",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈeə kəndɪʃənə(r)",
+  "meaning_vi": "máy điều hòa",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-2",
+  "topic_en": "Unit 2: My house",
+  "image": "",
+  "audio": "",
+  "example": "Turn on the air conditioner on hot summer days.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u2_ceiling_fan",
+  "word": "ceiling fan",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈsiːlɪŋ fæn",
+  "meaning_vi": "quạt trần",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-2",
+  "topic_en": "Unit 2: My house",
+  "image": "",
+  "audio": "",
+  "example": "There is a large ceiling fan above the table.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u2_washing_machine",
+  "word": "washing machine",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈwɒʃɪŋ məʃiːn",
+  "meaning_vi": "máy giặt",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-2",
+  "topic_en": "Unit 2: My house",
+  "image": "",
+  "audio": "",
+  "example": "Put your dirty clothes into the washing machine.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u2_lamp",
+  "word": "lamp",
+  "note": "",
+  "pos": "n",
+  "ipa": "læmp",
+  "meaning_vi": "cái đèn",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-2",
+  "topic_en": "Unit 2: My house",
+  "image": "media/img/starters/cam_st_home_lamp.webp",
+  "audio": "",
+  "example": "There is a reading lamp next to my bed.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u2_sofa",
+  "word": "sofa",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈsəʊfə",
+  "meaning_vi": "ghế sô-pha",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-2",
+  "topic_en": "Unit 2: My house",
+  "image": "media/img/starters/cam_st_home_sofa.webp",
+  "audio": "",
+  "example": "The cat is sleeping on the soft sofa.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u2_bookshelf",
+  "word": "bookshelf",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈbʊkʃelf",
+  "meaning_vi": "giá sách",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-2",
+  "topic_en": "Unit 2: My house",
+  "image": "",
+  "audio": "",
+  "example": "My comic books are on the top bookshelf.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u2_shower",
+  "word": "shower",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈʃaʊə(r)",
+  "meaning_vi": "vòi hoa sen",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-2",
+  "topic_en": "Unit 2: My house",
+  "image": "media/img/movers/cam_mv_home_shower.webp",
+  "audio": "",
+  "example": "Our bathroom has a clean glass shower.",
+  "trang_thai": "dung"
+ }
+]

@@ -1,0 +1,4 @@
+TASK: for EACH unit 1-6 write:
+(a) 12 items "tu-vung-ngu-phap": multiple choice A-D, sentence with one gap "___"; about half test the unit's grammar, half its vocabulary/collocations. Object: {"unit":1,"dang":"tu-vung-ngu-phap","de":"My brother usually ___ his homework after dinner.","lua_chon":["do","does","is doing","doing"],"dap_an":1,"giai_thich":"..."}
+(b) 6 items "tim-loi-sai": a sentence with 4 underlined parts A-D, exactly one is wrong (a typical grade-6 error on that unit's grammar). Write the sentence in "de" with the 4 parts marked as [A]part[/A] ... e.g. "She [A]don't[/A] [B]go[/B] to school [C]on[/C] [D]Sundays[/D]." ; lua_chon = the 4 part texts in order; dap_an = index of the wrong part; add "sua":"doesn't". Object: {"unit":1,"dang":"tim-loi-sai","de":"...","lua_chon":["don't","go","on","Sundays"],"dap_an":0,"sua":"doesn't","giai_thich":"..."}
+Total 108 objects.

@@ -1,0 +1,478 @@
+[
+ {
+  "id": "g6_u6_apricot_blossom",
+  "word": "apricot blossom",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈeɪprɪkɒt ˌblɒsəm",
+  "meaning_vi": "hoa mai",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-6",
+  "topic_en": "Unit 6: Our Tet holiday",
+  "image": "",
+  "audio": "",
+  "example": "Yellow apricot blossom is popular in southern Viet Nam at Tet.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u6_calendar",
+  "word": "calendar",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈkælɪndə(r)",
+  "meaning_vi": "lịch",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-6",
+  "topic_en": "Unit 6: Our Tet holiday",
+  "image": "media/img/flyers/cam_fl_time_calendar.webp",
+  "audio": "",
+  "example": "My dad hangs a new calendar on the living room wall.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u6_dragon_dance",
+  "word": "dragon dance",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈdræɡən dɑːns",
+  "meaning_vi": "múa rồng",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-6",
+  "topic_en": "Unit 6: Our Tet holiday",
+  "image": "",
+  "audio": "",
+  "example": "Children cheer loudly when watching the dragon dance.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u6_dress_up",
+  "word": "dress up",
+  "note": "",
+  "pos": "phr",
+  "ipa": "dres ʌp",
+  "meaning_vi": "ăn diện, mặc đẹp",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-6",
+  "topic_en": "Unit 6: Our Tet holiday",
+  "image": "",
+  "audio": "",
+  "example": "Children love to dress up in new clothes at Tet.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u6_go_to_pagodas_to_pray_for",
+  "word": "go to pagodas to pray for",
+  "note": "",
+  "pos": "phr",
+  "ipa": "ɡəʊ tə pəˈɡəʊdəz tə preɪ fɔː(r)",
+  "meaning_vi": "đi chùa cầu nguyện cho",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-6",
+  "topic_en": "Unit 6: Our Tet holiday",
+  "image": "",
+  "audio": "",
+  "example": "At Tet, many families go to pagodas to pray for good health.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u6_wish",
+  "word": "wish",
+  "note": "",
+  "pos": "v",
+  "ipa": "wɪʃ",
+  "meaning_vi": "chúc, ước",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-6",
+  "topic_en": "Unit 6: Our Tet holiday",
+  "image": "",
+  "audio": "",
+  "example": "We wish our grandparents health and happiness at Tet.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u6_peach_blossom",
+  "word": "peach blossom",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈpiːtʃ ˌblɒsəm",
+  "meaning_vi": "hoa đào",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-6",
+  "topic_en": "Unit 6: Our Tet holiday",
+  "image": "",
+  "audio": "",
+  "example": "People in northern Viet Nam buy pink peach blossom for Tet.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u6_kumquat_tree",
+  "word": "kumquat tree",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈkʌmkwɒt triː",
+  "meaning_vi": "cây quất",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-6",
+  "topic_en": "Unit 6: Our Tet holiday",
+  "image": "",
+  "audio": "",
+  "example": "There is a lovely kumquat tree in our front yard.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u6_lucky_money",
+  "word": "lucky money",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˌlʌki ˈmʌni",
+  "meaning_vi": "tiền lì xì",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-6",
+  "topic_en": "Unit 6: Our Tet holiday",
+  "image": "",
+  "audio": "",
+  "example": "Children are happy to get lucky money from adults.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u6_red_envelope",
+  "word": "red envelope",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˌred ˈenvələʊp",
+  "meaning_vi": "phong bao lì xì",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-6",
+  "topic_en": "Unit 6: Our Tet holiday",
+  "image": "",
+  "audio": "",
+  "example": "Grandma puts new coins inside a bright red envelope.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u6_fireworks",
+  "word": "fireworks",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈfaɪəwɜːks",
+  "meaning_vi": "pháo hoa",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-6",
+  "topic_en": "Unit 6: Our Tet holiday",
+  "image": "",
+  "audio": "",
+  "example": "We watch colourful fireworks on New Year's Eve.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u6_special_food",
+  "word": "special food",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˌspeʃl ˈfuːd",
+  "meaning_vi": "món ăn đặc biệt",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-6",
+  "topic_en": "Unit 6: Our Tet holiday",
+  "image": "",
+  "audio": "",
+  "example": "My mother cooks a lot of special food for Tet.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u6_sweets",
+  "word": "sweets",
+  "note": "",
+  "pos": "n",
+  "ipa": "swiːts",
+  "meaning_vi": "bánh kẹo, đồ ngọt",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-6",
+  "topic_en": "Unit 6: Our Tet holiday",
+  "image": "",
+  "audio": "",
+  "example": "You should not eat too many sweets during the holiday.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u6_relative",
+  "word": "relative",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈrelətɪv",
+  "meaning_vi": "họ hàng, người thân",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-6",
+  "topic_en": "Unit 6: Our Tet holiday",
+  "image": "",
+  "audio": "",
+  "example": "Every relative smiles and gives us warm greetings.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u6_family_gathering",
+  "word": "family gathering",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˌfæməli ˈɡæðərɪŋ",
+  "meaning_vi": "buổi sum họp gia đình",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-6",
+  "topic_en": "Unit 6: Our Tet holiday",
+  "image": "",
+  "audio": "",
+  "example": "Tet is a wonderful time for a warm family gathering.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u6_first_footer",
+  "word": "first-footer",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˌfɜːst ˈfʊtə(r)",
+  "meaning_vi": "người xông đất",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-6",
+  "topic_en": "Unit 6: Our Tet holiday",
+  "image": "",
+  "audio": "",
+  "example": "My uncle is our first-footer on New Year's Day.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u6_custom",
+  "word": "custom",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈkʌstəm",
+  "meaning_vi": "phong tục",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-6",
+  "topic_en": "Unit 6: Our Tet holiday",
+  "image": "",
+  "audio": "",
+  "example": "Giving lucky money to children is a traditional custom.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u6_tradition",
+  "word": "tradition",
+  "note": "",
+  "pos": "n",
+  "ipa": "trəˈdɪʃn",
+  "meaning_vi": "truyền thống",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-6",
+  "topic_en": "Unit 6: Our Tet holiday",
+  "image": "",
+  "audio": "",
+  "example": "Making rice cakes before Tet is a long family tradition.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u6_luck",
+  "word": "luck",
+  "note": "",
+  "pos": "n",
+  "ipa": "lʌk",
+  "meaning_vi": "sự may mắn",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-6",
+  "topic_en": "Unit 6: Our Tet holiday",
+  "image": "",
+  "audio": "",
+  "example": "Red colour brings good luck in the new year.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u6_celebrate",
+  "word": "celebrate",
+  "note": "",
+  "pos": "v",
+  "ipa": "ˈselɪbreɪt",
+  "meaning_vi": "tổ chức, ăn mừng",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-6",
+  "topic_en": "Unit 6: Our Tet holiday",
+  "image": "",
+  "audio": "",
+  "example": "Vietnamese people celebrate Tet in late January or early February.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u6_decorate",
+  "word": "decorate",
+  "note": "",
+  "pos": "v",
+  "ipa": "ˈdekəreɪt",
+  "meaning_vi": "trang trí",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-6",
+  "topic_en": "Unit 6: Our Tet holiday",
+  "image": "",
+  "audio": "",
+  "example": "We decorate our living room with fresh flowers.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u6_prepare",
+  "word": "prepare",
+  "note": "",
+  "pos": "v",
+  "ipa": "prɪˈpeə(r)",
+  "meaning_vi": "chuẩn bị",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-6",
+  "topic_en": "Unit 6: Our Tet holiday",
+  "image": "",
+  "audio": "",
+  "example": "Everyone is busy helping to prepare for Tet.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u6_behave",
+  "word": "behave",
+  "note": "",
+  "pos": "v",
+  "ipa": "bɪˈheɪv",
+  "meaning_vi": "cư xử",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-6",
+  "topic_en": "Unit 6: Our Tet holiday",
+  "image": "",
+  "audio": "",
+  "example": "Children should behave well when visiting older people.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u6_break",
+  "word": "break",
+  "note": "",
+  "pos": "v",
+  "ipa": "breɪk",
+  "meaning_vi": "làm vỡ",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-6",
+  "topic_en": "Unit 6: Our Tet holiday",
+  "image": "media/img/movers/cam_mv_places_directions_break.webp",
+  "audio": "",
+  "example": "You should not break bowls or plates at Tet.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u6_cheer",
+  "word": "cheer",
+  "note": "",
+  "pos": "v",
+  "ipa": "tʃɪə(r)",
+  "meaning_vi": "reo hò, cổ vũ",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-6",
+  "topic_en": "Unit 6: Our Tet holiday",
+  "image": "",
+  "audio": "",
+  "example": "People cheer happily when the clock strikes midnight.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u6_do_the_shopping",
+  "word": "do the shopping",
+  "note": "",
+  "pos": "phr",
+  "ipa": "duː ðə ˈʃɒpɪŋ",
+  "meaning_vi": "đi mua sắm",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-6",
+  "topic_en": "Unit 6: Our Tet holiday",
+  "image": "",
+  "audio": "",
+  "example": "I help my mum do the shopping at the flower market.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u6_clean_the_house",
+  "word": "clean the house",
+  "note": "",
+  "pos": "phr",
+  "ipa": "kliːn ðə haʊs",
+  "meaning_vi": "dọn dẹp nhà cửa",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-6",
+  "topic_en": "Unit 6: Our Tet holiday",
+  "image": "",
+  "audio": "",
+  "example": "All family members clean the house together before Tet.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u6_plant_trees",
+  "word": "plant trees",
+  "note": "",
+  "pos": "phr",
+  "ipa": "plɑːnt triːz",
+  "meaning_vi": "trồng cây",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-6",
+  "topic_en": "Unit 6: Our Tet holiday",
+  "image": "",
+  "audio": "",
+  "example": "Students often plant trees at school in spring.",
+  "trang_thai": "dung"
+ }
+]

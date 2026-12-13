@@ -1,0 +1,478 @@
+[
+ {
+  "id": "g6_u3_cheek",
+  "word": "cheek",
+  "note": "",
+  "pos": "n",
+  "ipa": "tʃiːk",
+  "meaning_vi": "má",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-3",
+  "topic_en": "Unit 3: My friends",
+  "image": "",
+  "audio": "",
+  "example": "The little baby has a soft pink cheek.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u3_shoulder",
+  "word": "shoulder",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈʃəʊldə(r)",
+  "meaning_vi": "vai",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-3",
+  "topic_en": "Unit 3: My friends",
+  "image": "media/img/movers/cam_mv_body_face_shoulder.webp",
+  "audio": "",
+  "example": "He carries his guitar bag on one shoulder.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u3_arm",
+  "word": "arm",
+  "note": "",
+  "pos": "n",
+  "ipa": "ɑːm",
+  "meaning_vi": "cánh tay",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-3",
+  "topic_en": "Unit 3: My friends",
+  "image": "media/img/starters/cam_st_body_face_arm.webp",
+  "audio": "",
+  "example": "He hurt his left arm during the basketball game.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u3_elbow",
+  "word": "elbow",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈelbəʊ",
+  "meaning_vi": "khuỷu tay",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-3",
+  "topic_en": "Unit 3: My friends",
+  "image": "media/img/flyers/cam_fl_body_face_elbow.webp",
+  "audio": "",
+  "example": "Please do not put your elbow on the dinner table.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u3_finger",
+  "word": "finger",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈfɪŋɡə(r)",
+  "meaning_vi": "ngón tay",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-3",
+  "topic_en": "Unit 3: My friends",
+  "image": "media/img/flyers/cam_fl_body_face_finger.webp",
+  "audio": "",
+  "example": "She wears a cute silver ring on her finger.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u3_knee",
+  "word": "knee",
+  "note": "",
+  "pos": "n",
+  "ipa": "niː",
+  "meaning_vi": "đầu gối",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-3",
+  "topic_en": "Unit 3: My friends",
+  "image": "media/img/flyers/cam_fl_body_face_knee.webp",
+  "audio": "",
+  "example": "Tom fell and hurt his knee in the playground.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u3_neck",
+  "word": "neck",
+  "note": "",
+  "pos": "n",
+  "ipa": "nek",
+  "meaning_vi": "cổ",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-3",
+  "topic_en": "Unit 3: My friends",
+  "image": "media/img/movers/cam_mv_body_face_neck.webp",
+  "audio": "",
+  "example": "She wears a warm scarf around her neck in winter.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u3_appearance",
+  "word": "appearance",
+  "note": "",
+  "pos": "n",
+  "ipa": "əˈpɪərəns",
+  "meaning_vi": "ngoại hình",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-3",
+  "topic_en": "Unit 3: My friends",
+  "image": "",
+  "audio": "",
+  "example": "The twins have a very similar appearance.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u3_blonde",
+  "word": "blonde",
+  "note": "",
+  "pos": "adj",
+  "ipa": "blɒnd",
+  "meaning_vi": "(tóc) vàng hoe",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-3",
+  "topic_en": "Unit 3: My friends",
+  "image": "",
+  "audio": "",
+  "example": "My penfriend Mary has long blonde hair.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u3_curly",
+  "word": "curly",
+  "note": "",
+  "pos": "adj",
+  "ipa": "ˈkɜːli",
+  "meaning_vi": "(tóc) xoăn",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-3",
+  "topic_en": "Unit 3: My friends",
+  "image": "media/img/movers/cam_mv_body_face_curly.webp",
+  "audio": "",
+  "example": "That boy with short curly hair is my cousin.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u3_straight",
+  "word": "straight",
+  "note": "",
+  "pos": "adj",
+  "ipa": "streɪt",
+  "meaning_vi": "(tóc) thẳng",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-3",
+  "topic_en": "Unit 3: My friends",
+  "image": "media/img/movers/cam_mv_places_directions_straight.webp",
+  "audio": "",
+  "example": "Lan has long straight black hair.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u3_chubby",
+  "word": "chubby",
+  "note": "",
+  "pos": "adj",
+  "ipa": "ˈtʃʌbi",
+  "meaning_vi": "mũm mĩm",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-3",
+  "topic_en": "Unit 3: My friends",
+  "image": "",
+  "audio": "",
+  "example": "My baby brother looks adorable and chubby.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u3_slim",
+  "word": "slim",
+  "note": "",
+  "pos": "adj",
+  "ipa": "slɪm",
+  "meaning_vi": "mảnh mai, thon thả",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-3",
+  "topic_en": "Unit 3: My friends",
+  "image": "",
+  "audio": "",
+  "example": "Our dance teacher is tall and slim.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u3_sporty",
+  "word": "sporty",
+  "note": "",
+  "pos": "adj",
+  "ipa": "ˈspɔːti",
+  "meaning_vi": "yêu thể thao, khỏe khoắn",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-3",
+  "topic_en": "Unit 3: My friends",
+  "image": "",
+  "audio": "",
+  "example": "Phong is very sporty and plays badminton every afternoon.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u3_glasses",
+  "word": "glasses",
+  "note": "",
+  "pos": "n",
+  "ipa": "ˈɡlɑːsɪz",
+  "meaning_vi": "kính mắt",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-3",
+  "topic_en": "Unit 3: My friends",
+  "image": "media/img/starters/cam_st_clothes_glasses.webp",
+  "audio": "",
+  "example": "Minh wears glasses when he reads books.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u3_active",
+  "word": "active",
+  "note": "",
+  "pos": "adj",
+  "ipa": "ˈæktɪv",
+  "meaning_vi": "năng động",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-3",
+  "topic_en": "Unit 3: My friends",
+  "image": "",
+  "audio": "",
+  "example": "She is an active student in all school events.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u3_caring",
+  "word": "caring",
+  "note": "",
+  "pos": "adj",
+  "ipa": "ˈkeərɪŋ",
+  "meaning_vi": "chu đáo, biết quan tâm",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-3",
+  "topic_en": "Unit 3: My friends",
+  "image": "",
+  "audio": "",
+  "example": "My sister is caring and looks after me when I am sick.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u3_clever",
+  "word": "clever",
+  "note": "",
+  "pos": "adj",
+  "ipa": "ˈklevə(r)",
+  "meaning_vi": "thông minh, lanh lợi",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-3",
+  "topic_en": "Unit 3: My friends",
+  "image": "",
+  "audio": "",
+  "example": "Hoa is clever and solves difficult maths problems quickly.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u3_confident",
+  "word": "confident",
+  "note": "",
+  "pos": "adj",
+  "ipa": "ˈkɒnfɪdənt",
+  "meaning_vi": "tự tin",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-3",
+  "topic_en": "Unit 3: My friends",
+  "image": "",
+  "audio": "",
+  "example": "He feels confident when speaking English in front of the class.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u3_creative",
+  "word": "creative",
+  "note": "",
+  "pos": "adj",
+  "ipa": "kriˈeɪtɪv",
+  "meaning_vi": "sáng tạo",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-3",
+  "topic_en": "Unit 3: My friends",
+  "image": "",
+  "audio": "",
+  "example": "Vy is creative and draws wonderful comic stories.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u3_hard_working",
+  "word": "hard-working",
+  "note": "",
+  "pos": "adj",
+  "ipa": "ˌhɑːd ˈwɜːkɪŋ",
+  "meaning_vi": "chăm chỉ",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-3",
+  "topic_en": "Unit 3: My friends",
+  "image": "",
+  "audio": "",
+  "example": "A hard-working student always finishes exercises on time.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u3_funny",
+  "word": "funny",
+  "note": "",
+  "pos": "adj",
+  "ipa": "ˈfʌni",
+  "meaning_vi": "vui tính, hài hước",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-3",
+  "topic_en": "Unit 3: My friends",
+  "image": "",
+  "audio": "",
+  "example": "Nam tells great jokes because he is very funny.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u3_friendly",
+  "word": "friendly",
+  "note": "",
+  "pos": "adj",
+  "ipa": "ˈfrendli",
+  "meaning_vi": "thân thiện",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-3",
+  "topic_en": "Unit 3: My friends",
+  "image": "",
+  "audio": "",
+  "example": "Everyone likes Linh because she is friendly to new students.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u3_kind",
+  "word": "kind",
+  "note": "",
+  "pos": "adj",
+  "ipa": "kaɪnd",
+  "meaning_vi": "tốt bụng",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-3",
+  "topic_en": "Unit 3: My friends",
+  "image": "",
+  "audio": "",
+  "example": "It is kind of you to help the old lady.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u3_shy",
+  "word": "shy",
+  "note": "",
+  "pos": "adj",
+  "ipa": "ʃaɪ",
+  "meaning_vi": "nhút nhát",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-3",
+  "topic_en": "Unit 3: My friends",
+  "image": "",
+  "audio": "",
+  "example": "My little cousin is shy around strangers.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u3_helpful",
+  "word": "helpful",
+  "note": "",
+  "pos": "adj",
+  "ipa": "ˈhelpfl",
+  "meaning_vi": "hay giúp đỡ",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-3",
+  "topic_en": "Unit 3: My friends",
+  "image": "",
+  "audio": "",
+  "example": "Our class monitor is always helpful to teachers and friends.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u3_patient",
+  "word": "patient",
+  "note": "",
+  "pos": "adj",
+  "ipa": "ˈpeɪʃnt",
+  "meaning_vi": "kiên nhẫn",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-3",
+  "topic_en": "Unit 3: My friends",
+  "image": "",
+  "audio": "",
+  "example": "Our English teacher is very patient with slow learners.",
+  "trang_thai": "dung"
+ },
+ {
+  "id": "g6_u3_talkative",
+  "word": "talkative",
+  "note": "",
+  "pos": "adj",
+  "ipa": "ˈtɔːkətɪv",
+  "meaning_vi": "hay nói, hoạt ngôn",
+  "levels": [
+   "lop-6"
+  ],
+  "topic": "unit-3",
+  "topic_en": "Unit 3: My friends",
+  "image": "",
+  "audio": "",
+  "example": "My deskmate is talkative during break time.",
+  "trang_thai": "dung"
+ }
+]

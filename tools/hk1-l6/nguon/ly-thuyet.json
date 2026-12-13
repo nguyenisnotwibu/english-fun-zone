@@ -1,0 +1,156 @@
+[
+  {
+    "unit": 1, "ten": "My new school", "ten_vi": "Trường mới của em",
+    "phat_am": {
+      "tieu_de": "Âm /ɑː/ và /ʌ/",
+      "am": [
+        { "am": "/ɑː/", "ghi_chu": "Âm \"a\" dài, mở rộng miệng.", "tu": [["smart", "/smɑːt/"], ["start", "/stɑːt/"], ["ask", "/ɑːsk/"], ["art", "/ɑːt/"]] },
+        { "am": "/ʌ/", "ghi_chu": "Âm \"ă\" ngắn, hay gặp ở chữ u, o.", "tu": [["dust", "/dʌst/"], ["must", "/mʌst/"], ["come", "/kʌm/"], ["Monday", "/ˈmʌndeɪ/"]] }
+      ]
+    },
+    "tu_vung": { "nhom": "School things and activities", "vi": "Đồ dùng và hoạt động ở trường", "vi_du": "bicycle, calculator, compass, uniform, do homework, have lessons, play football, share" },
+    "ngu_phap": [
+      {
+        "ten": "Present simple", "ten_vi": "Thì hiện tại đơn",
+        "cach_dung": "Diễn tả thói quen, việc lặp lại, sự thật hiển nhiên.",
+        "cong_thuc": [
+          "Động từ to be: (+) S + am / is / are + …",
+          "(−) S + am / is / are + not + …",
+          "(?) Am / Is / Are + S + …?",
+          "Động từ thường: (+) I / You / We / They + V · He / She / It + V-s/es",
+          "(−) I / You / We / They + don't + V · He / She / It + doesn't + V",
+          "(?) Do + I / you / we / they + V? · Does + he / she / it + V?"
+        ],
+        "luu_y": "Thêm -es khi động từ tận cùng bằng o, s, x, ch, sh, z (goes, watches). Phụ âm + y → -ies (study → studies). have → has.",
+        "dau_hieu": "always, usually, often, sometimes, rarely, never, every day / week / month…",
+        "vi_du": ["I am a student.", "Are you Phong?", "He plays football.", "We don't go to school on Sunday."]
+      },
+      {
+        "ten": "Adverbs of frequency", "ten_vi": "Trạng từ chỉ tần suất",
+        "cach_dung": "always (luôn luôn), usually (thường xuyên), often (thường), sometimes (thỉnh thoảng), rarely (hiếm khi), never (không bao giờ).",
+        "cong_thuc": ["Đứng SAU động từ to be: S + be + adv + …", "Đứng TRƯỚC động từ thường: S + adv + V"],
+        "vi_du": ["They are always friendly.", "I usually walk to school."]
+      }
+    ]
+  },
+  {
+    "unit": 2, "ten": "My house", "ten_vi": "Ngôi nhà của em",
+    "phat_am": {
+      "tieu_de": "Cách đọc đuôi -s / -es: /s/, /z/, /ɪz/",
+      "am": [
+        { "am": "/s/", "ghi_chu": "Từ tận cùng bằng phụ âm vô thanh /p/, /t/, /k/, /f/, /θ/.", "tu": [["cups", "/kʌps/"], ["hats", "/hæts/"], ["cooks", "/kʊks/"], ["laughs", "/lɑːfs/"], ["maps", "/mæps/"]] },
+        { "am": "/z/", "ghi_chu": "Từ tận cùng bằng phụ âm hữu thanh (/b/, /d/, /g/, /v/, /ð/, /m/, /n/, /l/…) hoặc nguyên âm.", "tu": [["rubs", "/rʌbz/"], ["bags", "/bæɡz/"], ["deals", "/diːlz/"], ["dreams", "/driːmz/"], ["sounds", "/saʊndz/"]] },
+        { "am": "/ɪz/", "ghi_chu": "Từ tận cùng bằng /s/, /z/, /ʃ/, /tʃ/, /dʒ/ (chữ s, x, ch, sh, ge, ce).", "tu": [["buses", "/ˈbʌsɪz/"], ["boxes", "/ˈbɒksɪz/"], ["watches", "/ˈwɒtʃɪz/"], ["houses", "/ˈhaʊzɪz/"]] }
+      ]
+    },
+    "tu_vung": { "nhom": "Types of house, rooms and furniture", "vi": "Kiểu nhà, phòng và đồ đạc", "vi_du": "town house, country house, flat, kitchen, bathroom, hall, chest of drawers, wardrobe, sink" },
+    "ngu_phap": [
+      {
+        "ten": "Possessive case", "ten_vi": "Sở hữu cách",
+        "cach_dung": "Diễn tả sự sở hữu (của ai).",
+        "cong_thuc": [
+          "Danh từ số ít, danh từ không đếm được, hoặc số nhiều không tận cùng bằng s: thêm 's",
+          "Danh từ số nhiều tận cùng bằng s: chỉ thêm dấu '"
+        ],
+        "vi_du": ["Daniel's book", "the children's room", "the parents' room"]
+      },
+      {
+        "ten": "Prepositions of place", "ten_vi": "Giới từ chỉ nơi chốn",
+        "cach_dung": "in (trong), on (trên), at (tại), near (gần), next to (bên cạnh), under (bên dưới), in front of (phía trước), behind (phía sau), between … and … (ở giữa), opposite (đối diện).",
+        "cong_thuc": [],
+        "vi_du": ["The cat is under the table.", "The lamp is between the bed and the wardrobe."]
+      }
+    ]
+  },
+  {
+    "unit": 3, "ten": "My friends", "ten_vi": "Bạn bè của em",
+    "phat_am": {
+      "tieu_de": "Âm /p/ và /b/",
+      "am": [
+        { "am": "/p/", "ghi_chu": "Bật hơi, không rung cổ họng.", "tu": [["package", "/ˈpækɪdʒ/"], ["appear", "/əˈpɪə(r)/"], ["picnic", "/ˈpɪknɪk/"]] },
+        { "am": "/b/", "ghi_chu": "Như /p/ nhưng rung cổ họng.", "tu": [["baby", "/ˈbeɪbi/"], ["ball", "/bɔːl/"], ["rabbit", "/ˈræbɪt/"]] }
+      ]
+    },
+    "tu_vung": { "nhom": "Body parts, appearance and personality", "vi": "Bộ phận cơ thể, ngoại hình và tính cách", "vi_du": "cheek, shoulder, blonde, curly, chubby, sporty, active, caring, clever, confident, creative" },
+    "ngu_phap": [
+      {
+        "ten": "Present continuous", "ten_vi": "Thì hiện tại tiếp diễn",
+        "cach_dung": "Diễn tả hành động, sự việc đang xảy ra tại thời điểm nói.",
+        "cong_thuc": ["(+) S + am / is / are + V-ing", "(−) S + am / is / are + not + V-ing", "(?) Am / Is / Are + S + V-ing?"],
+        "luu_y": "Bỏ e câm rồi thêm -ing (dance → dancing). Gấp đôi phụ âm cuối khi từ một âm tiết kết thúc bằng nguyên âm + phụ âm (swim → swimming, run → running).",
+        "dau_hieu": "now, at the moment, right now, at present, Look!, Listen!…",
+        "vi_du": ["I am listening to music.", "She is dancing at the moment.", "Are they singing now?"]
+      }
+    ]
+  },
+  {
+    "unit": 4, "ten": "My neighbourhood", "ten_vi": "Khu phố của em",
+    "phat_am": {
+      "tieu_de": "Âm /ɪ/ và /iː/",
+      "am": [
+        { "am": "/ɪ/", "ghi_chu": "Âm \"i\" ngắn.", "tu": [["bin", "/bɪn/"], ["village", "/ˈvɪlɪdʒ/"], ["begin", "/bɪˈɡɪn/"]] },
+        { "am": "/iː/", "ghi_chu": "Âm \"i\" dài, kéo dài hơi.", "tu": [["scene", "/siːn/"], ["tea", "/tiː/"], ["three", "/θriː/"]] }
+      ]
+    },
+    "tu_vung": { "nhom": "Places in a neighbourhood", "vi": "Các địa điểm trong khu phố", "vi_du": "antique shop, art gallery, backyard, bakery, barber's, beauty salon, boring, bus stop" },
+    "ngu_phap": [
+      {
+        "ten": "Comparative adjectives", "ten_vi": "So sánh hơn của tính từ",
+        "cach_dung": "So sánh hai người, hai vật.",
+        "cong_thuc": ["Tính từ ngắn: S + be + adj-er + than …", "Tính từ dài: S + be + more + adj + than …"],
+        "luu_y": "Tận cùng e chỉ thêm -r (large → larger). Phụ âm + y → -ier (busy → busier). Gấp đôi phụ âm cuối (big → bigger, hot → hotter). Bất quy tắc: good → better, bad → worse.",
+        "vi_du": ["Lan is taller than Hoa.", "He is more intelligent than me."]
+      }
+    ]
+  },
+  {
+    "unit": 5, "ten": "Natural wonders of Viet Nam", "ten_vi": "Kỳ quan thiên nhiên Việt Nam",
+    "phat_am": {
+      "tieu_de": "Âm /t/ và /d/",
+      "am": [
+        { "am": "/t/", "ghi_chu": "Bật hơi, không rung cổ họng.", "tu": [["eat", "/iːt/"], ["suit", "/suːt/"], ["tea", "/tiː/"], ["tall", "/tɔːl/"]] },
+        { "am": "/d/", "ghi_chu": "Như /t/ nhưng rung cổ họng.", "tu": [["door", "/dɔː(r)/"], ["deep", "/diːp/"], ["down", "/daʊn/"]] }
+      ]
+    },
+    "tu_vung": { "nhom": "Things in nature · Travel items", "vi": "Thiên nhiên · Đồ dùng khi đi du lịch", "vi_du": "beach, cave, desert, forest… · backpack, compass, painkiller…" },
+    "ngu_phap": [
+      {
+        "ten": "Countable / Uncountable nouns", "ten_vi": "Danh từ đếm được / không đếm được",
+        "cach_dung": "Danh từ đếm được: đếm được, có số ít và số nhiều. Danh từ không đếm được: không dùng số đếm, không có dạng số nhiều.",
+        "cong_thuc": [],
+        "vi_du": ["a dog – two dogs", "a pen – two pens", "water, oil, milk…"]
+      },
+      {
+        "ten": "Must / Mustn't", "ten_vi": "Phải / Cấm, không được",
+        "cach_dung": "must: phải, cần phải. mustn't: cấm, không được.",
+        "cong_thuc": ["S + must / mustn't + V (nguyên thể)"],
+        "vi_du": ["You must bring a map.", "Tom mustn't park here."]
+      }
+    ]
+  },
+  {
+    "unit": 6, "ten": "Our Tet holiday", "ten_vi": "Ngày Tết của chúng ta",
+    "phat_am": {
+      "tieu_de": "Âm /s/ và /ʃ/",
+      "am": [
+        { "am": "/s/", "ghi_chu": "Âm \"x\" nhẹ.", "tu": [["six", "/sɪks/"], ["star", "/stɑː(r)/"], ["bus", "/bʌs/"]] },
+        { "am": "/ʃ/", "ghi_chu": "Âm \"s\" nặng, tròn môi.", "tu": [["she", "/ʃiː/"], ["shop", "/ʃɒp/"], ["sure", "/ʃʊə(r)/"], ["fish", "/fɪʃ/"]] }
+      ]
+    },
+    "tu_vung": { "nhom": "Things and activities at Tet", "vi": "Đồ vật và hoạt động ngày Tết", "vi_du": "apricot blossom, calendar, dragon dance, dress up, go to pagodas to pray for, wish" },
+    "ngu_phap": [
+      {
+        "ten": "Should / Shouldn't", "ten_vi": "Nên / Không nên",
+        "cach_dung": "Đưa ra lời khuyên.",
+        "cong_thuc": ["S + should / shouldn't + V (nguyên thể)"],
+        "vi_du": ["She should go to the doctor.", "He shouldn't smoke here."]
+      },
+      {
+        "ten": "Some / Any", "ten_vi": "Diễn tả số lượng",
+        "cach_dung": "some (vài, chút): câu khẳng định, lời yêu cầu, lời mời; trước danh từ số nhiều hoặc không đếm được. any (bất kỳ): câu phủ định, câu hỏi; trước danh từ số nhiều hoặc không đếm được.",
+        "cong_thuc": [],
+        "vi_du": ["Would you like some coffee?", "There isn't any milk in the fridge.", "Are there any apples?"]
+      }
+    ]
+  }
+]

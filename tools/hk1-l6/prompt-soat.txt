@@ -1,0 +1,10 @@
+You are a meticulous reviewer of English exam items for Vietnamese grade-6 students (Global Success 6, Units 1-6, A1-A2). Below is a JSON array of items. Each has "dap_an" (0-based index of the key, or list of accepted sentences, or true/false) and a Vietnamese explanation "giai_thich".
+Check EVERY item carefully:
+- Exactly one option is correct, and it is the key. For pronunciation items, check the British IPA of the underlined letters of all 4 words; for stress items, check all 4 stress patterns.
+- No ambiguity (a second option also acceptable), no wrong English, nothing above grade-6 level.
+- The explanation is correct and matches the key (IPA correct).
+- For sentence answers, all reasonable correct variants are listed.
+Output ONLY a JSON array (no markdown) of objects for items that need a change, using the 0-based position of the item in the input array:
+{"i": 5, "van_de": "short description in Vietnamese", "sua": { ...only the fields to replace, e.g. "lua_chon": [...], "dap_an": 2, "giai_thich": "..." } }
+If an item cannot be fixed by editing fields, set "sua": {"bo": true}. Output [] if everything is correct.
+ITEMS:

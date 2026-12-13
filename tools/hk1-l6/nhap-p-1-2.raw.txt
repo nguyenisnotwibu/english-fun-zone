@@ -1,0 +1,590 @@
+[
+  {
+    "unit": 1,
+    "dang": "phat-am-khac",
+    "lua_chon": ["st<u>u</u>dy", "s<u>u</u>bject", "r<u>u</u>bber", "<u>u</u>niform"],
+    "dap_an": 3,
+    "giai_thich": "\"uniform\" /ˈjuːnɪfɔːm/ có chữ \"u\" phát âm là /juː/. Ba từ còn lại có chữ \"u\" phát âm là /ʌ/: study /ˈstʌdi/, subject /ˈsʌbdʒɪkt/, rubber /ˈrʌbə(r)/."
+  },
+  {
+    "unit": 1,
+    "dang": "phat-am-khac",
+    "lua_chon": ["cl<u>u</u>b", "l<u>u</u>nch", "m<u>u</u>sic", "n<u>u</u>mber"],
+    "dap_an": 2,
+    "giai_thich": "\"music\" /ˈmjuːzɪk/ có chữ \"u\" phát âm là /juː/. Ba từ còn lại có chữ \"u\" đứng trong âm tiết khép nên phát âm là /ʌ/: club /klʌb/, lunch /lʌntʃ/, number /ˈnʌmbə(r)/."
+  },
+  {
+    "unit": 1,
+    "dang": "phat-am-khac",
+    "lua_chon": ["c<u>o</u>mpass", "h<u>o</u>mework", "M<u>o</u>nday", "br<u>o</u>ther"],
+    "dap_an": 1,
+    "giai_thich": "\"homework\" /ˈhəʊmwɜːk/ có chữ \"o\" (dạng o + phụ âm + e) phát âm là /əʊ/. Ba từ còn lại có chữ \"o\" phát âm là /ʌ/: compass /ˈkʌmpəs/, Monday /ˈmʌndeɪ/, brother /ˈbrʌðə(r)/."
+  },
+  {
+    "unit": 1,
+    "dang": "phat-am-khac",
+    "lua_chon": ["n<u>o</u>tebook", "m<u>o</u>nth", "m<u>o</u>ney", "c<u>o</u>lour"],
+    "dap_an": 0,
+    "giai_thich": "\"notebook\" /ˈnəʊtbʊk/ có chữ \"o\" phát âm là /əʊ/. Ba từ còn lại có chữ \"o\" phát âm là /ʌ/: month /mʌnθ/, money /ˈmʌni/, colour /ˈkʌlə(r)/."
+  },
+  {
+    "unit": 1,
+    "dang": "phat-am-khac",
+    "lua_chon": ["cl<u>a</u>ss", "m<u>a</u>ths", "f<u>a</u>st", "f<u>a</u>ther"],
+    "dap_an": 1,
+    "giai_thich": "\"maths\" /mæθs/ có chữ \"a\" phát âm là /æ/. Ba từ còn lại có chữ \"a\" phát âm là nguyên âm dài /ɑː/: class /klɑːs/, fast /fɑːst/, father /ˈfɑːðə(r)/."
+  },
+  {
+    "unit": 1,
+    "dang": "phat-am-khac",
+    "lua_chon": ["p<u>a</u>rtner", "s<u>u</u>mmer", "m<u>o</u>ther", "<u>u</u>ncle"],
+    "dap_an": 0,
+    "giai_thich": "\"partner\" /ˈpɑːtnə(r)/ có chữ \"a\" (trước \"r\") phát âm là /ɑː/. Ba từ còn lại có phần gạch chân phát âm là /ʌ/: summer /ˈsʌmə(r)/, mother /ˈmʌðə(r)/, uncle /ˈʌŋkl/."
+  },
+  {
+    "unit": 1,
+    "dang": "phat-am-khac",
+    "lua_chon": ["h<u>ea</u>rt", "c<u>a</u>rd", "s<u>u</u>n", "gl<u>a</u>ss"],
+    "dap_an": 2,
+    "giai_thich": "\"sun\" /sʌn/ có phần gạch chân phát âm là nguyên âm ngắn /ʌ/. Ba từ còn lại đều có phần gạch chân phát âm là /ɑː/: heart /hɑːt/, card /kɑːd/, glass /ɡlɑːs/."
+  },
+  {
+    "unit": 1,
+    "dang": "phat-am-khac",
+    "lua_chon": ["c<u>ou</u>sin", "f<u>u</u>n", "l<u>o</u>ve", "g<u>a</u>rden"],
+    "dap_an": 3,
+    "giai_thich": "\"garden\" /ˈɡɑːdn/ có chữ \"a\" (trước \"r\") phát âm là /ɑː/. Ba từ còn lại có phần gạch chân phát âm là /ʌ/: cousin /ˈkʌzn/, fun /fʌn/, love /lʌv/."
+  },
+  {
+    "unit": 1,
+    "dang": "trong-am",
+    "lua_chon": ["compass", "rubber", "exam", "notebook"],
+    "dap_an": 2,
+    "giai_thich": "\"exam\" /ɪɡˈzæm/ nhấn trọng âm ở âm tiết thứ 2. Ba danh từ hai âm tiết còn lại đều nhấn âm 1: compass /ˈkʌmpəs/, rubber /ˈrʌbə(r)/, notebook /ˈnəʊtbʊk/."
+  },
+  {
+    "unit": 1,
+    "dang": "trong-am",
+    "lua_chon": ["repeat", "ruler", "student", "classroom"],
+    "dap_an": 0,
+    "giai_thich": "\"repeat\" /rɪˈpiːt/ là động từ hai âm tiết nên nhấn âm 2. Ba danh từ hai âm tiết còn lại nhấn âm 1: ruler /ˈruːlə(r)/, student /ˈstjuːdnt/, classroom /ˈklɑːsruːm/."
+  },
+  {
+    "unit": 1,
+    "dang": "trong-am",
+    "lua_chon": ["lesson", "enjoy", "homework", "textbook"],
+    "dap_an": 1,
+    "giai_thich": "\"enjoy\" /ɪnˈdʒɔɪ/ là động từ hai âm tiết có âm đầu nhẹ nên nhấn âm 2. Ba danh từ còn lại nhấn âm 1: lesson /ˈlesn/, homework /ˈhəʊmwɜːk/, textbook /ˈtekstbʊk/."
+  },
+  {
+    "unit": 1,
+    "dang": "trong-am",
+    "lua_chon": ["music", "judo", "partner", "begin"],
+    "dap_an": 3,
+    "giai_thich": "\"begin\" /bɪˈɡɪn/ là động từ hai âm tiết nên nhấn âm 2. Ba danh từ còn lại nhấn âm 1: music /ˈmjuːzɪk/, judo /ˈdʒuːdəʊ/, partner /ˈpɑːtnə(r)/."
+  },
+  {
+    "unit": 1,
+    "dang": "trong-am",
+    "lua_chon": ["discuss", "study", "prepare", "complete"],
+    "dap_an": 1,
+    "giai_thich": "\"study\" /ˈstʌdi/ là động từ kết thúc bằng âm yếu /-i/ nên trọng âm rơi vào âm 1. Ba động từ hai âm tiết còn lại nhấn âm 2: discuss /dɪˈskʌs/, prepare /prɪˈpeə(r)/, complete /kəmˈpliːt/."
+  },
+  {
+    "unit": 1,
+    "dang": "trong-am",
+    "lua_chon": ["borrow", "explain", "arrive", "collect"],
+    "dap_an": 0,
+    "giai_thich": "\"borrow\" /ˈbɒrəʊ/ có âm tiết thứ hai chứa nguyên âm yếu /-əʊ/ nên nhấn âm 1. Ba động từ còn lại đều nhấn âm 2: explain /ɪkˈspleɪn/, arrive /əˈraɪv/, collect /kəˈlekt/."
+  },
+  {
+    "unit": 2,
+    "dang": "phat-am-khac",
+    "lua_chon": ["lamp<u>s</u>", "sink<u>s</u>", "toilet<u>s</u>", "room<u>s</u>"],
+    "dap_an": 3,
+    "giai_thich": "Đuôi \"-s\" sau phụ âm hữu thanh /m/ được phát âm là /z/: rooms /ruːmz/. Sau các phụ âm vô thanh /p, k, t/, đuôi \"-s\" phát âm là /s/: lamps /læmps/, sinks /sɪŋks/, toilets /ˈtɔɪləts/."
+  },
+  {
+    "unit": 2,
+    "dang": "phat-am-khac",
+    "lua_chon": ["chair<u>s</u>", "desk<u>s</u>", "sofa<u>s</u>", "villa<u>s</u>"],
+    "dap_an": 1,
+    "giai_thich": "\"desks\" /desks/ tận cùng bằng âm vô thanh /k/ trước \"-s\" nên đuôi \"-s\" phát âm là /s/. Ba từ còn lại tận cùng bằng nguyên âm trước \"-s\" nên phát âm là /z/: chairs /tʃeəz/, sofas /ˈsəʊfəz/, villas /ˈvɪləz/."
+  },
+  {
+    "unit": 2,
+    "dang": "phat-am-khac",
+    "lua_chon": ["wall<u>s</u>", "clock<u>s</u>", "chopstick<u>s</u>", "blanket<u>s</u>"],
+    "dap_an": 0,
+    "giai_thich": "\"walls\" /wɔːlz/ có âm cuối gốc là âm hữu thanh /l/ nên đuôi \"-s\" phát âm là /z/. Ba từ còn lại có âm cuối gốc vô thanh /k, t/ nên đuôi \"-s\" phát âm là /s/: clocks /klɒks/, chopsticks /ˈtʃɒpstɪks/, blankets /ˈblæŋkɪts/."
+  },
+  {
+    "unit": 2,
+    "dang": "phat-am-khac",
+    "lua_chon": ["bed<u>s</u>", "cupboard<u>s</u>", "flat<u>s</u>", "drawer<u>s</u>"],
+    "dap_an": 2,
+    "giai_thich": "\"flats\" /flæts/ tận cùng bằng âm vô thanh /t/ trước \"-s\" nên phát âm là /s/. Ba từ còn lại tận cùng bằng âm hữu thanh hoặc nguyên âm nên đuôi \"-s\" phát âm là /z/: beds /bedz/, cupboards /ˈkʌbədz/, drawers /drɔːz/."
+  },
+  {
+    "unit": 2,
+    "dang": "phat-am-khac",
+    "lua_chon": ["poster<u>s</u>", "light<u>s</u>", "pillow<u>s</u>", "window<u>s</u>"],
+    "dap_an": 1,
+    "giai_thich": "\"lights\" /laɪts/ có âm cuối gốc là /t/ (vô thanh) nên đuôi \"-s\" phát âm là /s/. Ba từ còn lại kết thúc bằng nguyên âm trước \"-s\" nên phát âm là /z/: posters /ˈpəʊstəz/, pillows /ˈpɪləʊz/, windows /ˈwɪndəʊz/."
+  },
+  {
+    "unit": 2,
+    "dang": "phat-am-khac",
+    "lua_chon": ["cooker<u>s</u>", "fork<u>s</u>", "carpet<u>s</u>", "attic<u>s</u>"],
+    "dap_an": 0,
+    "giai_thich": "\"cookers\" /ˈkʊkəz/ kết thúc bằng nguyên âm /ə/ trước \"-s\" nên đuôi \"-s\" phát âm là /z/. Ba từ còn lại kết thúc bằng âm vô thanh /k, t/ nên đuôi \"-s\" phát âm là /s/: forks /fɔːks/, carpets /ˈkɑːpɪts/, attics /ˈætɪks/."
+  },
+  {
+    "unit": 2,
+    "dang": "phat-am-khac",
+    "lua_chon": ["dish<u>es</u>", "box<u>es</u>", "plat<u>es</u>", "glass<u>es</u>"],
+    "dap_an": 2,
+    "giai_thich": "\"plates\" /pleɪts/ có từ gốc \"plate\" kết thúc bằng âm /t/ (e câm) nên đuôi số nhiều phát âm là /s/. Ba từ còn lại có từ gốc kết thúc bằng âm xuýt /ʃ, s/ nên đuôi \"-es\" phát âm là /ɪz/: dishes /ˈdɪʃɪz/, boxes /ˈbɒksɪz/, glasses /ˈɡlɑːsɪz/."
+  },
+  {
+    "unit": 2,
+    "dang": "phat-am-khac",
+    "lua_chon": ["tabl<u>es</u>", "pictur<u>es</u>", "wardrob<u>es</u>", "fridg<u>es</u>"],
+    "dap_an": 3,
+    "giai_thich": "\"fridges\" /ˈfrɪdʒɪz/ có từ gốc \"fridge\" kết thúc bằng âm /dʒ/ nên đuôi \"-es\" phát âm là /ɪz/. Ba từ còn lại có từ gốc kết thúc bằng âm hữu thanh /l, b/ hoặc nguyên âm /ə/ nên phát âm là /z/: tables /ˈteɪblz/, pictures /ˈpɪktʃəz/, wardrobes /ˈwɔːdrəʊbz/."
+  },
+  {
+    "unit": 2,
+    "dang": "trong-am",
+    "lua_chon": ["kitchen", "behind", "bedroom", "bathroom"],
+    "dap_an": 1,
+    "giai_thich": "\"behind\" /bɪˈhaɪnd/ là giới từ có tiền tố nhẹ \"be-\" nên nhấn âm 2. Ba danh từ chỉ phòng trong nhà đều nhấn âm 1: kitchen /ˈkɪtʃɪn/, bedroom /ˈbedruːm/, bathroom /ˈbɑːθruːm/."
+  },
+  {
+    "unit": 2,
+    "dang": "trong-am",
+    "lua_chon": ["sofa", "wardrobe", "cupboard", "machine"],
+    "dap_an": 3,
+    "giai_thich": "\"machine\" /məˈʃiːn/ có âm đầu chứa nguyên âm yếu /ə/ và âm hai chứa nguyên âm dài /iː/ nên nhấn âm 2. Ba danh từ đồ đạc còn lại nhấn âm 1: sofa /ˈsəʊfə/, wardrobe /ˈwɔːdrəʊb/, cupboard /ˈkʌbəd/."
+  },
+  {
+    "unit": 2,
+    "dang": "trong-am",
+    "lua_chon": ["design", "cooker", "pillow", "blanket"],
+    "dap_an": 0,
+    "giai_thich": "\"design\" /dɪˈzaɪn/ nhấn trọng âm ở âm tiết thứ 2. Ba danh từ hai âm tiết chỉ đồ dùng gia đình còn lại đều nhấn âm 1: cooker /ˈkʊkə(r)/, pillow /ˈpɪləʊ/, blanket /ˈblæŋkɪt/."
+  },
+  {
+    "unit": 2,
+    "dang": "trong-am",
+    "lua_chon": ["attic", "hotel", "villa", "cottage"],
+    "dap_an": 1,
+    "giai_thich": "\"hotel\" /həʊˈtel/ là danh từ ngoại lệ nhấn trọng âm ở âm 2. Ba danh từ hai âm tiết còn lại đều nhấn âm 1: attic /ˈætɪk/, villa /ˈvɪlə/, cottage /ˈkɒtɪdʒ/."
+  },
+  {
+    "unit": 2,
+    "dang": "trong-am",
+    "lua_chon": ["mirror", "toilet", "carpet", "shampoo"],
+    "dap_an": 3,
+    "giai_thich": "\"shampoo\" /ʃæmˈpuː/ kết thúc bằng đuôi \"-oo\" mang nguyên âm dài nên nhận trọng âm ở âm 2. Ba danh từ còn lại nhấn âm 1: mirror /ˈmɪrə(r)/, toilet /ˈtɔɪlət/, carpet /ˈkɑːpɪt/."
+  },
+  {
+    "unit": 2,
+    "dang": "trong-am",
+    "lua_chon": ["above", "between", "under", "beside"],
+    "dap_an": 2,
+    "giai_thich": "\"under\" /ˈʌndə(r)/ có âm thứ hai chứa âm yếu /ə/ nên nhấn âm 1. Ba giới từ chỉ vị trí còn lại có tiền tố nhẹ \"a-\", \"be-\" nên đều nhấn âm 2: above /əˈbʌv/, between /bɪˈtwiːn/, beside /bɪˈsaɪd/."
+  },
+  {
+    "unit": 3,
+    "dang": "phat-am-khac",
+    "lua_chon": ["<u>b</u>londe", "clim<u>b</u>", "<u>b</u>ody", "<u>b</u>oring"],
+    "dap_an": 1,
+    "giai_thich": "Chữ \"b\" đứng cuối từ sau \"m\" là âm câm nên \"climb\" phát âm là /klaɪm/. Ba từ còn lại đều phát âm rõ phụ âm /b/: blonde /blɒnd/, body /ˈbɒdi/, boring /ˈbɔːrɪŋ/."
+  },
+  {
+    "unit": 3,
+    "dang": "phat-am-khac",
+    "lua_chon": ["el<u>b</u>ow", "ro<u>b</u>ot", "com<u>b</u>", "clu<u>b</u>"],
+    "dap_an": 2,
+    "giai_thich": "\"comb\" /kəʊm/ kết thúc bằng \"-mb\" nên chữ \"b\" là âm câm. Ba từ còn lại có chữ \"b\" phát âm là /b/: elbow /ˈelbəʊ/, robot /ˈrəʊbɒt/, club /klʌb/."
+  },
+  {
+    "unit": 3,
+    "dang": "phat-am-khac",
+    "lua_chon": ["mem<u>b</u>er", "num<u>b</u>er", "ha<u>b</u>it", "thum<u>b</u>"],
+    "dap_an": 3,
+    "giai_thich": "\"thumb\" /θʌm/ có chữ \"b\" đứng cuối từ sau \"m\" nên bị câm (không giống \"mb\" đứng giữa từ). Ba từ còn lại có chữ \"b\" phát âm là /b/: member /ˈmembə(r)/, number /ˈnʌmbə(r)/, habit /ˈhæbɪt/."
+  },
+  {
+    "unit": 3,
+    "dang": "phat-am-khac",
+    "lua_chon": ["<u>b</u>rave", "plum<u>b</u>er", "com<u>b</u>", "lam<u>b</u>"],
+    "dap_an": 0,
+    "giai_thich": "\"brave\" /breɪv/ có chữ \"b\" phát âm là /b/. Ba từ còn lại chứa gốc từ kết thúc bằng \"-mb\" nên chữ \"b\" là âm câm: plumber /ˈplʌmə(r)/, comb /kəʊm/, lamb /læm/."
+  },
+  {
+    "unit": 3,
+    "dang": "phat-am-khac",
+    "lua_chon": ["<u>p</u>atient", "cu<u>p</u>board", "<u>p</u>onytail", "hel<u>p</u>ful"],
+    "dap_an": 1,
+    "giai_thich": "\"cupboard\" /ˈkʌbəd/ có chữ \"p\" đứng trước \"b\" nên trở thành âm câm. Ba từ còn lại đều phát âm rõ âm /p/: patient /ˈpeɪʃnt/, ponytail /ˈpəʊniteɪl/, helpful /ˈhelpfl/."
+  },
+  {
+    "unit": 3,
+    "dang": "phat-am-khac",
+    "lua_chon": ["lam<u>b</u>", "<u>b</u>iscuit", "<u>b</u>asketball", "<u>b</u>eautiful"],
+    "dap_an": 0,
+    "giai_thich": "\"lamb\" /læm/ có chữ \"b\" sau \"m\" ở cuối từ nên là âm câm. Ba từ còn lại có chữ \"b\" đứng đầu từ phát âm là /b/: biscuit /ˈbɪskɪt/, basketball /ˈbɑːskɪtbɔːl/, beautiful /ˈbjuːtɪfl/."
+  },
+  {
+    "unit": 3,
+    "dang": "phat-am-khac",
+    "lua_chon": ["m<u>ou</u>th", "r<u>ou</u>nd", "pr<u>ou</u>d", "sh<u>ou</u>lder"],
+    "dap_an": 3,
+    "giai_thich": "\"shoulder\" /ˈʃəʊldə(r)/ có cụm \"ou\" phát âm là /əʊ/. Ba từ còn lại có cụm \"ou\" phát âm là /aʊ/: mouth /maʊθ/, round /raʊnd/, proud /praʊd/."
+  },
+  {
+    "unit": 3,
+    "dang": "phat-am-khac",
+    "lua_chon": ["f<u>u</u>nny", "ch<u>u</u>bby", "c<u>u</u>rly", "l<u>u</u>cky"],
+    "dap_an": 2,
+    "giai_thich": "\"curly\" /ˈkɜːli/ có chữ \"u\" đứng trước \"r\" nên phát âm là nguyên âm dài /ɜː/. Ba tính từ còn lại có chữ \"u\" phát âm là /ʌ/: funny /ˈfʌni/, chubby /ˈtʃʌbi/, lucky /ˈlʌki/."
+  },
+  {
+    "unit": 3,
+    "dang": "trong-am",
+    "lua_chon": ["friendly", "clever", "polite", "careful"],
+    "dap_an": 2,
+    "giai_thich": "\"polite\" /pəˈlaɪt/ có âm đầu chứa âm yếu /ə/ nên nhấn âm 2. Ba tính từ chỉ tính cách hai âm tiết còn lại đều nhấn âm 1: friendly /ˈfrendli/, clever /ˈklevə(r)/, careful /ˈkeəfl/."
+  },
+  {
+    "unit": 3,
+    "dang": "trong-am",
+    "lua_chon": ["shoulder", "finger", "elbow", "guitar"],
+    "dap_an": 3,
+    "giai_thich": "\"guitar\" /ɡɪˈtɑː(r)/ là danh từ ngoại lệ nhấn trọng âm ở âm 2. Ba danh từ hai âm tiết chỉ bộ phận cơ thể đều nhấn âm 1: shoulder /ˈʃəʊldə(r)/, finger /ˈfɪŋɡə(r)/, elbow /ˈelbəʊ/."
+  },
+  {
+    "unit": 3,
+    "dang": "trong-am",
+    "lua_chon": ["afraid", "active", "patient", "helpful"],
+    "dap_an": 0,
+    "giai_thich": "\"afraid\" /əˈfreɪd/ có tiền tố nhẹ \"a-\" (/ə/) nên trọng âm rơi vào âm 2. Ba tính từ hai âm tiết còn lại nhấn âm 1: active /ˈæktɪv/, patient /ˈpeɪʃnt/, helpful /ˈhelpfl/."
+  },
+  {
+    "unit": 3,
+    "dang": "trong-am",
+    "lua_chon": ["curly", "appear", "handsome", "chubby"],
+    "dap_an": 1,
+    "giai_thich": "\"appear\" /əˈpɪə(r)/ là động từ hai âm tiết có âm đầu yếu nên nhấn âm 2. Ba tính từ miêu tả ngoại hình còn lại nhấn âm 1: curly /ˈkɜːli/, handsome /ˈhænsəm/, chubby /ˈtʃʌbi/."
+  },
+  {
+    "unit": 3,
+    "dang": "trong-am",
+    "lua_chon": ["asleep", "awake", "sporty", "alone"],
+    "dap_an": 2,
+    "giai_thich": "\"sporty\" /ˈspɔːti/ là tính từ có hậu tố \"-y\" nên nhấn âm 1. Ba tính từ bắt đầu bằng tiền tố nhẹ \"a-\" (/ə/) đều nhấn âm 2: asleep /əˈsliːp/, awake /əˈweɪk/, alone /əˈləʊn/."
+  },
+  {
+    "unit": 3,
+    "dang": "trong-am",
+    "lua_chon": ["describe", "visit", "invite", "advise"],
+    "dap_an": 1,
+    "giai_thich": "\"visit\" /ˈvɪzɪt/ có âm tiết thứ hai ngắn và nhẹ /-ɪt/ nên nhấn âm 1. Ba động từ hai âm tiết còn lại có nguyên âm đôi ở âm thứ hai nên đều nhấn âm 2: describe /dɪˈskraɪb/, invite /ɪnˈvaɪt/, advise /ədˈvaɪz/."
+  },
+  {
+    "unit": 4,
+    "dang": "phat-am-khac",
+    "lua_chon": ["c<u>i</u>nema", "v<u>i</u>llage", "pol<u>i</u>ce", "h<u>i</u>storic"],
+    "dap_an": 2,
+    "giai_thich": "\"police\" /pəˈliːs/ có chữ \"i\" phát âm là nguyên âm dài /iː/. Ba từ còn lại có chữ \"i\" phát âm là nguyên âm ngắn /ɪ/: cinema /ˈsɪnəmə/, village /ˈvɪlɪdʒ/, historic /hɪˈstɒrɪk/."
+  },
+  {
+    "unit": 4,
+    "dang": "phat-am-khac",
+    "lua_chon": ["off<u>i</u>ce", "mach<u>i</u>ne", "magaz<u>i</u>ne", "k<u>i</u>lo"],
+    "dap_an": 0,
+    "giai_thich": "\"office\" /ˈɒfɪs/ có chữ \"i\" phát âm là /ɪ/. Ba từ mượn còn lại đều có chữ \"i\" phát âm là /iː/: machine /məˈʃiːn/, magazine /ˌmæɡəˈziːn/, kilo /ˈkiːləʊ/."
+  },
+  {
+    "unit": 4,
+    "dang": "phat-am-khac",
+    "lua_chon": ["<u>e</u>xciting", "conv<u>e</u>nient", "<u>e</u>xpensive", "b<u>e</u>hind"],
+    "dap_an": 1,
+    "giai_thich": "\"convenient\" /kənˈviːniənt/ có chữ \"e\" ở âm tiết mang trọng âm phát âm là /iː/. Ba từ còn lại có chữ \"e\" ở tiền tố không nhấn trọng âm phát âm là /ɪ/: exciting /ɪkˈsaɪtɪŋ/, expensive /ɪkˈspensɪv/, behind /bɪˈhaɪnd/."
+  },
+  {
+    "unit": 4,
+    "dang": "phat-am-khac",
+    "lua_chon": ["cath<u>e</u>dral", "<u>e</u>vening", "m<u>e</u>tre", "d<u>e</u>licious"],
+    "dap_an": 3,
+    "giai_thich": "\"delicious\" /dɪˈlɪʃəs/ có chữ \"e\" không mang trọng âm phát âm là /ɪ/. Ba từ còn lại có chữ \"e\" mang trọng âm nên phát âm là /iː/: cathedral /kəˈθiːdrəl/, evening /ˈiːvnɪŋ/, metre /ˈmiːtə(r)/."
+  },
+  {
+    "unit": 4,
+    "dang": "phat-am-khac",
+    "lua_chon": ["ch<u>ea</u>p", "cl<u>ea</u>n", "p<u>ea</u>ceful", "h<u>ea</u>vy"],
+    "dap_an": 3,
+    "giai_thich": "\"heavy\" /ˈhevi/ có cụm \"ea\" phát âm là /e/. Ba tính từ còn lại có cụm \"ea\" phát âm là /iː/: cheap /tʃiːp/, clean /kliːn/, peaceful /ˈpiːsfl/."
+  },
+  {
+    "unit": 4,
+    "dang": "phat-am-khac",
+    "lua_chon": ["n<u>ea</u>r", "s<u>ea</u>food", "<u>ea</u>st", "b<u>ea</u>ch"],
+    "dap_an": 0,
+    "giai_thich": "\"near\" /nɪə(r)/ có cụm \"ea\" đứng trước \"r\" nên phát âm là nguyên âm đôi /ɪə/. Ba từ còn lại có cụm \"ea\" phát âm là /iː/: seafood /ˈsiːfuːd/, east /iːst/, beach /biːtʃ/."
+  },
+  {
+    "unit": 4,
+    "dang": "phat-am-khac",
+    "lua_chon": ["str<u>ee</u>t", "b<u>ui</u>lding", "l<u>ea</u>ve", "th<u>e</u>se"],
+    "dap_an": 1,
+    "giai_thich": "\"building\" /ˈbɪldɪŋ/ có phần gạch chân phát âm là nguyên âm ngắn /ɪ/. Ba từ còn lại có phần gạch chân phát âm là nguyên âm dài /iː/: street /striːt/, leave /liːv/, these /ðiːz/."
+  },
+  {
+    "unit": 4,
+    "dang": "phat-am-khac",
+    "lua_chon": ["br<u>i</u>dge", "b<u>u</u>sy", "f<u>ie</u>ld", "w<u>o</u>men"],
+    "dap_an": 2,
+    "giai_thich": "\"field\" /fiːld/ có cụm \"ie\" phát âm là nguyên âm dài /iː/. Ba từ còn lại đều có phần gạch chân phát âm là nguyên âm ngắn /ɪ/: bridge /brɪdʒ/, busy /ˈbɪzi/, women /ˈwɪmɪn/."
+  },
+  {
+    "unit": 4,
+    "dang": "trong-am",
+    "lua_chon": ["temple", "palace", "police", "statue"],
+    "dap_an": 2,
+    "giai_thich": "\"police\" /pəˈliːs/ có âm đầu nhẹ /ə/ và âm hai chứa nguyên âm dài /iː/ nên nhấn âm 2. Ba danh từ chỉ địa điểm còn lại đều nhấn âm 1: temple /ˈtempl/, palace /ˈpæləs/, statue /ˈstætʃuː/."
+  },
+  {
+    "unit": 4,
+    "dang": "trong-am",
+    "lua_chon": ["noisy", "compare", "modern", "peaceful"],
+    "dap_an": 1,
+    "giai_thich": "\"compare\" /kəmˈpeə(r)/ là động từ hai âm tiết nên nhấn âm 2. Ba tính từ miêu tả khu phố đều nhấn âm 1: noisy /ˈnɔɪzi/, modern /ˈmɒdn/, peaceful /ˈpiːsfl/."
+  },
+  {
+    "unit": 4,
+    "dang": "trong-am",
+    "lua_chon": ["dislike", "suburb", "market", "village"],
+    "dap_an": 0,
+    "giai_thich": "\"dislike\" /dɪsˈlaɪk/ có tiền tố \"dis-\" không nhận trọng âm nên nhấn vào gốc từ ở âm 2. Ba danh từ hai âm tiết còn lại đều nhấn âm 1: suburb /ˈsʌbɜːb/, market /ˈmɑːkɪt/, village /ˈvɪlɪdʒ/."
+  },
+  {
+    "unit": 4,
+    "dang": "trong-am",
+    "lua_chon": ["narrow", "crowded", "busy", "around"],
+    "dap_an": 3,
+    "giai_thich": "\"around\" /əˈraʊnd/ bắt đầu bằng tiền tố nhẹ \"a-\" (/ə/) nên nhấn âm 2. Ba tính từ hai âm tiết còn lại nhấn âm 1: narrow /ˈnærəʊ/, crowded /ˈkraʊdɪd/, busy /ˈbɪzi/."
+  },
+  {
+    "unit": 4,
+    "dang": "trong-am",
+    "lua_chon": ["ahead", "corner", "along", "across"],
+    "dap_an": 1,
+    "giai_thich": "\"corner\" /ˈkɔːnə(r)/ là danh từ kết thúc bằng âm yếu /-ə(r)/ nên nhấn âm 1. Ba từ chỉ hướng có tiền tố nhẹ \"a-\" đều nhấn âm 2: ahead /əˈhed/, along /əˈlɒŋ/, across /əˈkrɒs/."
+  },
+  {
+    "unit": 4,
+    "dang": "trong-am",
+    "lua_chon": ["pollute", "direct", "protect", "follow"],
+    "dap_an": 3,
+    "giai_thich": "\"follow\" /ˈfɒləʊ/ là động từ kết thúc bằng âm yếu /-əʊ/ nên nhấn âm 1. Ba từ còn lại đều nhấn trọng âm ở âm 2: pollute /pəˈluːt/, direct /dəˈrekt/, protect /prəˈtekt/."
+  },
+  {
+    "unit": 5,
+    "dang": "phat-am-khac",
+    "lua_chon": ["cas<u>t</u>le", "fores<u>t</u>", "deser<u>t</u>", "coas<u>t</u>"],
+    "dap_an": 0,
+    "giai_thich": "Trong nhóm \"-stle\", chữ \"t\" là âm câm nên \"castle\" phát âm là /ˈkɑːsl/. Ba từ còn lại có chữ \"t\" ở cuối từ phát âm rõ là /t/: forest /ˈfɒrɪst/, desert /ˈdezət/, coast /kəʊst/."
+  },
+  {
+    "unit": 5,
+    "dang": "phat-am-khac",
+    "lua_chon": ["moun<u>t</u>ain", "lis<u>t</u>en", "wa<u>t</u>er", "plas<u>t</u>er"],
+    "dap_an": 1,
+    "giai_thich": "Trong cụm \"-sten\", chữ \"t\" là âm câm nên \"listen\" phát âm là /ˈlɪsn/. Ba từ còn lại đều có chữ \"t\" phát âm là /t/: mountain /ˈmaʊntən/, water /ˈwɔːtə(r)/, plaster /ˈplɑːstə(r)/."
+  },
+  {
+    "unit": 5,
+    "dang": "phat-am-khac",
+    "lua_chon": ["<u>t</u>ravel", "ho<u>t</u>el", "Chris<u>t</u>mas", "boa<u>t</u>"],
+    "dap_an": 2,
+    "giai_thich": "\"Christmas\" /ˈkrɪsməs/ có chữ \"t\" đứng giữa \"s\" và \"m\" nên bị câm. Ba từ còn lại đều có chữ \"t\" phát âm là /t/: travel /ˈtrævl/, hotel /həʊˈtel/, boat /bəʊt/."
+  },
+  {
+    "unit": 5,
+    "dang": "phat-am-khac",
+    "lua_chon": ["whis<u>t</u>le", "cas<u>t</u>le", "fas<u>t</u>en", "<u>t</u>orch"],
+    "dap_an": 3,
+    "giai_thich": "\"torch\" /tɔːtʃ/ có chữ \"t\" đầu từ phát âm là /t/. Ba từ còn lại chứa cụm \"-stle\" hoặc \"-sten\" nên chữ \"t\" là âm câm: whistle /ˈwɪsl/, castle /ˈkɑːsl/, fasten /ˈfɑːsn/."
+  },
+  {
+    "unit": 5,
+    "dang": "phat-am-khac",
+    "lua_chon": ["<u>t</u>ent", "na<u>t</u>ural", "<u>t</u>icket", "<u>t</u>ourist"],
+    "dap_an": 1,
+    "giai_thich": "\"natural\" /ˈnætʃrəl/ có chữ \"t\" đứng trước \"-ural\" nên phát âm là /tʃ/. Ba từ còn lại có chữ \"t\" đầu từ phát âm là /t/: tent /tent/, ticket /ˈtɪkɪt/, tourist /ˈtʊərɪst/."
+  },
+  {
+    "unit": 5,
+    "dang": "phat-am-khac",
+    "lua_chon": ["pic<u>t</u>ure", "na<u>t</u>ure", "win<u>t</u>er", "cul<u>t</u>ure"],
+    "dap_an": 2,
+    "giai_thich": "\"winter\" /ˈwɪntə(r)/ có chữ \"t\" trước \"-er\" phát âm là /t/. Ba từ còn lại có chữ \"t\" đứng trước đuôi \"-ure\" nên đều phát âm là /tʃ/: picture /ˈpɪktʃə(r)/, nature /ˈneɪtʃə(r)/, culture /ˈkʌltʃə(r)/."
+  },
+  {
+    "unit": 5,
+    "dang": "phat-am-khac",
+    "lua_chon": ["We<u>d</u>nesday", "<u>d</u>esert", "islan<u>d</u>", "won<u>d</u>er"],
+    "dap_an": 0,
+    "giai_thich": "\"Wednesday\" /ˈwenzdeɪ/ có chữ \"d\" đầu tiên đứng trước \"n\" là âm câm. Ba từ còn lại đều phát âm rõ âm /d/ (lưu ý \"island\" chỉ câm \"s\", không câm \"d\"): desert /ˈdezət/, island /ˈaɪlənd/, wonder /ˈwʌndə(r)/."
+  },
+  {
+    "unit": 5,
+    "dang": "phat-am-khac",
+    "lua_chon": ["<u>d</u>eep", "gui<u>d</u>e", "holi<u>d</u>ay", "han<u>d</u>some"],
+    "dap_an": 3,
+    "giai_thich": "\"handsome\" /ˈhænsəm/ có chữ \"d\" kẹp giữa \"n\" và \"s\" nên là âm câm. Ba từ còn lại có chữ \"d\" phát âm rõ là /d/: deep /diːp/, guide /ɡaɪd/, holiday /ˈhɒlədeɪ/."
+  },
+  {
+    "unit": 5,
+    "dang": "trong-am",
+    "lua_chon": ["mountain", "island", "forest", "explore"],
+    "dap_an": 3,
+    "giai_thich": "\"explore\" /ɪkˈsplɔː(r)/ là động từ hai âm tiết nên nhấn âm 2. Ba danh từ chỉ thiên nhiên hai âm tiết đều nhấn âm 1: mountain /ˈmaʊntən/, island /ˈaɪlənd/, forest /ˈfɒrɪst/."
+  },
+  {
+    "unit": 5,
+    "dang": "trong-am",
+    "lua_chon": ["plaster", "bamboo", "backpack", "suncream"],
+    "dap_an": 1,
+    "giai_thich": "\"bamboo\" /ˌbæmˈbuː/ kết thúc bằng đuôi \"-oo\" mang nguyên âm dài nên trọng âm chính rơi vào âm 2. Danh từ \"plaster\" và các danh từ ghép còn lại nhấn âm 1: plaster /ˈplɑːstə(r)/, backpack /ˈbækpæk/, suncream /ˈsʌnkriːm/."
+  },
+  {
+    "unit": 5,
+    "dang": "trong-am",
+    "lua_chon": ["unique", "wonder", "valley", "river"],
+    "dap_an": 0,
+    "giai_thich": "\"unique\" /juˈniːk/ có đuôi \"-ique\" (/iːk/) luôn nhận trọng âm ở âm 2. Ba danh từ hai âm tiết còn lại đều nhấn âm 1: wonder /ˈwʌndə(r)/, valley /ˈvæli/, river /ˈrɪvə(r)/."
+  },
+  {
+    "unit": 5,
+    "dang": "trong-am",
+    "lua_chon": ["scissors", "bottle", "canoe", "passport"],
+    "dap_an": 2,
+    "giai_thich": "\"canoe\" /kəˈnuː/ có âm đầu yếu /ə/ và âm hai mang nguyên âm dài /uː/ nên nhấn âm 2. Ba danh từ chỉ đồ dùng du lịch còn lại nhấn âm 1: scissors /ˈsɪzəz/, bottle /ˈbɒtl/, passport /ˈpɑːspɔːt/."
+  },
+  {
+    "unit": 5,
+    "dang": "trong-am",
+    "lua_chon": ["attract", "litter", "destroy", "forget"],
+    "dap_an": 1,
+    "giai_thich": "\"litter\" /ˈlɪtə(r)/ kết thúc bằng âm yếu /-ə(r)/ nên trọng âm rơi vào âm 1. Ba động từ hai âm tiết còn lại đều nhấn âm 2: attract /əˈtrækt/, destroy /dɪˈstrɔɪ/, forget /fəˈɡet/."
+  },
+  {
+    "unit": 5,
+    "dang": "trong-am",
+    "lua_chon": ["travel", "return", "obey", "amaze"],
+    "dap_an": 0,
+    "giai_thich": "\"travel\" /ˈtrævl/ là động từ kết thúc bằng âm tiết yếu /-vl/ nên nhấn âm 1. Ba động từ còn lại có âm đầu nhẹ và âm hai mạnh nên nhấn âm 2: return /rɪˈtɜːn/, obey /əˈbeɪ/, amaze /əˈmeɪz/."
+  },
+  {
+    "unit": 6,
+    "dang": "phat-am-khac",
+    "lua_chon": ["<u>s</u>pring", "<u>s</u>ugar", "<u>s</u>ummer", "<u>s</u>weet"],
+    "dap_an": 1,
+    "giai_thich": "\"sugar\" /ˈʃʊɡə(r)/ là trường hợp đặc biệt có chữ \"s\" đầu từ phát âm là /ʃ/. Ba từ còn lại có chữ \"s\" phát âm là /s/: spring /sprɪŋ/, summer /ˈsʌmə(r)/, sweet /swiːt/."
+  },
+  {
+    "unit": 6,
+    "dang": "phat-am-khac",
+    "lua_chon": ["<u>s</u>ure", "<u>s</u>mile", "<u>s</u>alt", "<u>s</u>ong"],
+    "dap_an": 0,
+    "giai_thich": "\"sure\" /ʃʊə(r)/ có chữ \"s\" đầu từ phát âm là /ʃ/. Ba từ còn lại có chữ \"s\" phát âm là /s/: smile /smaɪl/, salt /sɔːlt/, song /sɒŋ/."
+  },
+  {
+    "unit": 6,
+    "dang": "phat-am-khac",
+    "lua_chon": ["<u>c</u>elebrate", "ri<u>c</u>e", "spe<u>c</u>ial", "<u>c</u>ity"],
+    "dap_an": 2,
+    "giai_thich": "\"special\" /ˈspeʃl/ có chữ \"c\" đứng trước \"-ial\" nên phát âm là /ʃ/. Ba từ còn lại có chữ \"c\" đứng trước \"e\" hoặc \"i\" thông thường nên phát âm là /s/: celebrate /ˈselɪbreɪt/, rice /raɪs/, city /ˈsɪti/."
+  },
+  {
+    "unit": 6,
+    "dang": "phat-am-khac",
+    "lua_chon": ["de<u>c</u>ide", "<u>c</u>entre", "pri<u>c</u>e", "deli<u>c</u>ious"],
+    "dap_an": 3,
+    "giai_thich": "\"delicious\" /dɪˈlɪʃəs/ có chữ \"c\" đứng trước \"-ious\" nên phát âm là /ʃ/. Ba từ còn lại có chữ \"c\" đứng trước \"i\" hoặc \"e\" nên phát âm là /s/: decide /dɪˈsaɪd/, centre /ˈsentə(r)/, price /praɪs/."
+  },
+  {
+    "unit": 6,
+    "dang": "phat-am-khac",
+    "lua_chon": ["offi<u>c</u>ial", "dan<u>c</u>e", "o<u>c</u>ean", "musi<u>c</u>ian"],
+    "dap_an": 1,
+    "giai_thich": "\"dance\" /dɑːns/ có chữ \"c\" đứng trước \"e\" ở cuối từ nên phát âm là /s/. Ba từ còn lại có chữ \"c\" đứng trước \"-ial\", \"-ean\", \"-ian\" nên phát âm là /ʃ/: official /əˈfɪʃl/, ocean /ˈəʊʃn/, musician /mjuˈzɪʃn/."
+  },
+  {
+    "unit": 6,
+    "dang": "phat-am-khac",
+    "lua_chon": ["Ru<u>ss</u>ia", "blo<u>ss</u>om", "me<u>ss</u>age", "gla<u>ss</u>"],
+    "dap_an": 0,
+    "giai_thich": "\"Russia\" /ˈrʌʃə/ có cụm \"ss\" đứng trước \"-ia\" nên phát âm là /ʃ/. Ba từ còn lại có cụm \"ss\" phát âm là /s/: blossom /ˈblɒsəm/, message /ˈmesɪdʒ/, glass /ɡlɑːs/."
+  },
+  {
+    "unit": 6,
+    "dang": "phat-am-khac",
+    "lua_chon": ["wi<u>sh</u>", "tradi<u>t</u>ion", "<u>ch</u>ef", "hou<u>s</u>e"],
+    "dap_an": 3,
+    "giai_thich": "\"house\" /haʊs/ ở dạng danh từ số ít có chữ \"s\" phát âm là /s/. Ba từ còn lại đều có phần gạch chân phát âm là /ʃ/: wish /wɪʃ/, tradition /trəˈdɪʃn/, chef /ʃef/."
+  },
+  {
+    "unit": 6,
+    "dang": "phat-am-khac",
+    "lua_chon": ["<u>s</u>alad", "jui<u>c</u>e", "so<u>c</u>ial", "dre<u>ss</u>"],
+    "dap_an": 2,
+    "giai_thich": "\"social\" /ˈsəʊʃl/ có chữ \"c\" trước \"-ial\" nên phát âm là /ʃ/. Ba từ còn lại đều có phần gạch chân phát âm là /s/: salad /ˈsæləd/, juice /dʒuːs/, dress /dres/."
+  },
+  {
+    "unit": 6,
+    "dang": "trong-am",
+    "lua_chon": ["blossom", "custom", "parade", "lantern"],
+    "dap_an": 2,
+    "giai_thich": "\"parade\" /pəˈreɪd/ có âm đầu nhẹ /ə/ và âm hai mang nguyên âm đôi /eɪ/ nên nhấn âm 2. Ba danh từ ngày lễ Tết còn lại đều nhấn âm 1: blossom /ˈblɒsəm/, custom /ˈkʌstəm/, lantern /ˈlæntən/."
+  },
+  {
+    "unit": 6,
+    "dang": "trong-am",
+    "lua_chon": ["behave", "lucky", "special", "sticky"],
+    "dap_an": 0,
+    "giai_thich": "\"behave\" /bɪˈheɪv/ là động từ hai âm tiết có tiền tố nhẹ \"be-\" nên nhấn âm 2. Ba tính từ hai âm tiết còn lại đều nhấn âm 1: lucky /ˈlʌki/, special /ˈspeʃl/, sticky /ˈstɪki/."
+  },
+  {
+    "unit": 6,
+    "dang": "trong-am",
+    "lua_chon": ["midnight", "receive", "dragon", "party"],
+    "dap_an": 1,
+    "giai_thich": "\"receive\" /rɪˈsiːv/ là động từ hai âm tiết nên nhấn trọng âm ở âm 2. Ba danh từ hai âm tiết còn lại đều nhấn âm 1: midnight /ˈmɪdnaɪt/, dragon /ˈdræɡən/, party /ˈpɑːti/."
+  },
+  {
+    "unit": 6,
+    "dang": "trong-am",
+    "lua_chon": ["shopping", "money", "greeting", "believe"],
+    "dap_an": 3,
+    "giai_thich": "\"believe\" /bɪˈliːv/ là động từ hai âm tiết nên nhấn âm 2. Ba danh từ hai âm tiết còn lại đều nhấn âm 1: shopping /ˈʃɒpɪŋ/, money /ˈmʌni/, greeting /ˈɡriːtɪŋ/."
+  },
+  {
+    "unit": 6,
+    "dang": "trong-am",
+    "lua_chon": ["succeed", "perform", "gather", "exchange"],
+    "dap_an": 2,
+    "giai_thich": "\"gather\" /ˈɡæðə(r)/ là động từ kết thúc bằng âm yếu /-ə(r)/ nên trọng âm rơi vào âm 1. Ba động từ hai âm tiết còn lại đều nhấn âm 2: succeed /səkˈsiːd/, perform /pəˈfɔːm/, exchange /ɪksˈtʃeɪndʒ/."
+  },
+  {
+    "unit": 6,
+    "dang": "trong-am",
+    "lua_chon": ["attend", "welcome", "avoid", "forgive"],
+    "dap_an": 1,
+    "giai_thich": "\"welcome\" /ˈwelkəm/ có âm tiết thứ hai chứa nguyên âm yếu /ə/ nên nhấn âm 1. Ba động từ hai âm tiết còn lại đều nhấn âm 2: attend /əˈtend/, avoid /əˈvɔɪd/, forgive /fəˈɡɪv/."
+  }
+]
