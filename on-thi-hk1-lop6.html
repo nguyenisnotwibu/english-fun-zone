@@ -375,7 +375,7 @@ function qHtml(q){
     h+=`<div class="opts">${o.map((t,i)=>{const v=val(i);let c='';if(rev)c=v===q.a?'ok':(a===v?'no':'');else if(a===v)c='sel';
       return `<button class="opt ${c}" ${rev?'disabled':''} data-a="x-pick" data-q="${q.id}" data-v="${q.t==='tf'?(v?'T':'F'):i}"><b>${q.t==='tf'?(v?'T':'F'):L[i]}</b><span>${escU(t)}</span></button>`}).join('')}</div>`;
   }else{
-    h+=`<div class="row" style="flex-wrap:nowrap">${q.pre?`<b style="white-space:nowrap">${esc(q.pre)}</b>`:''}<input class="tin ${rev?(dung(q)?'ok':'no'):''}" data-q="${q.id}" ${rev?'disabled':''} value="${esc(a||'')}" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Gõ câu trả lời" style="text-align:left;margin:4px 0"></div>`;
+    h+=`<div class="row">${q.pre?`<b>${esc(q.pre)} …</b>`:''}<input class="tin ${rev?(dung(q)?'ok':'no'):''}" data-q="${q.id}" ${rev?'disabled':''} value="${esc(a||'')}" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${q.pre?'Viết tiếp phần còn lại của câu':'Gõ cả câu'}" style="text-align:left;margin:4px 0;flex:1 1 240px;width:auto;font-size:16px"></div>`;
     if(X.mode==='practice'&&!rev)h+=`<button class="btn sec" data-a="x-check" data-v="${q.id}">Kiểm tra</button>`;
   }
   return h+expHtml(q)+'</div>';
