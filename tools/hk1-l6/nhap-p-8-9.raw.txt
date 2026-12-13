@@ -1,0 +1,735 @@
+[
+  {
+    "unit": 1,
+    "dang": "sap-xep-cau",
+    "de": "her bicycle / school / rides / Mai / to / usually",
+    "dap_an": [
+      "Mai usually rides her bicycle to school."
+    ],
+    "giai_thich": "Ở thì hiện tại đơn, trạng từ tần suất \"usually\" đứng trước động từ thường \"rides\" (chia thêm -s theo chủ ngữ số ít \"Mai\"). Cụm \"rides her bicycle to school\" diễn tả hành động đạp xe đến trường."
+  },
+  {
+    "unit": 1,
+    "dang": "sap-xep-cau",
+    "de": "late / Minh / never / for / is / his morning lessons",
+    "dap_an": [
+      "Minh is never late for his morning lessons."
+    ],
+    "giai_thich": "Trạng từ tần suất \"never\" đứng ngay sau động từ to be \"is\". Cấu trúc \"be late for + danh từ\" có nghĩa là bị muộn học hoặc muộn việc gì đó."
+  },
+  {
+    "unit": 1,
+    "dang": "sap-xep-cau",
+    "de": "at / boarding school / study / doesn't / Phong / a",
+    "dap_an": [
+      "Phong doesn't study at a boarding school.",
+      "Phong does not study at a boarding school."
+    ],
+    "giai_thich": "Câu phủ định thì hiện tại đơn với chủ ngữ số ít \"Phong\" dùng trợ động từ \"doesn't\" (hoặc \"does not\") cộng động từ nguyên thể \"study\". Cụm \"at a boarding school\" nghĩa là ở một trường nội trú."
+  },
+  {
+    "unit": 1,
+    "dang": "sap-xep-cau",
+    "de": "in the canteen / have / do / school lunch / they / ?",
+    "dap_an": [
+      "Do they have school lunch in the canteen?"
+    ],
+    "giai_thich": "Câu hỏi Yes/No ở thì hiện tại đơn với chủ ngữ số nhiều \"they\" có cấu trúc: Do + S + V(nguyên thể)? Cụm cố định \"have school lunch in the canteen\" nghĩa là ăn trưa ở căng-tin trường."
+  },
+  {
+    "unit": 1,
+    "dang": "sap-xep-cau",
+    "de": "play music / how often / your sister / in the school club / does / ?",
+    "dap_an": [
+      "How often does your sister play music in the school club?"
+    ],
+    "giai_thich": "Câu hỏi tần suất ở hiện tại đơn có cấu trúc: How often + does + chủ ngữ số ít (\"your sister\") + động từ nguyên thể (\"play music\")? Cụm chỉ nơi chốn \"in the school club\" đặt ở cuối câu."
+  },
+  {
+    "unit": 1,
+    "dang": "sap-xep-cau",
+    "de": "compass / in / puts / Lan / her / the pink pencil case",
+    "dap_an": [
+      "Lan puts her compass in the pink pencil case."
+    ],
+    "giai_thich": "Chủ ngữ số ít \"Lan\" đi với động từ hiện tại đơn thêm -s \"puts\". Cấu trúc \"put + vật + in + nơi chốn\" diễn tả việc cất chiếc com-pa vào trong hộp bút màu hồng."
+  },
+  {
+    "unit": 1,
+    "dang": "viet-lai-cau",
+    "de": "My new school has twenty-four classrooms.",
+    "goi_y": "There are",
+    "dap_an": [
+      "There are twenty-four classrooms in my new school.",
+      "There are twenty-four classrooms at my new school.",
+      "There are 24 classrooms in my new school.",
+      "There are 24 classrooms at my new school."
+    ],
+    "giai_thich": "Cấu trúc \"Nơi chốn + has/have + danh từ số nhiều\" được viết lại tương đương bằng \"There are + danh từ số nhiều + in/at + nơi chốn\" để giới thiệu số lượng phòng học."
+  },
+  {
+    "unit": 1,
+    "dang": "viet-lai-cau",
+    "de": "Hoa usually goes to school on foot.",
+    "goi_y": "Hoa usually",
+    "dap_an": [
+      "Hoa usually walks to school."
+    ],
+    "giai_thich": "Cụm \"go to school on foot\" (đi bộ đến trường) đồng nghĩa với \"walk to school\". Với chủ ngữ số ít \"Hoa\" ở thì hiện tại đơn, động từ \"walk\" phải thêm -s thành \"walks\" và đứng sau \"usually\"."
+  },
+  {
+    "unit": 1,
+    "dang": "viet-lai-cau",
+    "de": "What subject does Phong like best?",
+    "goi_y": "What is Phong's",
+    "dap_an": [
+      "What is Phong's favourite subject?",
+      "What is Phong's favorite subject?"
+    ],
+    "giai_thich": "Câu hỏi \"What + danh từ + do/does + S + like best?\" đồng nghĩa với \"What is + tính từ sở hữu / sở hữu cách + favourite + danh từ?\" khi hỏi về môn học yêu thích nhất."
+  },
+  {
+    "unit": 1,
+    "dang": "viet-lai-cau",
+    "de": "My brother always gets to school on time.",
+    "goi_y": "My brother is never",
+    "dap_an": [
+      "My brother is never late for school.",
+      "My brother is never late to school."
+    ],
+    "giai_thich": "\"Always get to school on time\" (luôn đến trường đúng giờ) đồng nghĩa với \"be never late for school\" (không bao giờ đi học muộn). Trạng từ \"never\" đứng sau động từ to be \"is\"."
+  },
+  {
+    "unit": 1,
+    "dang": "viet-lai-cau",
+    "de": "There isn't a computer room at that village school.",
+    "goi_y": "That village school",
+    "dap_an": [
+      "That village school doesn't have a computer room.",
+      "That village school does not have a computer room.",
+      "That village school hasn't got a computer room.",
+      "That village school has not got a computer room."
+    ],
+    "giai_thich": "Cấu trúc \"There isn't + a/an + danh từ + in/at + nơi chốn\" chuyển sang câu có chủ ngữ chỉ nơi chốn ở dạng phủ định hiện tại đơn: S (số ít) + doesn't have + a/an + danh từ."
+  },
+  {
+    "unit": 1,
+    "dang": "viet-lai-cau",
+    "de": "How many teachers are there in your school?",
+    "goi_y": "How many teachers does",
+    "dap_an": [
+      "How many teachers does your school have?"
+    ],
+    "giai_thich": "Câu hỏi số lượng \"How many + danh từ số nhiều + are there in + nơi chốn?\" tương đương với \"How many + danh từ số nhiều + does + nơi chốn + have?\" (sau trợ động từ \"does\" dùng \"have\" nguyên thể)."
+  },
+  {
+    "unit": 2,
+    "dang": "sap-xep-cau",
+    "de": "air conditioner / bedroom / doesn't / an / my sister's / have",
+    "dap_an": [
+      "My sister's bedroom doesn't have an air conditioner.",
+      "My sister's bedroom does not have an air conditioner."
+    ],
+    "giai_thich": "Sở hữu cách \"my sister's bedroom\" làm chủ ngữ số ít nên đi với \"doesn't have\". Danh từ đếm được số ít \"air conditioner\" bắt đầu bằng nguyên âm nên dùng mạo từ \"an\"."
+  },
+  {
+    "unit": 2,
+    "dang": "sap-xep-cau",
+    "de": "on / grandparents' / are / photos / my / the living room wall / ?",
+    "dap_an": [
+      "Are my grandparents' photos on the living room wall?"
+    ],
+    "giai_thich": "Danh từ số nhiều tận cùng bằng -s lập sở hữu cách bằng dấu lược sau chữ s (\"my grandparents' photos\"). Chủ ngữ số nhiều \"photos\" đảo \"Are\" lên đầu câu hỏi và dùng giới từ \"on\" với bề mặt tường (\"wall\")."
+  },
+  {
+    "unit": 2,
+    "dang": "sap-xep-cau",
+    "de": "next to / dishwasher / is / the kitchen sink / there / a / ?",
+    "dap_an": [
+      "Is there a dishwasher next to the kitchen sink?"
+    ],
+    "giai_thich": "Câu hỏi tồn tại số ít có cấu trúc \"Is there + a/an + danh từ số ít + cụm giới từ chỉ vị trí?\". Giới từ \"next to\" (ở cạnh) đứng trước cụm danh từ xác định \"the kitchen sink\"."
+  },
+  {
+    "unit": 2,
+    "dang": "sap-xep-cau",
+    "de": "in front of / shoes / don't / the bathroom door / put / your",
+    "dap_an": [
+      "Don't put your shoes in front of the bathroom door.",
+      "Do not put your shoes in front of the bathroom door."
+    ],
+    "giai_thich": "Câu mệnh lệnh phủ định bắt đầu bằng \"Don't + V(nguyên thể)\" (\"Don't put\"), theo sau là tân ngữ \"your shoes\" và cụm giới từ chỉ vị trí \"in front of the bathroom door\" (trước cửa phòng tắm)."
+  },
+  {
+    "unit": 2,
+    "dang": "sap-xep-cau",
+    "de": "between / reading lamp / puts / her bed and the wardrobe / Mai / a",
+    "dap_an": [
+      "Mai puts a reading lamp between her bed and the wardrobe."
+    ],
+    "giai_thich": "Động từ \"puts\" chia theo chủ ngữ số ít \"Mai\" và cần tân ngữ \"a reading lamp\". Giới từ \"between A and B\" dùng để chỉ vị trí ở giữa hai vật (\"between her bed and the wardrobe\")."
+  },
+  {
+    "unit": 2,
+    "dang": "sap-xep-cau",
+    "de": "his bicycle / behind / park / your brother / the town house / does / ?",
+    "dap_an": [
+      "Does your brother park his bicycle behind the town house?"
+    ],
+    "giai_thich": "Câu hỏi Yes/No với chủ ngữ số ít \"your brother\" dùng \"Does + S + V(nguyên thể)\" (\"park\"). Giới từ \"behind\" đứng trước \"the town house\" để chỉ vị trí phía sau ngôi nhà phố."
+  },
+  {
+    "unit": 2,
+    "dang": "viet-lai-cau",
+    "de": "The sofa is in front of the television.",
+    "goi_y": "The television",
+    "dap_an": [
+      "The television is behind the sofa."
+    ],
+    "giai_thich": "Giới từ \"in front of\" (ở phía trước) và \"behind\" (ở phía sau) là cặp giới từ chỉ vị trí ngược chiều nhau: A ở phía trước B thì B ở phía sau A."
+  },
+  {
+    "unit": 2,
+    "dang": "viet-lai-cau",
+    "de": "This blue wardrobe belongs to my sister.",
+    "goi_y": "This is my",
+    "dap_an": [
+      "This is my sister's blue wardrobe."
+    ],
+    "giai_thich": "Cấu trúc \"S + belongs to + người\" (thuộc về ai) được viết lại bằng sở hữu cách \"'s\" đặt ngay sau danh từ chỉ người: \"my sister's blue wardrobe\"."
+  },
+  {
+    "unit": 2,
+    "dang": "viet-lai-cau",
+    "de": "There are five rooms in my grandparents' country house.",
+    "goi_y": "My grandparents' country house",
+    "dap_an": [
+      "My grandparents' country house has five rooms.",
+      "My grandparents' country house has got five rooms.",
+      "My grandparents' country house has 5 rooms.",
+      "My grandparents' country house has got 5 rooms."
+    ],
+    "giai_thich": "Cấu trúc \"There are + số lượng + danh từ số nhiều + in + nơi chốn\" tương đương với \"Nơi chốn + has (got) + số lượng + danh từ số nhiều\". Chủ ngữ \"country house\" là số ít nên dùng \"has\"."
+  },
+  {
+    "unit": 2,
+    "dang": "viet-lai-cau",
+    "de": "Our kitchen doesn't have a dishwasher.",
+    "goi_y": "There",
+    "dap_an": [
+      "There isn't a dishwasher in our kitchen.",
+      "There is not a dishwasher in our kitchen.",
+      "There is no dishwasher in our kitchen."
+    ],
+    "giai_thich": "Câu phủ định \"Nơi chốn + doesn't have + a + danh từ số ít\" chuyển sang cấu trúc tồn tại phủ định là \"There isn't a + danh từ + in + nơi chốn\" (hoặc \"There is no + danh từ...\")."
+  },
+  {
+    "unit": 2,
+    "dang": "viet-lai-cau",
+    "de": "The air conditioner is above the bookshelf.",
+    "goi_y": "The bookshelf",
+    "dap_an": [
+      "The bookshelf is under the air conditioner.",
+      "The bookshelf is below the air conditioner."
+    ],
+    "giai_thich": "\"Above\" (ở phía trên) trái ngược vị trí với \"under\" / \"below\" (ở phía dưới): nếu máy điều hòa ở phía trên giá sách thì giá sách ở phía dưới máy điều hòa."
+  },
+  {
+    "unit": 2,
+    "dang": "viet-lai-cau",
+    "de": "The armchair is beside the reading lamp.",
+    "goi_y": "The reading lamp is next",
+    "dap_an": [
+      "The reading lamp is next to the armchair."
+    ],
+    "giai_thich": "Giới từ \"beside\" đồng nghĩa với cụm giới từ \"next to\" (ở bên cạnh). Khi đổi vị trí hai vật cạnh nhau, ta dùng cấu trúc \"B is next to A\"."
+  },
+  {
+    "unit": 3,
+    "dang": "sap-xep-cau",
+    "de": "at the moment / a funny story / telling / is / Nam / ?",
+    "dap_an": [
+      "Is Nam telling a funny story at the moment?"
+    ],
+    "giai_thich": "Cụm \"at the moment\" là dấu hiệu của thì hiện tại tiếp diễn. Câu hỏi Yes/No với chủ ngữ số ít \"Nam\" có cấu trúc: Is + S + V-ing + tân ngữ + at the moment?"
+  },
+  {
+    "unit": 3,
+    "dang": "sap-xep-cau",
+    "de": "around / wearing / Look! / her neck / Mai / a warm scarf / is",
+    "dap_an": [
+      "Look! Mai is wearing a warm scarf around her neck."
+    ],
+    "giai_thich": "Từ cảm thán \"Look!\" ở đầu câu báo hiệu sự việc đang diễn ra ngay lúc nói nên chia thì hiện tại tiếp diễn \"is wearing\". Cụm \"around her neck\" nghĩa là quàng quanh cổ."
+  },
+  {
+    "unit": 3,
+    "dang": "sap-xep-cau",
+    "de": "right now / doing / your classmates / what / are / ?",
+    "dap_an": [
+      "What are your classmates doing right now?"
+    ],
+    "giai_thich": "Câu hỏi có từ để hỏi ở thì hiện tại tiếp diễn (dấu hiệu \"right now\") với chủ ngữ số nhiều \"your classmates\": What + are + S + V-ing + right now?"
+  },
+  {
+    "unit": 3,
+    "dang": "sap-xep-cau",
+    "de": "her arms / holding / a cute kitten / the little girl / in / is",
+    "dap_an": [
+      "The little girl is holding a cute kitten in her arms."
+    ],
+    "giai_thich": "Chủ ngữ số ít \"The little girl\" đi với động từ hiện tại tiếp diễn \"is holding\" và tân ngữ \"a cute kitten\". Cụm \"in her arms\" nghĩa là ôm trong vòng tay."
+  },
+  {
+    "unit": 3,
+    "dang": "sap-xep-cau",
+    "de": "curly / have / Lan / short / doesn't / hair",
+    "dap_an": [
+      "Lan doesn't have short curly hair.",
+      "Lan does not have short curly hair."
+    ],
+    "giai_thich": "Khi miêu tả mái tóc bằng động từ \"have\", tính từ chỉ độ dài (\"short\") luôn đứng trước tính từ chỉ kiểu dáng (\"curly\") rồi mới đến danh từ không đếm được \"hair\"."
+  },
+  {
+    "unit": 3,
+    "dang": "sap-xep-cau",
+    "de": "friendly / new students / always / our class monitor / to / is",
+    "dap_an": [
+      "Our class monitor is always friendly to new students."
+    ],
+    "giai_thich": "Miêu tả tính cách với động từ to be: chủ ngữ số ít \"Our class monitor\" + \"is\" + trạng từ tần suất \"always\" + cụm tính từ \"friendly to new students\" (thân thiện với học sinh mới)."
+  },
+  {
+    "unit": 3,
+    "dang": "viet-lai-cau",
+    "de": "Mai's hair is long and straight.",
+    "goi_y": "Mai has",
+    "dap_an": [
+      "Mai has long straight hair.",
+      "Mai has long, straight hair.",
+      "Mai has long and straight hair.",
+      "Mai has got long straight hair.",
+      "Mai has got long, straight hair.",
+      "Mai has got long and straight hair."
+    ],
+    "giai_thich": "Câu miêu tả ngoại hình \"Sở hữu + hair + is + tính từ 1 + and + tính từ 2\" chuyển sang \"S + has (got) + độ dài + kiểu tóc + hair\" (\"hair\" không đếm được nên không dùng mạo từ \"a\")."
+  },
+  {
+    "unit": 3,
+    "dang": "viet-lai-cau",
+    "de": "My little sister has big brown eyes.",
+    "goi_y": "My little sister's eyes",
+    "dap_an": [
+      "My little sister's eyes are big and brown.",
+      "My little sister's eyes are brown and big."
+    ],
+    "giai_thich": "Khi chuyển danh từ số nhiều \"My little sister's eyes\" lên làm chủ ngữ, ta dùng động từ to be số nhiều \"are\" kết hợp hai tính từ nối bằng \"and\" (\"big and brown\")."
+  },
+  {
+    "unit": 3,
+    "dang": "viet-lai-cau",
+    "de": "Look! Hoa is in her new school uniform.",
+    "goi_y": "Look! Hoa is",
+    "dap_an": [
+      "Look! Hoa is wearing her new school uniform.",
+      "Look! Hoa is dressed in her new school uniform."
+    ],
+    "giai_thich": "Cấu trúc \"be in + trang phục\" đồng nghĩa với \"be wearing + trang phục\" (đang mặc trang phục gì), phù hợp với dấu hiệu hiện tại tiếp diễn \"Look!\"."
+  },
+  {
+    "unit": 3,
+    "dang": "viet-lai-cau",
+    "de": "You are very kind to help me with my English homework.",
+    "goi_y": "It is",
+    "dap_an": [
+      "It is very kind of you to help me with my English homework.",
+      "It is kind of you to help me with my English homework."
+    ],
+    "giai_thich": "Khi nhận xét về tính cách tốt bụng của ai qua một hành động, \"You are (very) kind to + V\" được viết lại bằng cấu trúc \"It is (very) kind of you to + V\"."
+  },
+  {
+    "unit": 3,
+    "dang": "viet-lai-cau",
+    "de": "There are four boys playing basketball in the schoolyard at the moment.",
+    "goi_y": "Four boys",
+    "dap_an": [
+      "Four boys are playing basketball in the schoolyard at the moment."
+    ],
+    "giai_thich": "Cấu trúc \"There are + chủ ngữ số nhiều + V-ing...\" khi đưa chủ ngữ \"Four boys\" lên đầu câu với dấu hiệu \"at the moment\" sẽ chia ở thì hiện tại tiếp diễn \"are playing\"."
+  },
+  {
+    "unit": 3,
+    "dang": "viet-lai-cau",
+    "de": "We plan to visit the science club this Saturday.",
+    "goi_y": "We are",
+    "dap_an": [
+      "We are visiting the science club this Saturday.",
+      "We are going to visit the science club this Saturday.",
+      "We are planning to visit the science club this Saturday."
+    ],
+    "giai_thich": "Trong chương trình lớp 6 (Unit 3), thì hiện tại tiếp diễn (\"are visiting\") hoặc \"are going to visit\" được dùng để diễn tả kế hoạch đã định sẵn trong tương lai gần (\"this Saturday\")."
+  },
+  {
+    "unit": 4,
+    "dang": "sap-xep-cau",
+    "de": "noisier / village road / are / that / than / the main streets",
+    "dap_an": [
+      "The main streets are noisier than that village road."
+    ],
+    "giai_thich": "Động từ số nhiều \"are\" đi với chủ ngữ số nhiều \"The main streets\"; từ chỉ định số ít \"that\" đi với \"village road\". Tính từ hai âm tiết tận cùng bằng -y (\"noisy\") đổi thành \"noisier\" trong so sánh hơn."
+  },
+  {
+    "unit": 4,
+    "dang": "sap-xep-cau",
+    "de": "more / small village shops / is / convenient / this new supermarket / than",
+    "dap_an": [
+      "This new supermarket is more convenient than small village shops."
+    ],
+    "giai_thich": "Chủ ngữ số ít \"This new supermarket\" đi với động từ \"is\". \"Convenient\" là tính từ dài nên cấu trúc so sánh hơn là \"is more convenient than + đối tượng so sánh\"."
+  },
+  {
+    "unit": 4,
+    "dang": "sap-xep-cau",
+    "de": "those / better / bread at this bakery / than / packaged cakes / is",
+    "dap_an": [
+      "Bread at this bakery is better than those packaged cakes."
+    ],
+    "giai_thich": "Danh từ không đếm được \"Bread at this bakery\" đi với động từ số ít \"is\", còn \"those\" đi với danh từ số nhiều \"packaged cakes\". \"Better\" là dạng so sánh hơn bất quy tắc của \"good\"."
+  },
+  {
+    "unit": 4,
+    "dang": "sap-xep-cau",
+    "de": "these narrow streets / more / the central square / is / crowded / than / ?",
+    "dap_an": [
+      "Is the central square more crowded than these narrow streets?"
+    ],
+    "giai_thich": "Câu hỏi Yes/No với động từ số ít \"Is\" cần chủ ngữ số ít \"the central square\". Tính từ \"crowded\" dùng dạng so sánh hơn \"more crowded than\" trước cụm số nhiều \"these narrow streets\"."
+  },
+  {
+    "unit": 4,
+    "dang": "sap-xep-cau",
+    "de": "modern train / are / this / worse / old city buses / than",
+    "dap_an": [
+      "Old city buses are worse than this modern train."
+    ],
+    "giai_thich": "Động từ \"are\" đi với chủ ngữ số nhiều \"Old city buses\", còn \"this\" đi với danh từ số ít \"modern train\". \"Worse\" là dạng so sánh hơn bất quy tắc của \"bad\", theo sau bởi \"than\"."
+  },
+  {
+    "unit": 4,
+    "dang": "sap-xep-cau",
+    "de": "the way / tell me / could / the ancient temple / to / you / ?",
+    "dap_an": [
+      "Could you tell me the way to the ancient temple?"
+    ],
+    "giai_thich": "Mẫu câu hỏi đường lịch sự trong Unit 4 có cấu trúc cố định: \"Could you tell me the way to + địa điểm?\" (Bạn có thể chỉ cho tôi đường tới ngôi đền cổ được không?)."
+  },
+  {
+    "unit": 4,
+    "dang": "viet-lai-cau",
+    "de": "Le Loi Street is wider than Hang Gai Street.",
+    "goi_y": "Hang Gai Street",
+    "dap_an": [
+      "Hang Gai Street is narrower than Le Loi Street."
+    ],
+    "giai_thich": "Khi đảo vị trí hai đối tượng trong câu so sánh hơn, ta dùng tính từ trái nghĩa: \"wide\" (rộng) trái nghĩa với \"narrow\" (hẹp), dạng so sánh hơn là \"narrower than\"."
+  },
+  {
+    "unit": 4,
+    "dang": "viet-lai-cau",
+    "de": "The local market is cheaper than the new shopping centre.",
+    "goi_y": "The new shopping centre",
+    "dap_an": [
+      "The new shopping centre is more expensive than the local market."
+    ],
+    "giai_thich": "Tính từ ngắn \"cheap\" (rẻ) trái nghĩa với tính từ dài \"expensive\" (đắt). Khi chuyển \"The new shopping centre\" lên đầu câu, ta dùng so sánh hơn của tính từ dài: \"is more expensive than\"."
+  },
+  {
+    "unit": 4,
+    "dang": "viet-lai-cau",
+    "de": "My neighbourhood is quieter than your neighbourhood.",
+    "goi_y": "Your neighbourhood",
+    "dap_an": [
+      "Your neighbourhood is noisier than my neighbourhood.",
+      "Your neighbourhood is noisier than mine.",
+      "Your neighbourhood is noisier than my neighborhood."
+    ],
+    "giai_thich": "Trái nghĩa với \"quiet\" (yên tĩnh) là \"noisy\" (ồn ào), khi sang so sánh hơn đổi -y thành -ier (\"noisier than\"). Cuối câu có thể dùng \"my neighbourhood\" hoặc đại từ sở hữu \"mine\"."
+  },
+  {
+    "unit": 4,
+    "dang": "viet-lai-cau",
+    "de": "Hoa Binh Cinema is better than Sao Mai Cinema.",
+    "goi_y": "Sao Mai Cinema",
+    "dap_an": [
+      "Sao Mai Cinema is worse than Hoa Binh Cinema."
+    ],
+    "giai_thich": "\"Better\" là so sánh hơn của \"good\" (tốt); khi đổi chủ ngữ ngược lại, ta dùng tính từ trái nghĩa \"bad\" (tệ) với dạng so sánh hơn bất quy tắc là \"worse than\"."
+  },
+  {
+    "unit": 4,
+    "dang": "viet-lai-cau",
+    "de": "Could you tell me how to get to the railway station?",
+    "goi_y": "Could you tell me the",
+    "dap_an": [
+      "Could you tell me the way to the railway station?"
+    ],
+    "giai_thich": "Hai mẫu câu hỏi đường lịch sự \"Could you tell me how to get to + địa điểm?\" và \"Could you tell me the way to + địa điểm?\" hoàn toàn tương đương nhau."
+  },
+  {
+    "unit": 4,
+    "dang": "viet-lai-cau",
+    "de": "Let's visit the art gallery this afternoon.",
+    "goi_y": "Shall we",
+    "dap_an": [
+      "Shall we visit the art gallery this afternoon?"
+    ],
+    "giai_thich": "Câu rủ rê, gợi ý \"Let's + V(nguyên thể).\" được viết lại tương đương bằng câu hỏi gợi ý \"Shall we + V(nguyên thể)?\" (kết thúc bằng dấu chấm hỏi)."
+  },
+  {
+    "unit": 5,
+    "dang": "sap-xep-cau",
+    "de": "on / drop / tourists / the clean beach / mustn't / litter",
+    "dap_an": [
+      "Tourists mustn't drop litter on the clean beach.",
+      "Tourists must not drop litter on the clean beach."
+    ],
+    "giai_thich": "Cấu trúc cấm đoán \"S + mustn't (must not) + V(nguyên thể)\" dùng để nêu quy định bảo vệ thiên nhiên: du khách không được xả rác (\"drop litter\") trên bãi biển sạch."
+  },
+  {
+    "unit": 5,
+    "dang": "sap-xep-cau",
+    "de": "some plasters / keep / your backpack / must / in / you",
+    "dap_an": [
+      "You must keep some plasters in your backpack."
+    ],
+    "giai_thich": "Động từ khuyết thiếu \"must\" đi với động từ nguyên thể \"keep\" để chỉ điều cần thiết khi đi du lịch: \"keep some plasters in your backpack\" (để vài miếng băng cá nhân trong ba lô)."
+  },
+  {
+    "unit": 5,
+    "dang": "sap-xep-cau",
+    "de": "suncream / do / how much / for the beach trip / we / need / ?",
+    "dap_an": [
+      "How much suncream do we need for the beach trip?"
+    ],
+    "giai_thich": "\"Suncream\" (kem chống nắng) là danh từ không đếm được nên đi ngay sau \"How much\" trong câu hỏi lượng: How much + danh từ không đếm được + do + we + need...?"
+  },
+  {
+    "unit": 5,
+    "dang": "sap-xep-cau",
+    "de": "in / islands / how many / Ha Long Bay / there / are / ?",
+    "dap_an": [
+      "How many islands are there in Ha Long Bay?"
+    ],
+    "giai_thich": "\"Islands\" là danh từ đếm được số nhiều nên dùng với \"How many\" và cấu trúc đảo câu hỏi tồn tại \"are there\": \"How many islands are there in Ha Long Bay?\"."
+  },
+  {
+    "unit": 5,
+    "dang": "sap-xep-cau",
+    "de": "fresh water / carries / in / a little / his green bottle / he",
+    "dap_an": [
+      "He carries a little fresh water in his green bottle."
+    ],
+    "giai_thich": "Lượng từ \"a little\" (một ít) dùng trước danh từ không đếm được \"fresh water\". Chủ ngữ số ít \"He\" đi với động từ hiện tại đơn \"carries\"."
+  },
+  {
+    "unit": 5,
+    "dang": "sap-xep-cau",
+    "de": "waterproof coats / near / wear / must / the big waterfall / we / ?",
+    "dap_an": [
+      "Must we wear waterproof coats near the big waterfall?"
+    ],
+    "giai_thich": "Câu hỏi với động từ khuyết thiếu \"Must\" đảo \"Must\" lên trước chủ ngữ \"we\", theo sau là động từ nguyên thể \"wear\", tân ngữ \"waterproof coats\" và cụm chỉ vị trí \"near the big waterfall\"."
+  },
+  {
+    "unit": 5,
+    "dang": "viet-lai-cau",
+    "de": "You mustn't swim near the high waterfall.",
+    "goi_y": "Don't",
+    "dap_an": [
+      "Don't swim near the high waterfall."
+    ],
+    "giai_thich": "Câu cấm đoán \"You mustn't + V(nguyên thể)\" được viết lại tương đương bằng câu mệnh lệnh phủ định \"Don't + V(nguyên thể)\"."
+  },
+  {
+    "unit": 5,
+    "dang": "viet-lai-cau",
+    "de": "You are not allowed to litter in the national park.",
+    "goi_y": "You",
+    "dap_an": [
+      "You mustn't litter in the national park.",
+      "You must not litter in the national park.",
+      "You can't litter in the national park.",
+      "You cannot litter in the national park."
+    ],
+    "giai_thich": "Cấu trúc \"be not allowed to + V\" (không được phép làm gì) đồng nghĩa với động từ khuyết thiếu chỉ sự cấm đoán \"mustn't / must not + V(nguyên thể)\"."
+  },
+  {
+    "unit": 5,
+    "dang": "viet-lai-cau",
+    "de": "It is necessary for tourists to follow the guide in the dark cave.",
+    "goi_y": "Tourists",
+    "dap_an": [
+      "Tourists must follow the guide in the dark cave.",
+      "Tourists have to follow the guide in the dark cave.",
+      "Tourists need to follow the guide in the dark cave."
+    ],
+    "giai_thich": "Cấu trúc \"It is necessary (for O) to + V\" (cần thiết phải làm gì) được viết lại bằng \"S + must + V(nguyên thể)\" (hoặc \"have to / need to + V\")."
+  },
+  {
+    "unit": 5,
+    "dang": "viet-lai-cau",
+    "de": "We must bring waterproof coats for the boat trip.",
+    "goi_y": "It is necessary",
+    "dap_an": [
+      "It is necessary for us to bring waterproof coats for the boat trip.",
+      "It is necessary to bring waterproof coats for the boat trip."
+    ],
+    "giai_thich": "Câu \"S + must + V(nguyên thể)\" khi chuyển sang chủ ngữ giả \"It\" dùng cấu trúc \"It is necessary (for + tân ngữ) + to V(nguyên thể)\" (\"we\" đổi thành tân ngữ \"us\" sau \"for\")."
+  },
+  {
+    "unit": 5,
+    "dang": "viet-lai-cau",
+    "de": "There is no fresh water in my backpack.",
+    "goi_y": "There isn't",
+    "dap_an": [
+      "There isn't any fresh water in my backpack."
+    ],
+    "giai_thich": "\"No + danh từ không đếm được\" trong câu khẳng định tương đương với \"not any + danh từ không đếm được\" trong câu phủ định (\"There isn't any fresh water...\")."
+  },
+  {
+    "unit": 5,
+    "dang": "viet-lai-cau",
+    "de": "Viet Nam has many amazing natural wonders.",
+    "goi_y": "There are",
+    "dap_an": [
+      "There are many amazing natural wonders in Viet Nam.",
+      "There are a lot of amazing natural wonders in Viet Nam.",
+      "There are lots of amazing natural wonders in Viet Nam."
+    ],
+    "giai_thich": "\"Wonders\" là danh từ đếm được số nhiều nên \"Viet Nam has many...\" được viết lại bằng cấu trúc \"There are + many + cụm danh từ số nhiều + in Viet Nam\"."
+  },
+  {
+    "unit": 6,
+    "dang": "sap-xep-cau",
+    "de": "with / our living room / should / pink peach blossom / we / decorate",
+    "dap_an": [
+      "We should decorate our living room with pink peach blossom."
+    ],
+    "giai_thich": "Động từ khuyết thiếu \"should\" cộng động từ nguyên thể \"decorate\" để nêu việc nên làm dịp Tết. Cấu trúc \"decorate + nơi chốn + with + vật trang trí\" nghĩa là trang trí phòng khách bằng hoa đào hồng."
+  },
+  {
+    "unit": 6,
+    "dang": "sap-xep-cau",
+    "de": "on / spend / all your lucky money / shouldn't / toys / you",
+    "dap_an": [
+      "You shouldn't spend all your lucky money on toys.",
+      "You should not spend all your lucky money on toys."
+    ],
+    "giai_thich": "Lời khuyên không nên làm gì dùng \"shouldn't (should not) + V(nguyên thể)\". Động từ \"spend\" đi với giới từ \"on\": \"spend all your lucky money on toys\" (tiêu hết tiền lì xì vào đồ chơi)."
+  },
+  {
+    "unit": 6,
+    "dang": "sap-xep-cau",
+    "de": "our relatives / at Tet / visit / we / should / ?",
+    "dap_an": [
+      "Should we visit our relatives at Tet?"
+    ],
+    "giai_thich": "Câu hỏi xin lời khuyên với \"Should\" có cấu trúc: Should + chủ ngữ (\"we\") + V(nguyên thể) (\"visit\") + tân ngữ (\"our relatives\") + cụm thời gian \"at Tet\"?"
+  },
+  {
+    "unit": 6,
+    "dang": "sap-xep-cau",
+    "de": "yellow apricot blossoms / buys / for / some / our house / my mother",
+    "dap_an": [
+      "My mother buys some yellow apricot blossoms for our house."
+    ],
+    "giai_thich": "Trong câu khẳng định, lượng từ \"some\" đứng trước cụm danh từ số nhiều \"yellow apricot blossoms\". Chủ ngữ số ít \"My mother\" đi với động từ thêm -s \"buys\"."
+  },
+  {
+    "unit": 6,
+    "dang": "sap-xep-cau",
+    "de": "sweets / in / doesn't / that gift box / any / she / put",
+    "dap_an": [
+      "She doesn't put any sweets in that gift box.",
+      "She does not put any sweets in that gift box."
+    ],
+    "giai_thich": "Trong câu phủ định (\"doesn't put\"), ta dùng \"any\" trước danh từ số nhiều \"sweets\". Cấu trúc \"put + vật + in + nơi chốn\" diễn tả việc bỏ bánh kẹo vào hộp quà."
+  },
+  {
+    "unit": 6,
+    "dang": "sap-xep-cau",
+    "de": "in front of / kumquat trees / there / any / the pagoda / are / ?",
+    "dap_an": [
+      "Are there any kumquat trees in front of the pagoda?"
+    ],
+    "giai_thich": "Câu hỏi tồn tại số nhiều dùng \"Are there + any + danh từ số nhiều (kumquat trees)\", theo sau là cụm giới từ chỉ vị trí \"in front of the pagoda\" (phía trước ngôi chùa)."
+  },
+  {
+    "unit": 6,
+    "dang": "viet-lai-cau",
+    "de": "It is a good idea for children to behave well at Tet.",
+    "goi_y": "Children",
+    "dap_an": [
+      "Children should behave well at Tet.",
+      "Children ought to behave well at Tet.",
+      "Children had better behave well at Tet."
+    ],
+    "giai_thich": "Cấu trúc đưa ra lời khuyên \"It is a good idea (for O) to + V\" tương đương với \"S + should + V(nguyên thể)\" (trẻ em nên cư xử ngoan ngoãn vào dịp Tết)."
+  },
+  {
+    "unit": 6,
+    "dang": "viet-lai-cau",
+    "de": "It isn't a good idea for Nam to eat so many sweets at Tet.",
+    "goi_y": "Nam",
+    "dap_an": [
+      "Nam shouldn't eat so many sweets at Tet.",
+      "Nam should not eat so many sweets at Tet.",
+      "Nam ought not to eat so many sweets at Tet.",
+      "Nam had better not eat so many sweets at Tet."
+    ],
+    "giai_thich": "Cấu trúc khuyên can \"It isn't a good idea (for O) to + V\" được viết lại bằng động từ khuyết thiếu phủ định \"S + shouldn't (should not) + V(nguyên thể)\"."
+  },
+  {
+    "unit": 6,
+    "dang": "viet-lai-cau",
+    "de": "You should buy a new calendar for your grandparents.",
+    "goi_y": "Why don't",
+    "dap_an": [
+      "Why don't you buy a new calendar for your grandparents?"
+    ],
+    "giai_thich": "Câu khuyên bảo \"You should + V(nguyên thể).\" được chuyển sang câu hỏi gợi ý tương đương \"Why don't you + V(nguyên thể)?\" (nhớ dùng dấu chấm hỏi ở cuối câu)."
+  },
+  {
+    "unit": 6,
+    "dang": "viet-lai-cau",
+    "de": "We have no red envelopes at home.",
+    "goi_y": "We don't",
+    "dap_an": [
+      "We don't have any red envelopes at home."
+    ],
+    "giai_thich": "\"Have no + danh từ số nhiều\" đồng nghĩa với \"don't have any + danh từ số nhiều\" vì \"any\" được dùng thay cho \"some/no\" trong câu phủ định."
+  },
+  {
+    "unit": 6,
+    "dang": "viet-lai-cau",
+    "de": "Our living room has some pink peach blossoms.",
+    "goi_y": "There are",
+    "dap_an": [
+      "There are some pink peach blossoms in our living room."
+    ],
+    "giai_thich": "Câu khẳng định \"Nơi chốn + has + some + danh từ số nhiều\" chuyển sang cấu trúc tồn tại khẳng định là \"There are + some + danh từ số nhiều + in + nơi chốn\"."
+  },
+  {
+    "unit": 6,
+    "dang": "viet-lai-cau",
+    "de": "Why don't we help our mum clean the house before Tet?",
+    "goi_y": "We",
+    "dap_an": [
+      "We should help our mum clean the house before Tet.",
+      "We ought to help our mum clean the house before Tet.",
+      "We can help our mum clean the house before Tet.",
+      "We could help our mum clean the house before Tet."
+    ],
+    "giai_thich": "Câu hỏi gợi ý cùng làm việc gì \"Why don't we + V(nguyên thể)?\" được viết lại thành câu trần thuật khuyên nhủ \"We should + V(nguyên thể).\"."
+  }
+]

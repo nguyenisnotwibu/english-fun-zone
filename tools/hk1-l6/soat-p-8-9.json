@@ -1,0 +1,13 @@
+[
+ {
+  "i": 39,
+  "van_de": "Còn cách sắp xếp đúng thứ hai (đảo hai vế so sánh).",
+  "sua": {
+   "dap_an": [
+    "Is the central square more crowded than these narrow streets?",
+    "Are these narrow streets more crowded than the central square?"
+   ]
+  },
+  "model": "claude-code (soát tay vì Opus agy hết hạn mức)"
+ }
+]
