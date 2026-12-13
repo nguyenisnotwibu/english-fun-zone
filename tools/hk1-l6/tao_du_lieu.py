@@ -117,7 +117,11 @@ def main():
     vocab = []
     for u in range(1, 7):
         for t in doc(NGUON / f"unit-{u}.json"):
-            vocab.append({"u": u, "w": t["word"], "p": t["pos"], "ipa": t["ipa"], "vi": t["meaning_vi"], "ex": t["example"]})
+            v = {"u": u, "w": t["word"], "p": t["pos"], "ipa": t["ipa"], "vi": t["meaning_vi"], "ex": t["example"]}
+            anh = f"assets/img/hk1-l6/u{u}-" + re.sub(r"[^a-z0-9]+", "-", t["word"].lower()).strip("-") + ".webp"
+            if (GOC / anh).exists():  # tranh: thả file đúng tên vào assets/img/hk1-l6/ rồi chạy lại script này
+                v["img"] = anh
+            vocab.append(v)
     du_lieu = {
         "meta": {"subject": "Tiếng Anh 6", "book": "Global Success 6", "year": "2026 – 2027",
                  "units": {str(u["unit"]): u["ten"] for u in lt}, "dang": TEN_DANG, "huong_dan": HUONG_DAN},
@@ -128,7 +132,7 @@ def main():
     for de in de_on():
         (GOC / f"data/{de['id']}.js").write_text("(window.HK1L6=window.HK1L6||{exams:[]}).exams.push(" + json.dumps(de, ensure_ascii=False, separators=(",", ":")) + ");\n", encoding="utf-8")
         print(de["id"], de["n"], "câu")
-    print("hk1-l6.js:", len(vocab), "từ,", len(du_lieu["practice"]), "nhóm luyện,", sum(len(g["items"]) for g in du_lieu["practice"]), "câu")
+    print("hk1-l6.js:", len(vocab), "từ (", sum("img" in v for v in vocab), "có tranh),", len(du_lieu["practice"]), "nhóm luyện,", sum(len(g["items"]) for g in du_lieu["practice"]), "câu")
 
 
 if __name__ == "__main__":

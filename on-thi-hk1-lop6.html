@@ -48,11 +48,15 @@ header{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:6px 0}
 .prog i{display:block;height:100%;background:linear-gradient(90deg,var(--teal),var(--green));width:0;transition:.3s}
 /* flashcard */
 .fcwrap{perspective:1000px;margin:12px auto;max-width:520px}
-.fcard{position:relative;height:280px;transform-style:preserve-3d;transition:transform .5s;cursor:pointer}
+.fcard{position:relative;height:360px;transform-style:preserve-3d;transition:transform .5s;cursor:pointer}
 .fcard.flip{transform:rotateY(180deg)}
 .face{position:absolute;inset:0;backface-visibility:hidden;border-radius:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:22px;text-align:center;box-shadow:0 8px 0 rgba(0,0,0,.14)}
 .face.f{background:linear-gradient(135deg,#7c3aed,#c084fc);color:#fff}
 .face.b{background:linear-gradient(135deg,#0ea5e9,#22d3aa);color:#fff;transform:rotateY(180deg)}
+.face .anh{width:min(150px,42vw);height:min(150px,42vw);object-fit:contain;background:#fff;border-radius:18px;padding:6px;margin-bottom:10px;box-shadow:0 4px 0 rgba(0,0,0,.12)}
+.face.co-anh{justify-content:flex-start;padding-top:40px}
+.vt img{width:44px;height:44px;object-fit:contain;border-radius:8px;background:#fff;border:1px solid #eee;vertical-align:middle}
+.qbox img{display:block;margin:0 auto 8px;width:140px;height:140px;object-fit:contain;background:#fff;border-radius:16px;border:2px solid #eee}
 .face .w{font-family:'Baloo 2';font-size:clamp(26px,6vw,40px);font-weight:800;line-height:1.1}
 .face .p{margin-top:8px;font-size:13px;background:rgba(255,255,255,.22);border-radius:20px;padding:3px 12px}
 .face .ex{margin-top:14px;font-size:14px;opacity:.95;font-style:italic}
@@ -137,7 +141,7 @@ mark.hl,.hl-save{background:#fde047;color:#1f1d4a;border-radius:3px;cursor:point
 #trbox .def{font-size:13.5px;margin-top:4px}
 #trbox .def i{color:#c4b5fd;margin-right:4px}
 @media(max-width:900px){.split{display:block}.split .passage{position:static;max-height:none;margin:10px 0}.split .opts{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}}
-@media(max-width:560px){.fcard{height:250px}.card{padding:13px}.opts{grid-template-columns:1fr}}
+@media(max-width:560px){.fcard{height:340px}.card{padding:13px}.opts{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -198,16 +202,16 @@ function rFC(){
     UNITS.forEach(u=>{
       const names=Object.fromEntries(UNITS.map(n=>[n,'UNIT '+n+' – '+String(D.meta.units[n]).toUpperCase()]));
       if(fc.unit!=='all'&&+fc.unit!==u)return;
-      h+=`<div class="uhead">${names[u]}</div><table class="vt"><tr><th>#</th><th>Từ vựng</th><th>Loại</th><th>Nghĩa</th></tr>`+
-      D.vocab.filter(v=>v.u===u).map((v,i)=>`<tr class="${S.known[v.w]?'k':''}"><td>${i+1}</td><td><b>${esc(v.w)}</b> <small class="sub">/${esc(v.ipa)}/</small> <button data-a="say" data-v="${esc(v.w)}" style="background:none;font-size:14px">🔊</button></td><td>${v.p}</td><td>${esc(v.vi)}</td></tr>`).join('')+`</table>`;
+      h+=`<div class="uhead">${names[u]}</div><table class="vt"><tr><th>#</th><th></th><th>Từ vựng</th><th>Loại</th><th>Nghĩa</th></tr>`+
+      D.vocab.filter(v=>v.u===u).map((v,i)=>`<tr class="${S.known[v.w]?'k':''}"><td>${i+1}</td><td>${v.img?`<img src="${esc(v.img)}" alt="" loading="lazy">`:''}</td><td><b>${esc(v.w)}</b> <small class="sub">/${esc(v.ipa)}/</small> <button data-a="say" data-v="${esc(v.w)}" style="background:none;font-size:14px">🔊</button></td><td>${v.p}</td><td>${esc(v.vi)}</td></tr>`).join('')+`</table>`;
     });
     view.innerHTML=h+`</div>`;return;
   }
   if(!fc.list.length){view.innerHTML=h+`<div class="card"><h2>🎉 Không còn thẻ nào!</h2><p class="sub">Bạn đã nhớ hết từ trong nhóm này.</p><button class="btn" data-a="fc-reset">Học lại từ đầu</button></div>`;return}
   const v=fc.list[fc.i],front=fc.dir==='en'?v.w:v.vi,back=fc.dir==='en'?v.vi:v.w;
   h+=`<div class="card"><div class="fcwrap"><div class="fcard ${fc.flip?'flip':''}" data-a="flip">
-    <div class="face f"><span class="unitdot">Unit ${v.u}</span>${S.known[v.w]?'<span class="known">✅</span>':''}<div class="w">${esc(front)}</div><div class="p">${v.p}${fc.dir==='en'?' · /'+esc(v.ipa)+'/':''}</div><div class="hint">Bấm để lật</div></div>
-    <div class="face b"><span class="unitdot">Unit ${v.u}</span><div class="w">${esc(back)}</div><div class="p">${fc.dir==='en'?'Nghĩa':v.p}</div><div class="ex">“${esc(v.ex)}”</div></div>
+    <div class="face f ${v.img?'co-anh':''}"><span class="unitdot">Unit ${v.u}</span>${v.img?`<img class="anh" src="${esc(v.img)}" alt="" loading="lazy">`:''}${S.known[v.w]?'<span class="known">✅</span>':''}<div class="w">${esc(front)}</div><div class="p">${v.p}${fc.dir==='en'?' · /'+esc(v.ipa)+'/':''}</div><div class="hint">Bấm để lật</div></div>
+    <div class="face b ${v.img?'co-anh':''}"><span class="unitdot">Unit ${v.u}</span>${v.img?`<img class="anh" src="${esc(v.img)}" alt="" loading="lazy">`:''}<div class="w">${esc(back)}</div><div class="p">${fc.dir==='en'?'Nghĩa':v.p}</div><div class="ex">“${esc(v.ex)}”</div></div>
   </div></div>
   <div class="row" style="justify-content:center"><button class="btn sec" data-a="say" data-v="${esc(v.w)}">🔊 Nghe</button><button class="btn sec" data-a="fc-prev">← Trước</button><span class="sub" style="margin:0">${fc.i+1}/${fc.list.length}</span><button class="btn sec" data-a="fc-next">Sau →</button></div>
   <div class="row" style="justify-content:center;margin-top:12px"><button class="btn no" data-a="fc-no">✗ Chưa nhớ</button><button class="btn ok" data-a="fc-yes">✓ Đã nhớ</button></div>
@@ -265,7 +269,7 @@ function gDraw(){
   if(T==='quiz'){
     const v=q.v,en=q.dir==='en',key=en?'vi':'w';
     if(!q.opts)q.opts=shuffle([v].concat(others(v,3,key)));
-    h+=`<div class="qbox"><small>${en?'Chọn nghĩa đúng':'Chọn từ tiếng Anh đúng'} · ${v.p}</small>${esc(en?v.w:v.vi)}</div><div class="opts">`+
+    h+=`<div class="qbox">${v.img?`<img src="${esc(v.img)}" alt="">`:''}<small>${en?'Chọn nghĩa đúng':'Chọn từ tiếng Anh đúng'} · ${v.p}</small>${esc(en?v.w:v.vi)}</div><div class="opts">`+
       q.opts.map((o,i)=>`<button class="opt ${q.pick!=null?(o.w===v.w?'ok':(q.pick===i?'no':'')):''}" ${q.pick!=null?'disabled':''} data-a="g-pick" data-v="${i}"><b>${L[i]}</b><span>${esc(en?o.vi:o.w)}</span></button>`).join('')+'</div>';
   }else if(T==='type'){
     h+=`<div class="qbox"><small>Gõ từ/cụm từ tiếng Anh · ${q.p}</small>${esc(q.vi)}</div><div class="mask">${esc(q.hint?q.w.replace(/[^ -]/g,(c,i)=>i<q.hint?c:'_'):q.w.replace(/[^ -]/g,'_'))}</div>
