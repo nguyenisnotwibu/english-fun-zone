@@ -1,0 +1,32 @@
+[
+ {
+  "i": 53,
+  "van_de": "Từ 'grandpa' được dùng như tên riêng (không có 'my' đi trước) nên phải viết hoa là 'Grandpa'. Nếu để chữ thường, học sinh có thể coi phần C là lỗi chính tả, khiến câu có hai đáp án sai.",
+  "sua": {
+   "de": "[A]Please[/A] walk quietly [B]into[/B] the house because [C]Grandpa[/C] [D]sleeps[/D] now.",
+   "lua_chon": [
+    "Please",
+    "into",
+    "Grandpa",
+    "sleeps"
+   ],
+   "giai_thich": "Lời nhắc 'Please walk quietly' cùng trạng từ 'now' cho biết việc ông đang ngủ diễn ra ngay lúc nói. Cần chia thì hiện tại tiếp diễn cho chủ ngữ số ít 'Grandpa', sửa 'sleeps' thành 'is sleeping'."
+  }
+ },
+ {
+  "i": 107,
+  "van_de": "Lỗi được chọn chưa thật sự sai: 'some' vẫn dùng được trong câu hỏi Yes/No khi người hỏi mong câu trả lời 'có' (ví dụ 'Do they sell some apricot blossoms?' vẫn là tiếng Anh tự nhiên). Như vậy câu này không có lỗi sai rõ ràng duy nhất. Nên đổi D thành 'much': 'much' không đi với danh từ đếm được số nhiều, nên sai chắc chắn.",
+  "sua": {
+   "de": "[A]Do[/A] the flower markets [B]in[/B] your town [C]sell[/C] [D]much[/D] yellow apricot blossoms?",
+   "lua_chon": [
+    "Do",
+    "in",
+    "sell",
+    "much"
+   ],
+   "dap_an": 3,
+   "sua": "any",
+   "giai_thich": "'Blossoms' là danh từ đếm được số nhiều, nên không dùng được với 'much' (chỉ đi với danh từ không đếm được). Trong câu hỏi Yes/No, ta dùng 'any' trước danh từ số nhiều. Cần sửa 'much' thành 'any' (dùng 'many' cũng được chấp nhận)."
+  }
+ }
+]
