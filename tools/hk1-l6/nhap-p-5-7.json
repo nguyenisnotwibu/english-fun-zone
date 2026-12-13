@@ -1,0 +1,974 @@
+[
+ {
+  "unit": 1,
+  "dang": "bien-bao",
+  "bien": "SCHOOL LIBRARY - OPEN MONDAY TO FRIDAY (7:30 A.M. - 4:30 P.M.), CLOSED AT WEEKENDS",
+  "de": "What does the notice say?",
+  "lua_chon": [
+   "Students can read books in the library every day.",
+   "The library opens at half past seven on Sunday.",
+   "Students cannot go to the library on Saturday and Sunday.",
+   "The library is only open in the afternoon."
+  ],
+  "dap_an": 2,
+  "giai_thich": "Thông báo ghi 'CLOSED AT WEEKENDS' (đóng cửa vào cuối tuần, tức là thứ Bảy và Chủ nhật). Vì vậy học sinh không thể đến thư viện vào hai ngày này."
+ },
+ {
+  "unit": 1,
+  "dang": "bien-bao",
+  "bien": "WEAR YOUR SCHOOL UNIFORM FROM MONDAY TO FRIDAY",
+  "de": "What does the notice say?",
+  "lua_chon": [
+   "Students wear uniforms on school days from Monday to Friday.",
+   "Students never wear uniforms at school.",
+   "Students only wear uniforms on Monday.",
+   "Students buy new uniforms every Friday."
+  ],
+  "dap_an": 0,
+  "giai_thich": "Thông báo yêu cầu 'WEAR YOUR SCHOOL UNIFORM FROM MONDAY TO FRIDAY' (mặc đồng phục trường từ thứ Hai đến thứ Sáu). Do đó phương án đúng là học sinh mặc đồng phục vào các ngày học từ thứ Hai đến thứ Sáu."
+ },
+ {
+  "unit": 1,
+  "dang": "bien-bao",
+  "bien": "MATHS EXAM ROOM - NO CALCULATORS",
+  "de": "What does the sign say?",
+  "lua_chon": [
+   "You need to bring two calculators to the Maths exam.",
+   "You cannot use a calculator in this exam room.",
+   "You can borrow a calculator from the teacher here.",
+   "This room sells calculators for Maths lessons."
+  ],
+  "dap_an": 1,
+  "giai_thich": "Biển báo ở phòng thi Toán ghi 'NO CALCULATORS' (cấm dùng máy tính cầm tay). Điều này có nghĩa là học sinh không được sử dụng máy tính trong phòng thi này."
+ },
+ {
+  "unit": 1,
+  "dang": "bien-bao",
+  "bien": "ART CLUB: BRING YOUR OWN COLOURED PENCILS AND PAPER",
+  "de": "What does the notice say?",
+  "lua_chon": [
+   "The Art Club gives free paper to all students.",
+   "You do not need coloured pencils in the Art Club.",
+   "Students in the Art Club only draw on computers.",
+   "Students need to take their coloured pencils and paper to the Art Club."
+  ],
+  "dap_an": 3,
+  "giai_thich": "Cụm từ 'BRING YOUR OWN...' nghĩa là tự mang theo đồ dùng cá nhân của mình. Vì vậy học sinh cần mang theo bút chì màu và giấy vẽ khi đến câu lạc bộ Mỹ thuật."
+ },
+ {
+  "unit": 1,
+  "dang": "dien-doan-van",
+  "doan": "Quang is a new student at Hoa Binh Secondary School. Every morning, he (1)___ on his uniform and rides his bike to school. His school has a large playground and twenty bright classrooms. Quang (2)___ never late for class because he gets up early. His favourite subject is Maths, so he always keeps a ruler and a (3)___ in his school bag. At break time, he often (4)___ badminton with his classmates in the schoolyard. Quang loves his new school and learns many interesting (5)___ every week.",
+  "cau": [
+   {
+    "lua_chon": [
+     "put",
+     "puts",
+     "putting",
+     "to put"
+    ],
+    "dap_an": 1,
+    "giai_thich": "Trạng từ 'Every morning' chỉ thói quen ở thì hiện tại đơn. Chủ ngữ 'he' là ngôi thứ ba số ít nên động từ 'put' phải thêm '-s' thành 'puts' (put on: mặc vào)."
+   },
+   {
+    "lua_chon": [
+     "is",
+     "are",
+     "am",
+     "does"
+    ],
+    "dap_an": 0,
+    "giai_thich": "Cụm tính từ 'late for class' đi với động từ 'to be', và trạng từ tần suất 'never' đứng sau 'to be'. Chủ ngữ 'Quang' là số ít nên dùng 'is'."
+   },
+   {
+    "lua_chon": [
+     "classroom",
+     "playground",
+     "bicycle",
+     "calculator"
+    ],
+    "dap_an": 3,
+    "giai_thich": "Môn yêu thích của Quang là Toán ('Maths') và đồ vật này để được trong cặp sách ('in his school bag'). Trong bốn lựa chọn, chỉ 'calculator' (máy tính cầm tay) là đồ dùng học Toán để vừa trong cặp."
+   },
+   {
+    "lua_chon": [
+     "does",
+     "has",
+     "plays",
+     "studies"
+    ],
+    "dap_an": 2,
+    "giai_thich": "Với các môn thể thao dùng bóng hoặc cầu như 'badminton' (cầu lông), ta dùng cụm 'play badminton'. Chủ ngữ 'he' ở hiện tại đơn nên chọn 'plays'."
+   },
+   {
+    "lua_chon": [
+     "rubbers",
+     "lessons",
+     "uniforms",
+     "compasses"
+    ],
+    "dap_an": 1,
+    "giai_thich": "Động từ 'learns' (học) kết hợp phù hợp với danh từ 'lessons' (các bài học thú vị), không thể đi với tẩy, đồng phục hay com-pa."
+   }
+  ]
+ },
+ {
+  "unit": 1,
+  "dang": "doc-hieu",
+  "doan": "Linh is eleven years old and she goes to Tran Phu Boarding School in Lao Cai. There are four hundred students and thirty teachers in her school. The school is near green hills and has a modern computer room. From Monday to Friday, Linh lives and studies at school with her friends, and she only goes home at weekends. Classes always start at half past seven in the morning and finish at four o'clock in the afternoon. Her favourite subject is Science because she likes learning about plants and animals in the science lab. After school, Linh usually waters the flowers in the school garden, and her best friend Hoa often plays the piano in the music room. They both love their new school very much.",
+  "cau": [
+   {
+    "kieu": "dung-sai",
+    "de": "There are 400 students in Linh's school.",
+    "dap_an": true,
+    "giai_thich": "Trong bài có câu: 'There are four hundred students and thirty teachers in her school.' Cụm 'four hundred' chính là 400 nên câu này đúng."
+   },
+   {
+    "kieu": "dung-sai",
+    "de": "Linh goes home every afternoon after school.",
+    "dap_an": false,
+    "giai_thich": "Trong bài có câu: 'From Monday to Friday, Linh lives and studies at school with her friends, and she only goes home at weekends.' Linh ở nội trú tại trường các ngày trong tuần và chỉ về nhà vào cuối tuần nên câu này sai."
+   },
+   {
+    "kieu": "dung-sai",
+    "de": "Classes at Linh's school start at 7:30 a.m.",
+    "dap_an": true,
+    "giai_thich": "Trong bài có câu: 'Classes always start at half past seven in the morning...' Cụm 'half past seven in the morning' là 7:30 sáng nên câu này đúng."
+   },
+   {
+    "kieu": "chon",
+    "de": "Why does Linh like Science?",
+    "lua_chon": [
+     "Because the science lab is near the music room.",
+     "Because she likes learning about plants and animals.",
+     "Because she wants to use the modern computer room.",
+     "Because her best friend Hoa also loves Science."
+    ],
+    "dap_an": 1,
+    "giai_thich": "Trong bài có câu: 'Her favourite subject is Science because she likes learning about plants and animals in the science lab.' Vì vậy Linh thích môn Khoa học vì thích tìm hiểu về thực vật và động vật."
+   },
+   {
+    "kieu": "chon",
+    "de": "What does Linh usually do after school?",
+    "lua_chon": [
+     "She plays the piano in the music room.",
+     "She studies in the computer room.",
+     "She goes home to visit her parents.",
+     "She waters the flowers in the school garden."
+    ],
+    "dap_an": 3,
+    "giai_thich": "Trong bài có câu: 'After school, Linh usually waters the flowers in the school garden...' Do đó sau giờ học Linh thường tưới hoa trong vườn trường (còn Hoa mới là người chơi đàn piano)."
+   }
+  ]
+ },
+ {
+  "unit": 2,
+  "dang": "bien-bao",
+  "bien": "PLEASE TURN OFF THE LIGHTS AND AIR CONDITIONER WHEN YOU LEAVE THE ROOM",
+  "de": "What does the notice say?",
+  "lua_chon": [
+   "Keep the air conditioner on all day in the room.",
+   "Do not stay in a room with lights and an air conditioner.",
+   "Switch off the lights and air conditioner before going out of the room.",
+   "Only turn on the lights when you leave the room."
+  ],
+  "dap_an": 2,
+  "giai_thich": "Thông báo nhắc tắt đèn và máy điều hòa khi rời khỏi phòng ('TURN OFF ... WHEN YOU LEAVE THE ROOM'). Cụm 'switch off' đồng nghĩa với 'turn off' nên phương án thứ ba là đúng."
+ },
+ {
+  "unit": 2,
+  "dang": "bien-bao",
+  "bien": "FOR RENT: 2-BEDROOM FLAT NEAR CENTRAL PARK",
+  "de": "What does the sign say?",
+  "lua_chon": [
+   "Someone wants to rent out an apartment with two bedrooms near Central Park.",
+   "You can buy a large country house inside Central Park.",
+   "There are two parks in front of this town house.",
+   "This flat has no bedrooms and is far from Central Park."
+  ],
+  "dap_an": 0,
+  "giai_thich": "Cụm 'FOR RENT' nghĩa là cho thuê và '2-BEDROOM FLAT' là căn hộ (apartment) có hai phòng ngủ. Vì vậy biển báo cho biết có một căn hộ hai phòng ngủ gần công viên Central Park đang cho thuê."
+ },
+ {
+  "unit": 2,
+  "dang": "bien-bao",
+  "bien": "WET FLOOR IN THE HALL - PLEASE WALK CAREFULLY",
+  "de": "What does the sign say?",
+  "lua_chon": [
+   "You should run quickly through the hall.",
+   "The floor in the hall is wet, so be careful when you walk.",
+   "Please wash the floor in the hall before entering.",
+   "Children can play water games in the hall."
+  ],
+  "dap_an": 1,
+  "giai_thich": "Biển báo ghi 'WET FLOOR IN THE HALL - PLEASE WALK CAREFULLY' (sàn sảnh/hành lang đang ướt - vui lòng đi lại cẩn thận). Do đó phương án thứ hai diễn đạt đúng nội dung biển báo."
+ },
+ {
+  "unit": 2,
+  "dang": "bien-bao",
+  "bien": "PUT DIRTY DISHES IN THE SINK AFTER DINNER",
+  "de": "What does the notice say?",
+  "lua_chon": [
+   "Leave your dirty dishes on the dining table.",
+   "Put clean bowls in the fridge before dinner.",
+   "Do not use plates or bowls at dinner time.",
+   "Place your used dishes in the kitchen sink after your evening meal."
+  ],
+  "dap_an": 3,
+  "giai_thich": "Thông báo yêu cầu để bát đĩa bẩn ('dirty dishes' = 'used dishes') vào bồn rửa ('sink') sau bữa tối ('after dinner' = 'after your evening meal'). Vì vậy phương án cuối là chính xác."
+ },
+ {
+  "unit": 2,
+  "dang": "dien-doan-van",
+  "doan": "Minh lives with his parents and one younger sister in a town house in Da Nang. There are five rooms in his house: a living room, a kitchen, a bathroom and two bedrooms. His (1)___ bedroom has pink walls and a white wardrobe. Minh's favourite room is the living room. There is a soft sofa (2)___ the window and the bookshelf. On the wall, there (3)___ three family photos. In the kitchen, his mother has a new (4)___ to keep food cold. There is also a small garden (5)___ front of the house.",
+  "cau": [
+   {
+    "lua_chon": [
+     "sister",
+     "sisters",
+     "sister's",
+     "sisters'"
+    ],
+    "dap_an": 2,
+    "giai_thich": "Minh chỉ có một em gái ('one younger sister') và phía sau là danh từ 'bedroom' (phòng ngủ của em gái). Ta dùng sở hữu cách với danh từ số ít là 'sister's'."
+   },
+   {
+    "lua_chon": [
+     "between",
+     "next",
+     "in front",
+     "on"
+    ],
+    "dap_an": 0,
+    "giai_thich": "Phía sau có cấu trúc 'the window and the bookshelf' (hai vật nối bằng 'and'). Giới từ chỉ vị trí ở giữa hai vật là 'between' (between A and B); 'next' thiếu 'to' và 'in front' thiếu 'of'."
+   },
+   {
+    "lua_chon": [
+     "is",
+     "am",
+     "has",
+     "are"
+    ],
+    "dap_an": 3,
+    "giai_thich": "Cấu trúc 'there is / there are' đi với danh từ số nhiều 'three family photos' (ba bức ảnh gia đình) nên phải dùng 'are'."
+   },
+   {
+    "lua_chon": [
+     "cooker",
+     "fridge",
+     "dishwasher",
+     "lamp"
+    ],
+    "dap_an": 1,
+    "giai_thich": "Đồ dùng nhà bếp dùng để giữ lạnh thực phẩm ('to keep food cold') là tủ lạnh ('fridge'). Các từ còn lại là bếp nấu, máy rửa bát và đèn."
+   },
+   {
+    "lua_chon": [
+     "at",
+     "on",
+     "in",
+     "to"
+    ],
+    "dap_an": 2,
+    "giai_thich": "Cụm giới từ chỉ vị trí cố định 'in front of' nghĩa là ở phía trước (ở phía trước ngôi nhà)."
+   }
+  ]
+ },
+ {
+  "unit": 2,
+  "dang": "doc-hieu",
+  "doan": "Thu lives with her grandparents in a peaceful country house in Ninh Binh. Unlike city flats, her house has only one floor and a big yard in front of the living room. There are six rooms in the house: a living room, three bedrooms, a large kitchen and a bathroom. Thu's bedroom is next to her grandparents' bedroom. Inside her room, there is a wooden bed, a desk under the window and a chest of drawers for her clothes. She does not have a television in her bedroom, but she has a tall bookshelf with fifty storybooks. There is an old mango tree in the yard. Every afternoon, Thu sits on a bench under the mango tree and reads books. She loves her house because it is quiet and cool.",
+  "cau": [
+   {
+    "kieu": "dung-sai",
+    "de": "Thu lives in a flat in Ninh Binh.",
+    "dap_an": false,
+    "giai_thich": "Trong bài có câu: 'Thu lives with her grandparents in a peaceful country house in Ninh Binh.' Thu sống trong một ngôi nhà ở vùng quê (country house) chứ không phải căn hộ chung cư (flat), nên câu này sai."
+   },
+   {
+    "kieu": "dung-sai",
+    "de": "Thu's bedroom is next to her grandparents' bedroom.",
+    "dap_an": true,
+    "giai_thich": "Trong bài có câu: 'Thu's bedroom is next to her grandparents' bedroom.' Thông tin trùng khớp hoàn toàn với bài đọc nên câu này đúng."
+   },
+   {
+    "kieu": "dung-sai",
+    "de": "There is a television in Thu's bedroom.",
+    "dap_an": false,
+    "giai_thich": "Trong bài có câu: 'She does not have a television in her bedroom...' Phòng ngủ của Thu không có ti vi nên câu này sai."
+   },
+   {
+    "kieu": "chon",
+    "de": "Where is the desk in Thu's bedroom?",
+    "lua_chon": [
+     "Under the window.",
+     "Behind the wooden bed.",
+     "In front of the bathroom.",
+     "Between the bed and the door."
+    ],
+    "dap_an": 0,
+    "giai_thich": "Trong bài có câu: 'Inside her room, there is a wooden bed, a desk under the window...' Vì vậy chiếc bàn học nằm ở ngay dưới cửa sổ."
+   },
+   {
+    "kieu": "chon",
+    "de": "What does Thu keep in her chest of drawers?",
+    "lua_chon": [
+     "Her fifty storybooks.",
+     "Her school bags.",
+     "Her clothes.",
+     "Fresh mangoes."
+    ],
+    "dap_an": 2,
+    "giai_thich": "Trong bài có câu: '...and a chest of drawers for her clothes.' Do đó Thu cất quần áo của mình trong chiếc tủ có ngăn kéo."
+   }
+  ]
+ },
+ {
+  "unit": 3,
+  "dang": "bien-bao",
+  "bien": "SUMMER ENGLISH CAMP: FOR STUDENTS AGED 11 - 13",
+  "de": "What does the notice say?",
+  "lua_chon": [
+   "Only teachers can join the Summer English Camp.",
+   "Twelve-year-old students can join this summer camp.",
+   "The summer camp lasts from eleven to thirteen weeks.",
+   "Eight-year-old children can go to this camp with their friends."
+  ],
+  "dap_an": 1,
+  "giai_thich": "Thông báo ghi 'FOR STUDENTS AGED 11 - 13' (dành cho học sinh từ 11 đến 13 tuổi). Học sinh 12 tuổi nằm trong độ tuổi này nên có thể tham gia trại hè."
+ },
+ {
+  "unit": 3,
+  "dang": "bien-bao",
+  "bien": "CLASS 6A IS STUDYING IN THE MUSIC ROOM NOW",
+  "de": "What does the notice say?",
+  "lua_chon": [
+   "Students of Class 6A are having a lesson in the music room at the moment.",
+   "Class 6A never uses the music room at school.",
+   "There are no students in the music room right now.",
+   "Class 6A only studies Music at weekends."
+  ],
+  "dap_an": 0,
+  "giai_thich": "Thông báo dùng thì hiện tại tiếp diễn 'IS STUDYING ... NOW' cho biết lớp 6A hiện đang học ở phòng Âm nhạc. Cụm 'at the moment' đồng nghĩa với 'now' nên phương án đầu tiên là đúng."
+ },
+ {
+  "unit": 3,
+  "dang": "bien-bao",
+  "bien": "DRAMA CLUB NEEDS CREATIVE AND CONFIDENT STUDENTS!",
+  "de": "What does the notice say?",
+  "lua_chon": [
+   "Only teachers can join the Drama Club this term.",
+   "The Drama Club does not accept new members now.",
+   "Creative and confident students are welcome to join the Drama Club.",
+   "Only tall students with glasses can join the Drama Club."
+  ],
+  "dap_an": 2,
+  "giai_thich": "Thông báo ghi câu lạc bộ Kịch đang cần những học sinh sáng tạo ('creative') và tự tin ('confident'). Vì vậy những học sinh sáng tạo và tự tin được chào đón tham gia câu lạc bộ."
+ },
+ {
+  "unit": 3,
+  "dang": "bien-bao",
+  "bien": "QUIET PLEASE! OUR FRIENDS ARE TAKING A SPEAKING TEST INSIDE",
+  "de": "What does the sign say?",
+  "lua_chon": [
+   "Talk loudly with your friends outside the room.",
+   "Open the door and ask your friends some questions.",
+   "There is nobody inside the test room at the moment.",
+   "Do not make noise because students are having a speaking test now."
+  ],
+  "dap_an": 3,
+  "giai_thich": "Biển báo yêu cầu giữ yên lặng ('QUIET PLEASE!') vì các bạn đang làm bài kiểm tra nói ở bên trong ('ARE TAKING A SPEAKING TEST INSIDE'). Do đó không được làm ồn lúc này."
+ },
+ {
+  "unit": 3,
+  "dang": "dien-doan-van",
+  "doan": "Mai and Chau are my two best friends in Class 6C, and they look quite different. Mai is tall and slim. She (1)___ long straight black hair and a round face. She is very (2)___ because she always helps me with difficult English exercises. Chau is short, and she wears pink glasses. Chau loves drawing new comics, so everyone says she is very (3)___. Look at the schoolyard! Mai and Chau (4)___ skipping rope under the big tree right now. This Sunday, we are (5)___ a picnic at Thu Le Park.",
+  "cau": [
+   {
+    "lua_chon": [
+     "is",
+     "has",
+     "have",
+     "are"
+    ],
+    "dap_an": 1,
+    "giai_thich": "Khi miêu tả mái tóc và khuôn mặt ('long straight black hair and a round face'), ta dùng động từ 'have/has'. Chủ ngữ 'She' là ngôi thứ ba số ít nên chọn 'has'."
+   },
+   {
+    "lua_chon": [
+     "kind",
+     "shy",
+     "chubby",
+     "short"
+    ],
+    "dap_an": 0,
+    "giai_thich": "Vế sau giải thích 'because she always helps me with difficult English exercises' (vì bạn ấy luôn giúp tôi làm bài tập khó). Tính từ chỉ tính cách tốt bụng, hay giúp đỡ là 'kind'."
+   },
+   {
+    "lua_chon": [
+     "careful",
+     "talkative",
+     "creative",
+     "sporty"
+    ],
+    "dap_an": 2,
+    "giai_thich": "Châu thích vẽ truyện tranh mới ('loves drawing new comics'), nên tính từ phù hợp nhất để miêu tả bạn ấy là 'creative' (sáng tạo)."
+   },
+   {
+    "lua_chon": [
+     "is",
+     "am",
+     "do",
+     "are"
+    ],
+    "dap_an": 3,
+    "giai_thich": "Câu cảm thán 'Look at the schoolyard!' và cụm 'right now' là dấu hiệu thì hiện tại tiếp diễn (am/is/are + V-ing). Chủ ngữ 'Mai and Chau' là số nhiều nên dùng 'are'."
+   },
+   {
+    "lua_chon": [
+     "having",
+     "doing",
+     "playing",
+     "wearing"
+    ],
+    "dap_an": 0,
+    "giai_thich": "Cụm từ cố định 'have a picnic' nghĩa là đi dã ngoại. Thì hiện tại tiếp diễn 'are having a picnic' được dùng để diễn tả kế hoạch đã định sẵn vào Chủ nhật này ('This Sunday')."
+   }
+  ]
+ },
+ {
+  "unit": 3,
+  "dang": "doc-hieu",
+  "doan": "Today is Saturday, and Khanh is at the community centre with his three close friends from the English Club: Tuan, Mi and Bao. They are preparing for the school festival next week. Tuan is tall with short curly hair and strong arms. Right now, he is carrying chairs and tables to the main hall. Mi is slim and has big brown eyes. She is very creative and hard-working. At the moment, she is painting a colourful poster on a large piece of paper. Bao is a funny and talkative boy with round glasses. He is not painting; he is practising an English song with Khanh near the stage. Everyone is working hard, and they are having a great time together.",
+  "cau": [
+   {
+    "kieu": "dung-sai",
+    "de": "Khanh and his friends are at school today.",
+    "dap_an": false,
+    "giai_thich": "Trong bài có câu: 'Today is Saturday, and Khanh is at the community centre with his three close friends...' Hôm nay các bạn ấy đang ở trung tâm sinh hoạt cộng đồng (community centre) chứ không phải ở trường, nên câu này sai."
+   },
+   {
+    "kieu": "dung-sai",
+    "de": "Tuan has short curly hair.",
+    "dap_an": true,
+    "giai_thich": "Trong bài có câu: 'Tuan is tall with short curly hair and strong arms.' Thông tin Tuấn có mái tóc ngắn và xoăn là đúng."
+   },
+   {
+    "kieu": "dung-sai",
+    "de": "Bao is painting a poster with Mi at the moment.",
+    "dap_an": false,
+    "giai_thich": "Trong bài có câu: 'He is not painting; he is practising an English song with Khanh near the stage.' Bảo không vẽ áp phích mà đang tập hát tiếng Anh cùng Khánh, nên câu này sai."
+   },
+   {
+    "kieu": "chon",
+    "de": "What is Tuan doing right now?",
+    "lua_chon": [
+     "He is drawing a colourful poster.",
+     "He is carrying chairs and tables to the main hall.",
+     "He is singing an English song near the stage.",
+     "He is buying glasses at the community centre."
+    ],
+    "dap_an": 1,
+    "giai_thich": "Trong bài có câu: 'Right now, he is carrying chairs and tables to the main hall.' Vì vậy ngay lúc này Tuấn đang khiêng bàn ghế vào hội trường chính."
+   },
+   {
+    "kieu": "chon",
+    "de": "What is Bao like?",
+    "lua_chon": [
+     "He is shy and quiet.",
+     "He is creative and slim.",
+     "He is funny and talkative.",
+     "He is tall and sporty."
+    ],
+    "dap_an": 2,
+    "giai_thich": "Câu hỏi 'What is Bao like?' hỏi về tính cách của Bảo. Trong bài có câu: 'Bao is a funny and talkative boy with round glasses.' Do đó Bảo là người vui tính và hay nói."
+   }
+  ]
+ },
+ {
+  "unit": 4,
+  "dang": "bien-bao",
+  "bien": "CITY ART GALLERY - FREE TICKETS FOR STUDENTS ON SUNDAYS",
+  "de": "What does the notice say?",
+  "lua_chon": [
+   "Students do not have to pay to visit the art gallery on Sundays.",
+   "The City Art Gallery is closed every Sunday.",
+   "Tickets for students are more expensive on Sundays.",
+   "Everyone can enter the art gallery for free every day."
+  ],
+  "dap_an": 0,
+  "giai_thich": "Thông báo ghi 'FREE TICKETS FOR STUDENTS ON SUNDAYS' (vé miễn phí cho học sinh vào Chủ nhật). Điều này có nghĩa là học sinh không phải trả tiền vé khi tham quan phòng trưng bày nghệ thuật vào các ngày Chủ nhật."
+ },
+ {
+  "unit": 4,
+  "dang": "bien-bao",
+  "bien": "NARROW STREET AHEAD - NO LORRIES OR BUSES",
+  "de": "What does the sign say?",
+  "lua_chon": [
+   "Only buses and lorries can go into this wide street.",
+   "Buses and lorries cannot enter this street because it is narrow.",
+   "There is a new bus station at the end of this street.",
+   "People cannot walk along this narrow street."
+  ],
+  "dap_an": 1,
+  "giai_thich": "Biển báo ghi 'NARROW STREET AHEAD - NO LORRIES OR BUSES' (phía trước là đường hẹp - cấm xe tải và xe buýt). Vì vậy xe buýt và xe tải không được phép đi vào con đường này."
+ },
+ {
+  "unit": 4,
+  "dang": "bien-bao",
+  "bien": "POST OFFICE MOVED! GO STRAIGHT 100 METRES AND TURN LEFT AT OAK STREET",
+  "de": "What does the notice say?",
+  "lua_chon": [
+   "There is no post office in this neighbourhood anymore.",
+   "Turn right at Oak Street to see the old post office.",
+   "To get to the new post office, walk straight 100 metres and turn left at Oak Street.",
+   "The post office is 100 kilometres away from Oak Street."
+  ],
+  "dap_an": 2,
+  "giai_thich": "Thông báo chỉ đường đến bưu điện ở vị trí mới: đi thẳng 100 mét và rẽ trái ở phố Oak ('GO STRAIGHT 100 METRES AND TURN LEFT AT OAK STREET'). Do đó phương án thứ ba là chính xác."
+ },
+ {
+  "unit": 4,
+  "dang": "bien-bao",
+  "bien": "GREEN MARKET: CHEAPER FRESH SEAFOOD EVERY MORNING (6 A.M. - 9 A.M.)",
+  "de": "What does the notice say?",
+  "lua_chon": [
+   "Green Market only opens after nine o'clock in the morning.",
+   "Seafood at Green Market is more expensive in the morning than in the afternoon.",
+   "Green Market does not sell fresh seafood in the morning.",
+   "You can buy fresh seafood at lower prices between 6 a.m. and 9 a.m. at Green Market."
+  ],
+  "dap_an": 3,
+  "giai_thich": "Thông báo cho biết chợ Xanh bán hải sản tươi rẻ hơn ('CHEAPER' = 'at lower prices') vào mỗi sáng từ 6 giờ đến 9 giờ. Vì vậy phương án cuối cùng là đúng."
+ },
+ {
+  "unit": 4,
+  "dang": "dien-doan-van",
+  "doan": "My family lives in An Phu, a suburb outside the city centre. Life in my neighbourhood is (1)___ than life downtown because there is little traffic. The streets here are wide and clean. However, the city centre is (2)___ exciting than An Phu because it has big shopping malls and cinemas. My neighbourhood is very (3)___ for daily life with a market, a bank and a post office nearby. On Sundays, we walk to the town (4)___ to exercise. For me, living here is (5)___ than living in a noisy city.",
+  "cau": [
+   {
+    "lua_chon": [
+     "quiet",
+     "quieter",
+     "quietest",
+     "noisier"
+    ],
+    "dap_an": 1,
+    "giai_thich": "Trong câu có từ 'than' (so sánh hơn) và lý do 'because there is little traffic' (vì có ít xe cộ). Dạng so sánh hơn phù hợp về nghĩa của 'quiet' là 'quieter' (yên tĩnh hơn)."
+   },
+   {
+    "lua_chon": [
+     "more",
+     "most",
+     "much",
+     "many"
+    ],
+    "dap_an": 0,
+    "giai_thich": "'Exciting' là tính từ dài và phía sau có 'than', nên cấu trúc so sánh hơn đúng là 'more + tính từ dài + than' ('more exciting than')."
+   },
+   {
+    "lua_chon": [
+     "polluted",
+     "crowded",
+     "convenient",
+     "boring"
+    ],
+    "dap_an": 2,
+    "giai_thich": "Khu phố có chợ, ngân hàng và bưu điện ở ngay gần ('nearby') nên rất thuận tiện cho sinh hoạt hằng ngày. Từ mang nghĩa thuận tiện là 'convenient'."
+   },
+   {
+    "lua_chon": [
+     "statue",
+     "square",
+     "pharmacy",
+     "cathedral"
+    ],
+    "dap_an": 1,
+    "giai_thich": "Địa điểm công cộng rộng rãi trong thị trấn nơi mọi người đi bộ đến tập thể dục ('to exercise') là quảng trường ('town square')."
+   },
+   {
+    "lua_chon": [
+     "good",
+     "well",
+     "gooder",
+     "better"
+    ],
+    "dap_an": 3,
+    "giai_thich": "Phía sau có 'than' nên cần tính từ ở dạng so sánh hơn. Dạng so sánh hơn bất quy tắc của 'good' là 'better'."
+   }
+  ]
+ },
+ {
+  "unit": 4,
+  "dang": "doc-hieu",
+  "doan": "Hung lives in an old neighbourhood near the river in Hoi An. His street is narrow, and the houses there have yellow walls and brown roofs. There are many interesting places near his home, such as an old temple, a market and two small art galleries. Getting around is very easy because most places are close to each other. To get to the temple from Hung's house, visitors go straight and take the second turning on the right. On weekdays, his neighbourhood is quiet and peaceful. However, at weekends, it becomes much busier and noisier than on weekdays because many tourists come to take photos and buy gifts. The new town across the bridge is more modern, but Hung loves his historic neighbourhood more.",
+  "cau": [
+   {
+    "kieu": "dung-sai",
+    "de": "Hung's street is wide.",
+    "dap_an": false,
+    "giai_thich": "Trong bài có câu: 'His street is narrow...' Con phố nơi Hùng ở hẹp (narrow) chứ không rộng (wide), nên câu này sai."
+   },
+   {
+    "kieu": "dung-sai",
+    "de": "There are two small art galleries near Hung's home.",
+    "dap_an": true,
+    "giai_thich": "Trong bài có câu: 'There are many interesting places near his home, such as an old temple, a market and two small art galleries.' Thông tin có hai phòng trưng bày nghệ thuật nhỏ gần nhà Hùng là đúng."
+   },
+   {
+    "kieu": "dung-sai",
+    "de": "Hung's neighbourhood is quieter at weekends than on weekdays.",
+    "dap_an": false,
+    "giai_thich": "Trong bài có câu: 'However, at weekends, it becomes much busier and noisier than on weekdays...' Cuối tuần khu phố đông đúc và ồn ào hơn ngày thường chứ không yên tĩnh hơn, nên câu này sai."
+   },
+   {
+    "kieu": "chon",
+    "de": "How can visitors get to the old temple from Hung's house?",
+    "lua_chon": [
+     "Go straight and take the first turning on the left.",
+     "Cross the bridge and turn right at the market.",
+     "Go straight and take the second turning on the right.",
+     "Turn left and walk past two art galleries."
+    ],
+    "dap_an": 2,
+    "giai_thich": "Trong bài có câu: 'To get to the temple from Hung's house, visitors go straight and take the second turning on the right.' Vì vậy du khách đi thẳng và rẽ phải ở ngã rẽ thứ hai."
+   },
+   {
+    "kieu": "chon",
+    "de": "Why is Hung's neighbourhood noisier at weekends?",
+    "lua_chon": [
+     "Because many tourists visit it to take photos and buy gifts.",
+     "Because people build modern houses across the bridge.",
+     "Because there is a big railway station on his street.",
+     "Because students have outdoor music lessons near the river."
+    ],
+    "dap_an": 0,
+    "giai_thich": "Trong bài có câu: '...it becomes much busier and noisier than on weekdays because many tourists come to take photos and buy gifts.' Do đó nguyên nhân là nhiều du khách đến chụp ảnh và mua quà."
+   }
+  ]
+ },
+ {
+  "unit": 5,
+  "dang": "bien-bao",
+  "bien": "DANGER! DEEP WATER NEAR THE WATERFALL - DO NOT SWIM HERE",
+  "de": "What does the sign say?",
+  "lua_chon": [
+   "You must swim near the waterfall.",
+   "You mustn't swim in this area because the water is deep.",
+   "The water near the waterfall is safe for children.",
+   "You can dive into the deep water here."
+  ],
+  "dap_an": 1,
+  "giai_thich": "Biển cảnh báo 'DANGER! DEEP WATER... - DO NOT SWIM HERE' (Nguy hiểm! Nước sâu... - Cấm bơi ở đây). Cấu trúc 'mustn't + V' diễn tả điều cấm đoán nên phương án thứ hai là đúng."
+ },
+ {
+  "unit": 5,
+  "dang": "bien-bao",
+  "bien": "NATIONAL PARK RULE: DO NOT DROP LITTER OR PICK FLOWERS",
+  "de": "What does the notice say?",
+  "lua_chon": [
+   "Visitors must pick flowers and put them in the bin.",
+   "Visitors can leave rubbish under the trees in the park.",
+   "Visitors mustn't throw rubbish or pick flowers in the national park.",
+   "There are no flowers or trees in this national park."
+  ],
+  "dap_an": 2,
+  "giai_thich": "Quy định của vườn quốc gia ghi 'DO NOT DROP LITTER OR PICK FLOWERS' (không xả rác hoặc hái hoa). Cụm 'drop litter' đồng nghĩa với 'throw rubbish' và dùng 'mustn't' để chỉ điều bị cấm."
+ },
+ {
+  "unit": 5,
+  "dang": "bien-bao",
+  "bien": "DARK CAVE TOUR: EVERY VISITOR MUST WEAR A HELMET WITH A TORCH",
+  "de": "What does the notice say?",
+  "lua_chon": [
+   "It is necessary for all visitors to wear a helmet with a torch inside the cave.",
+   "Visitors mustn't bring torches or helmets into Dark Cave.",
+   "Only tour guides wear helmets in Dark Cave.",
+   "Dark Cave is very bright, so you do not need a torch."
+  ],
+  "dap_an": 0,
+  "giai_thich": "Thông báo dùng 'EVERY VISITOR MUST WEAR...' (mọi du khách bắt buộc phải đội mũ bảo hiểm có gắn đèn pin). Cấu trúc 'It is necessary for ... to V' diễn đạt đúng nghĩa bắt buộc của 'must'."
+ },
+ {
+  "unit": 5,
+  "dang": "bien-bao",
+  "bien": "BOAT TRIP TO CAT BA ISLAND: ARRIVE AT THE PIER 20 MINUTES EARLY",
+  "de": "What does the notice say?",
+  "lua_chon": [
+   "The boat trip to Cat Ba Island takes twenty minutes.",
+   "You can arrive twenty minutes after the boat leaves.",
+   "Boats go to Cat Ba Island every twenty minutes.",
+   "Passengers must be at the pier twenty minutes before the boat trip starts."
+  ],
+  "dap_an": 3,
+  "giai_thich": "Thông báo yêu cầu 'ARRIVE AT THE PIER 20 MINUTES EARLY' (có mặt tại bến tàu sớm 20 phút). Điều này có nghĩa là hành khách phải đến bến 20 phút trước khi chuyến tàu khởi hành."
+ },
+ {
+  "unit": 5,
+  "dang": "dien-doan-van",
+  "doan": "Phong Nha Cave in Quang Binh is a famous natural wonder of Viet Nam. Many tourists visit this amazing cave every year. Inside the cave, there is a long underground river and (1)___ strange rocks in different shapes. Before a trip there, you (2)___ prepare your travel items carefully. It is cool and wet inside, so remember to pack a waterproof coat and walking boots in your (3)___. You also need a little (4)___ to drink during the tour. Remember the rule: visitors (5)___ touch the cave rocks or drop litter there.",
+  "cau": [
+   {
+    "lua_chon": [
+     "much",
+     "a little",
+     "many",
+     "an"
+    ],
+    "dap_an": 2,
+    "giai_thich": "'Rocks' (những tảng đá) là danh từ đếm được số nhiều. Trong bốn lựa chọn, chỉ 'many' đi với danh từ đếm được số nhiều ('much' và 'a little' đi với danh từ không đếm được, 'an' đi với danh từ số ít)."
+   },
+   {
+    "lua_chon": [
+     "must",
+     "mustn't",
+     "aren't",
+     "don't"
+    ],
+    "dap_an": 0,
+    "giai_thich": "Trước chuyến đi khám phá hang động, việc chuẩn bị kỹ đồ dùng du lịch là điều cần thiết phải làm. Ta dùng 'must + V nguyên thể' ('must prepare')."
+   },
+   {
+    "lua_chon": [
+     "compass",
+     "plaster",
+     "scissors",
+     "backpack"
+    ],
+    "dap_an": 3,
+    "giai_thich": "Để đựng áo khoác chống thấm nước và giày đi bộ ('pack a waterproof coat and walking boots in your...'), ta phải dùng ba lô ('backpack')."
+   },
+   {
+    "lua_chon": [
+     "water",
+     "plasters",
+     "islands",
+     "suncream"
+    ],
+    "dap_an": 0,
+    "giai_thich": "Cụm 'a little' đi với danh từ không đếm được và phía sau có 'to drink' (để uống). Vì vậy chỉ có 'water' (nước) phù hợp cả ngữ pháp lẫn ngữ nghĩa."
+   },
+   {
+    "lua_chon": [
+     "must",
+     "mustn't",
+     "can",
+     "should"
+    ],
+    "dap_an": 1,
+    "giai_thich": "Đây là quy định bảo vệ hang động ('Remember the rule'): du khách không được phép chạm vào đá trong hang hay xả rác, nên dùng 'mustn't'."
+   }
+  ]
+ },
+ {
+  "unit": 5,
+  "dang": "doc-hieu",
+  "doan": "Ba Be Lake in Bac Kan Province is a large natural freshwater lake in Viet Nam. High mountains and thick green forests stand all around the calm blue water. Every summer, many families travel here because the air is fresher and cooler than in big cities. Visitors usually take a boat trip across the lake to see Puong Cave and Dau Dang Waterfall. There are also a few small islands in the middle of the lake. When tourists walk in the forest, they must wear strong walking boots and bring some suncream and plasters. They must also carry a compass so they do not get lost. In addition, visitors mustn't hurt wild animals or throw rubbish into the lake.",
+  "cau": [
+   {
+    "kieu": "dung-sai",
+    "de": "There are high mountains and green forests around Ba Be Lake.",
+    "dap_an": true,
+    "giai_thich": "Trong bài có câu: 'High mountains and thick green forests stand all around the calm blue water.' Xung quanh hồ Ba Bể có núi cao và rừng xanh bao bọc nên câu này đúng."
+   },
+   {
+    "kieu": "dung-sai",
+    "de": "The air in big cities is fresher and cooler than at Ba Be Lake.",
+    "dap_an": false,
+    "giai_thich": "Trong bài có câu: '...because the air is fresher and cooler than in big cities.' Không khí ở hồ Ba Bể trong lành và mát mẻ hơn ở các thành phố lớn chứ không phải ngược lại, nên câu này sai."
+   },
+   {
+    "kieu": "dung-sai",
+    "de": "There are no islands in Ba Be Lake.",
+    "dap_an": false,
+    "giai_thich": "Trong bài có câu: 'There are also a few small islands in the middle of the lake.' Ở giữa hồ có một vài hòn đảo nhỏ nên câu nói không có đảo nào là sai."
+   },
+   {
+    "kieu": "chon",
+    "de": "How do visitors usually travel across Ba Be Lake to see Puong Cave?",
+    "lua_chon": [
+     "By bicycle.",
+     "By boat.",
+     "By train.",
+     "By bus."
+    ],
+    "dap_an": 1,
+    "giai_thich": "Trong bài có câu: 'Visitors usually take a boat trip across the lake to see Puong Cave and Dau Dang Waterfall.' Vì vậy du khách thường đi bằng thuyền qua hồ."
+   },
+   {
+    "kieu": "chon",
+    "de": "Why must tourists carry a compass in the forest?",
+    "lua_chon": [
+     "To keep their skin safe from the sun.",
+     "To take photos of Dau Dang Waterfall.",
+     "So they do not get lost.",
+     "To find wild animals in the lake."
+    ],
+    "dap_an": 2,
+    "giai_thich": "Trong bài có câu: 'They must also carry a compass so they do not get lost.' Do đó du khách phải mang theo la bàn khi đi trong rừng để không bị lạc đường."
+   }
+  ]
+ },
+ {
+  "unit": 6,
+  "dang": "bien-bao",
+  "bien": "TET FLOWER MARKET: OPEN JAN 20 - JAN 28 (UNTIL 10 P.M. ON NEW YEAR'S EVE)",
+  "de": "What does the notice say?",
+  "lua_chon": [
+   "The flower market is open all night on New Year's Eve.",
+   "The flower market closes at ten o'clock at night on New Year's Eve.",
+   "You can only buy Tet flowers after January 28.",
+   "The Tet Flower Market opens at 10 p.m. every day."
+  ],
+  "dap_an": 1,
+  "giai_thich": "Thông báo ghi chợ hoa Tết mở đến 10 giờ tối vào đêm Giao thừa ('UNTIL 10 P.M. ON NEW YEAR'S EVE'). Điều đó có nghĩa là chợ hoa đóng cửa lúc 10 giờ đêm vào đêm Giao thừa."
+ },
+ {
+  "unit": 6,
+  "dang": "bien-bao",
+  "bien": "TEMPLE NOTICE: PLEASE WEAR NEAT CLOTHES AND SPEAK SOFTLY",
+  "de": "What does the notice say?",
+  "lua_chon": [
+   "You should dress neatly and talk quietly when you visit the temple.",
+   "You shouldn't wear shoes or talk to anyone outside the temple.",
+   "Visitors should laugh loudly and wear shorts in the temple.",
+   "Children cannot visit the temple during the Tet holiday."
+  ],
+  "dap_an": 0,
+  "giai_thich": "Thông báo tại đền nhắc 'PLEASE WEAR NEAT CLOTHES AND SPEAK SOFTLY' (vui lòng mặc trang phục gọn gàng, chỉnh tề và nói khẽ). Cấu trúc 'should + V' diễn tả lời khuyên nên làm khi viếng đền nên phương án đầu là đúng."
+ },
+ {
+  "unit": 6,
+  "dang": "bien-bao",
+  "bien": "SORRY! WE DO NOT HAVE ANY PEACH BLOSSOMS TODAY",
+  "de": "What does the sign say?",
+  "lua_chon": [
+   "You can buy some cheap peach blossoms at this shop today.",
+   "This shop gives free peach blossoms to customers today.",
+   "There aren't any peach blossoms for sale here today.",
+   "Customers should bring their own peach blossoms to this shop."
+  ],
+  "dap_an": 2,
+  "giai_thich": "Biển báo ghi cửa hàng hôm nay không có hoa đào ('WE DO NOT HAVE ANY PEACH BLOSSOMS TODAY'). Câu này đồng nghĩa với việc hôm nay ở đây không có hoa đào để bán ('There aren't any peach blossoms for sale here today')."
+ },
+ {
+  "unit": 6,
+  "dang": "bien-bao",
+  "bien": "FIREWORKS DISPLAY AT HOAN KIEM LAKE - MIDNIGHT, NEW YEAR'S EVE",
+  "de": "What does the notice say?",
+  "lua_chon": [
+   "People can buy fireworks to light at home near Hoan Kiem Lake.",
+   "The fireworks show starts at twelve o'clock in the afternoon.",
+   "There aren't any fireworks at Hoan Kiem Lake this Tet.",
+   "People can watch fireworks at Hoan Kiem Lake at 12:00 a.m. on New Year's Eve."
+  ],
+  "dap_an": 3,
+  "giai_thich": "Thông báo cho biết màn bắn pháo hoa ở hồ Hoàn Kiếm diễn ra lúc nửa đêm ('MIDNIGHT' = 12:00 a.m., tức 0 giờ đêm) đêm Giao thừa ('NEW YEAR'S EVE'). Vì vậy phương án cuối cùng là chính xác."
+ },
+ {
+  "unit": 6,
+  "dang": "dien-doan-van",
+  "doan": "Tet is a very special festival for Vietnamese families in spring. A week before Tet, my parents and I clean every room and (1)___ our living room with pink peach blossoms and red lanterns. My mother buys (2)___ sweets, fruit and seeds for guests, while my father cooks traditional food. We do not leave (3)___ dirty dishes or rubbish in the house on New Year's Eve. On the first day of Tet, children (4)___ wear nice clothes and wish their grandparents good health. Then elders give them lucky (5)___ in small red envelopes.",
+  "cau": [
+   {
+    "lua_chon": [
+     "break",
+     "decorate",
+     "visit",
+     "celebrate"
+    ],
+    "dap_an": 1,
+    "giai_thich": "Cấu trúc 'decorate ... with ...' nghĩa là trang trí cái gì bằng vật gì (trang trí phòng khách bằng hoa đào hồng và đèn lồng đỏ)."
+   },
+   {
+    "lua_chon": [
+     "any",
+     "a",
+     "an",
+     "some"
+    ],
+    "dap_an": 3,
+    "giai_thich": "Đây là câu khẳng định và phía sau là danh từ số nhiều/không đếm được ('sweets, fruit and seeds'), nên ta dùng 'some' ('any' dùng cho phủ định/nghi vấn; 'a/an' chỉ đi với danh từ đếm được số ít)."
+   },
+   {
+    "lua_chon": [
+     "any",
+     "some",
+     "a",
+     "a few"
+    ],
+    "dap_an": 0,
+    "giai_thich": "Câu ở thể phủ định ('do not leave') và phía sau có cả danh từ không đếm được 'rubbish', nên ta dùng 'any'."
+   },
+   {
+    "lua_chon": [
+     "shouldn't",
+     "mustn't",
+     "should",
+     "aren't"
+    ],
+    "dap_an": 2,
+    "giai_thich": "Vào ngày mùng Một Tết, việc mặc quần áo đẹp và chúc sức khỏe ông bà là điều nên làm. Ta dùng 'should + V nguyên thể'."
+   },
+   {
+    "lua_chon": [
+     "flowers",
+     "money",
+     "fireworks",
+     "clothes"
+    ],
+    "dap_an": 1,
+    "giai_thich": "Cụm từ cố định chủ đề Tết 'lucky money' nghĩa là tiền mừng tuổi (tiền lì xì) được đựng trong phong bao màu đỏ ('red envelopes')."
+   }
+  ]
+ },
+ {
+  "unit": 6,
+  "dang": "doc-hieu",
+  "doan": "Nam lives in Can Tho, and Tet is his favourite time of the year. Before Tet, Nam helps his parents clean the house, and his father buys a yellow apricot tree for the living room. People in southern Viet Nam love apricot blossoms because yellow brings good luck. Nam's grandmother cooks delicious banh tet with sticky rice, green beans and pork. On New Year's Eve, the whole family has a big dinner together and watches fireworks on TV. On the first morning of Tet, Nam visits his relatives and wishes them good health. His mother reminds him that children should behave well and shouldn't break dishes or fight at Tet. Nam loves Tet because all family members gather happily together.",
+  "cau": [
+   {
+    "kieu": "dung-sai",
+    "de": "Nam's father buys a pink peach tree for the living room.",
+    "dap_an": false,
+    "giai_thich": "Trong bài có câu: '...and his father buys a yellow apricot tree for the living room.' Bố của Nam mua cây mai vàng (yellow apricot tree) chứ không phải cây đào hồng (pink peach tree), nên câu này sai."
+   },
+   {
+    "kieu": "dung-sai",
+    "de": "Nam's family watches fireworks on TV on New Year's Eve.",
+    "dap_an": true,
+    "giai_thich": "Trong bài có câu: 'On New Year's Eve, the whole family has a big dinner together and watches fireworks on TV.' Gia đình Nam xem pháo hoa trên ti vi vào đêm Giao thừa nên câu này đúng."
+   },
+   {
+    "kieu": "dung-sai",
+    "de": "Children should break dishes at Tet for good luck.",
+    "dap_an": false,
+    "giai_thich": "Trong bài có câu: 'His mother reminds him that children should behave well and shouldn't break dishes or fight at Tet.' Trẻ em không nên làm vỡ bát đĩa vào dịp Tết nên câu này sai."
+   },
+   {
+    "kieu": "chon",
+    "de": "What does Nam's grandmother use to cook banh tet?",
+    "lua_chon": [
+     "Fish, vegetables and noodles.",
+     "Sticky rice, green beans and pork.",
+     "Eggs, milk and sweet fruit.",
+     "Chicken, potatoes and bread."
+    ],
+    "dap_an": 1,
+    "giai_thich": "Trong bài có câu: 'Nam's grandmother cooks delicious banh tet with sticky rice, green beans and pork.' Vì vậy bà của Nam nấu bánh tét bằng gạo nếp, đậu xanh và thịt lợn."
+   },
+   {
+    "kieu": "chon",
+    "de": "What does Nam do on the first morning of Tet?",
+    "lua_chon": [
+     "He cleans all the rooms in his house.",
+     "He goes to the market to buy yellow flowers.",
+     "He cooks a big dinner for his family.",
+     "He visits his relatives and wishes them good health."
+    ],
+    "dap_an": 3,
+    "giai_thich": "Trong bài có câu: 'On the first morning of Tet, Nam visits his relatives and wishes them good health.' Do đó vào sáng mùng Một Tết, Nam đi thăm họ hàng và chúc sức khỏe mọi người."
+   }
+  ]
+ }
+]

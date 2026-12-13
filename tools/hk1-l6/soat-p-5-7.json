@@ -1,0 +1,30 @@
+[
+ {
+  "i": 19,
+  "van_de": "Từ 'Pedestrians' ở phương án D thuộc trình độ B1 (chương trình lớp 7), cao hơn mức lớp 6 (A1-A2); nên thay bằng 'People'.",
+  "sua": {
+   "lua_chon": [
+    "Only buses and lorries can go into this wide street.",
+    "Buses and lorries cannot enter this street because it is narrow.",
+    "There is a new bus station at the end of this street.",
+    "People cannot walk along this narrow street."
+   ]
+  },
+  "model": "gemini-4-neon-high"
+ },
+ {
+  "i": 31,
+  "van_de": "Cụm 'polite clothes' và 'dress politely' sai kết hợp từ tiếng Anh (dịch sát nghĩa từ tiếng Việt 'ăn mặc lịch sự'); nên sửa thành 'neat clothes' và 'dress neatly'.",
+  "sua": {
+   "bien": "TEMPLE NOTICE: PLEASE WEAR NEAT CLOTHES AND SPEAK SOFTLY",
+   "lua_chon": [
+    "You should dress neatly and talk quietly when you visit the temple.",
+    "You shouldn't wear shoes or talk to anyone outside the temple.",
+    "Visitors should laugh loudly and wear shorts in the temple.",
+    "Children cannot visit the temple during the Tet holiday."
+   ],
+   "giai_thich": "Thông báo tại đền nhắc 'PLEASE WEAR NEAT CLOTHES AND SPEAK SOFTLY' (vui lòng mặc trang phục gọn gàng, chỉnh tề và nói khẽ). Cấu trúc 'should + V' diễn tả lời khuyên nên làm khi viếng đền nên phương án đầu là đúng."
+  },
+  "model": "gemini-4-neon-high"
+ }
+]
