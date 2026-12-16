@@ -2,6 +2,10 @@
 
 Ghi các thay đổi đáng chú ý, mới nhất ở trên. Từ tháng 11/2026, số phiên bản đi theo bộ nhớ đệm `VER` trong `sw.js`.
 
+## 2026-12 (efz-v15)
+
+- **Mảng TOEIC** (trang mới `toeic.html`): phòng thi Nghe–Đọc 10 đề ETS, thư viện đề, lịch sử, sổ lỗi sai, luyện theo Part, từ vựng 4 bước, lộ trình, phòng thi Nói–Viết có chấm AI qua cầu nối, nghe chép. Nội dung còn thiếu xem `docs/superpowers/plans/toeic-noi-dung-thieu.md`.
+
 ## 2026-12 (efz-v8)
 
 - **Ôn thi HK1 lớp 11** (trang mới): 60 flashcard Unit 3–5, game, đề cương, 3 đề ôn; bài đọc hiển thị song song.

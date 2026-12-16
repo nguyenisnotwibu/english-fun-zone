@@ -1,0 +1,39 @@
+/* Chuyên đề 20 — Liên từ, giới từ & quan hệ logic (Chặng 03, 650+). Chuyển từ slide của chủ dự án (Mr Vu Nguyen). */
+window.TOEIC_DATA = window.TOEIC_DATA || { library: [], tests: {}, lessons: {}, vocab: {}, sw: {} };
+window.TOEIC_DATA.lessons['cd-20'] = {
+  id: 'cd-20',
+  source: 'slide-thay',
+  title: 'Chuyên đề 20: Liên từ, giới từ & quan hệ logic',
+  tabs: {
+    knowledge: [
+      { text: 'Mục tiêu: (1) chọn đúng Liên từ (+ mệnh đề S + V), Giới từ (+ cụm danh từ hoặc V-ing) hay Trạng từ nối (sau dấu chấm/chấm phẩy, trước dấu phẩy) dựa vào cấu trúc phía sau chỗ trống; (2) phân biệt 4 nhóm quan hệ logic: nguyên nhân – kết quả, tương phản, thời gian, điều kiện; (3) xử lý bẫy "the fact that", "despite of" và dùng however/therefore nối hai mệnh đề bằng dấu phẩy.' },
+      { text: 'Unit 1 — Nguyên nhân – Kết quả. Liên từ because / since / as + mệnh đề (because the supplier reported a shortage). Giới từ because of / due to + cụm danh từ hoặc V-ing (due to a power outage). Trạng từ nối therefore / consequently mở đầu vế kết quả, đứng sau dấu chấm (.) hoặc chấm phẩy (;) và trước dấu phẩy (; consequently, the factory added a night shift). Sống còn: giữa hai mệnh đề chỉ có MỘT dấu phẩy thì bắt buộc chọn "so", tuyệt đối không chọn therefore / consequently.' },
+      { text: 'Unit 2 — Tương phản. Liên từ although / even though / though + mệnh đề. Liên từ đối lập song song whereas / while + mệnh đề (so sánh hai đối tượng trái ngược: grew in Asia, whereas fell in Europe). Giới từ despite / in spite of + cụm danh từ hoặc V-ing. Trạng từ nối however / nevertheless: sau . hoặc ; và trước ,. Mẹo: in spite OF (3 chữ) tương đương despite (1 chữ); KHÔNG BAO GIỜ có "despite of".' },
+      { text: 'Unit 3 — Thời gian & điều kiện. while + mệnh đề (while you are inside the production area) / during + cụm danh từ (during the renovation). before, after, until vừa là liên từ (+ S + V) vừa là giới từ (+ N / V-ing). unless + mệnh đề = "trừ khi" (if ... not), dùng để chặn một kết quả. in case of + cụm danh từ = "trong trường hợp xảy ra sự cố" (in case of fire). otherwise (trạng từ nối) = "nếu không thì", thường sau dấu chấm phẩy (; otherwise,).' },
+      { text: 'Unit 4 — Giải câu trong 5 giây, 3 bước. Bước 1 — bẫy "the fact that": sau chỗ trống có "the fact that" → chọn giới từ (despite / in spite of / due to + the fact that). Bước 2 — kiểm tra S + V: sau chỗ trống (trước dấu phẩy) không có động từ chia thì → bắt buộc giới từ (+ N / V-ing). Bước 3 — xét dấu câu khi có S + V: có (.) hoặc (;) phía trước VÀ (,) phía sau → trạng từ nối; không có cấu trúc đó → liên từ.' },
+      { text: 'Bẫy thừa liên từ (do thói quen dịch tiếng Việt): đã có "Although" ở đầu câu thì vế sau KHÔNG dùng "but"; đã có "Because" ở đầu câu thì vế sau KHÔNG dùng "so". Một cặp mệnh đề chỉ được dùng MỘT liên từ để nối. Bẫy logic: "unless" đúng nghĩa khi hành động ở mệnh đề sau CHẶN kết quả ("renew automatically unless you cancel"); chọn "if" làm câu ngược nghĩa dù đúng ngữ pháp.' },
+      { text: 'Tổng kết 4 công thức: 1) Liên từ (+ S + V): because, since, although, even though, whereas, while, unless, if. 2) Giới từ (+ cụm N / V-ing / the fact that): because of, due to, despite, in spite of, during, in case of. 3) Trạng từ nối (sau . hoặc ; và trước ,): therefore, consequently, however, nevertheless, meanwhile, otherwise. 4) Tránh 3 bẫy: "despite of" không tồn tại; although + cụm danh từ là sai (phải + S + V); không dùng dấu phẩy trực tiếp với however / therefore để nối hai mệnh đề.' }
+    ],
+    vocab: [
+      ['despite', 'bất chấp, mặc dù', 'Từ nối'], ['due to', 'do, bởi vì', 'Từ nối'], ['consequently', 'do đó, hậu quả là', 'Từ nối'],
+      ['whereas', 'trong khi (đối lập hai vế)', 'Từ nối'], ['otherwise', 'nếu không thì', 'Từ nối'], ['meanwhile', 'trong lúc đó', 'Từ nối'],
+      ['nevertheless', 'tuy nhiên, dẫu vậy', 'Từ nối'], ['a shortage of', 'sự thiếu hụt (nguồn cung...)', 'Sự cố'],
+      ['inclement weather', 'thời tiết xấu, khắc nghiệt', 'Sự cố'], ['a power outage', 'sự cố mất điện', 'Sự cố'],
+      ['software malfunction', 'trục trặc phần mềm', 'Sự cố'], ['high demand for', 'nhu cầu cao về (sản phẩm/dịch vụ)', 'Sự cố'],
+      ['travel itinerary', 'lịch trình chuyến đi', 'Sự cố'], ['current tenants', 'người thuê nhà hiện tại', 'Sự cố'],
+      ['dietary restrictions', 'hạn chế ăn uống (dị ứng...)', 'Sự cố']
+    ].map(function (w, i) { return { id: 'cd20-v' + (i + 1), en: w[0], ipa: '', pos: 'phrase', vi: w[1], topic: w[2], level: '650+' }; }),
+    exercise: [
+      { id: 1, stem: 'The Lakeview branch closed early yesterday ------- a power outage in the downtown area.', opts: ['because', 'due to', 'therefore', 'so'], ans: 1, exp: 'Sau chỗ trống "a power outage in the downtown area" là cụm danh từ, không có động từ chia thì → giới từ due to. "because" cần mệnh đề.' },
+      { id: 2, stem: 'Demand for the eco-friendly bottles exceeded our forecast, ------- the factory has added a weekend shift.', opts: ['therefore', 'consequently', 'so', 'due to'], ans: 2, exp: 'Giữa hai mệnh đề đầy đủ chỉ có MỘT dấu phẩy → bắt buộc "so". therefore/consequently là trạng từ nối, cần dấu chấm hoặc chấm phẩy trước đó; dịch "vì vậy" nghe hợp nhưng sai ngữ pháp.' },
+      { id: 3, stem: '------- the high cost of the new accounting software, the board approved the purchase on Monday.', opts: ['Although', 'However', 'Even though', 'Despite'], ans: 3, exp: '"the high cost of the new accounting software" là cụm danh từ, không có động từ chia thì → giới từ Despite. Although / Even though cần mệnh đề; However là trạng từ nối.' },
+      { id: 4, stem: 'Our team in Lima prefers video calls for weekly updates, ------- the team in Osaka usually meets in person.', opts: ['despite', 'whereas', 'in spite of', 'nevertheless'], ans: 1, exp: 'Hai đội làm việc trái ngược nhau và sau chỗ trống là mệnh đề đầy đủ (the team ... meets) → whereas nối hai mệnh đề đối lập song song. despite / in spite of cần cụm danh từ.' },
+      { id: 5, stem: 'Visitors must wear safety glasses ------- the tour of the production floor at the Arden plant.', opts: ['while', 'during', 'when', 'meanwhile'], ans: 1, exp: '"the tour of the production floor" là cụm danh từ chỉ sự kiện → giới từ during + cụm danh từ. while và when cần mệnh đề S + V.' },
+      { id: 6, stem: 'Your gym membership will renew automatically ------- you cancel it at least ten days before the end of the month.', opts: ['unless', 'if', 'in case of', 'otherwise'], ans: 0, exp: 'Sau chỗ trống là mệnh đề đầy đủ. Việc bạn hủy thẻ CHẶN việc tự động gia hạn → unless. "if" đúng ngữ pháp nhưng làm câu ngược nghĩa ("gia hạn nếu bạn hủy").' },
+      { id: 7, stem: '------- the fact that the parking garage is closed for repairs, most employees arrived on time today.', opts: ['Although', 'Even though', 'Nevertheless', 'Despite'], ans: 3, exp: '"the fact that" + mệnh đề hoạt động như một cụm danh từ lớn, nên phía trước phải là giới từ: Despite (hoặc In spite of).' },
+      { id: 8, stem: 'Despite ------- the deadline by two days, the design firm still received full payment for the project.', opts: ['missing', 'it missed', 'missed', 'to miss'], ans: 0, exp: 'Sau giới từ Despite, nếu cần một động từ thì phải ở dạng V-ing → missing.' },
+      { id: 9, stem: 'Mr. Novak read the new safety manual ------- for his connecting flight to Denver yesterday morning.', opts: ['during he waited', 'while he waits', 'during wait', 'while he waited'], ans: 3, exp: 'Cần liên từ + mệnh đề "he waited" (loại các đáp án có during vì during đi với danh từ). Mốc "yesterday morning" → quá khứ đơn waited (loại waits).' },
+      { id: 10, stem: 'The north elevator will be out of service from May 3 to May 5 ------- a scheduled upgrade of its control system.', opts: ['because', 'because of', 'therefore', 'although'], ans: 1, exp: 'Sau chỗ trống là cụm danh từ "a scheduled upgrade of its control system" → giới từ because of. because / although cần mệnh đề.' }
+    ]
+  }
+};
