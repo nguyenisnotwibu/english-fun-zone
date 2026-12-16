@@ -1,0 +1,20 @@
+const test = require('node:test');
+const assert = require('node:assert');
+const rm = require('../../js/toeic/roadmap.js');
+
+const chang = { id: 'c1', title: 'Chặng 1', lessons: ['l1', 'l2', 'l3', 'l4', 'l5', 'l6', 'l7', 'l8', 'l9'], checkpoint: { id: 'k1', title: 'Kiểm tra' } };
+const roadmap = { grammar: { chang: [chang, { id: 'c2', title: 'C2', lessons: ['m1', 'm2'], checkpoint: { id: 'k2', title: 'K2' } }] } };
+
+test('checkpointOpen: xong 8/9 → false, xong 9/9 → true', () => {
+  const done = {}; chang.lessons.slice(0, 8).forEach(l => done[l] = true);
+  assert.strictEqual(rm.checkpointOpen(chang, done), false);
+  done.l9 = true;
+  assert.strictEqual(rm.checkpointOpen(chang, done), true);
+});
+
+test('progress đếm đúng, percent làm tròn xuống, id lạ không gây lỗi', () => {
+  const done = { l1: true, l2: true, m1: true, khongco: true, l3: false };
+  const p = rm.progress(roadmap, done);
+  assert.deepStrictEqual(p, { learned: 3, total: 11, percent: 27 });
+  assert.deepStrictEqual(rm.progress({}, {}), { learned: 0, total: 0, percent: 0 });
+});

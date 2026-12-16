@@ -336,4 +336,5 @@ const get=(ctx,name)=>{try{return vm.runInContext('typeof '+name+'==="undefined"
     const L=LOC[i];if(!L||L.en!==String(z.name).toUpperCase()||L.sub!==z.sub)E(at+'ten/dia diem phai khop ws-relay.js locations['+i+'] (dang la '+(L&&L.en)+' / '+(L&&L.sub)+')')});
 })();
 
+{const r=require('child_process').spawnSync(process.execPath,[path.join(__dirname,'check-toeic.js')],{encoding:'utf8'});const o=(r.stdout||'').trim().split('\n').pop();console.log('TOEIC: '+o);if(r.status)err++}
 console.log(`\n${tot} muc da kiem tra — ${err} loi, ${warn} canh bao`);process.exit(err?1:0);

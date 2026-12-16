@@ -1,0 +1,5 @@
+
+- Công thức kinh nghiệm (Task 6): `data/toeic/tips.js` đang rỗng; cần slide/tài liệu mẹo theo Part từ Drive của thầy (chưa được phép tải).
+- Từ vựng (Task 7): `data/toeic/vocab/*.js` chưa có; cần `15_tu_toeic.csv` và `VOCA.zip` (Drive, thư mục `1u3TctycGX9DWsofYuVQ3G5dZotXnw5tj`), chưa được phép tải. Định dạng nạp: `TOEIC_DATA.vocab[tên] = {title, words:[{id,en,ipa,pos,vi,topic,level}]}`.
+- Ngữ pháp (Task 8): tên 44 chuyên đề và cách chia 5 chặng chưa có trong spec/Drive đã đọc; `data/toeic/roadmap.js` để `grammar.chang=[]`. Listening Part 1–4 chỉ có cấu trúc số bài (14/13/12/11) với id `lP-NN`, chưa có tên bài và nội dung `data/toeic/lessons/*.js`. Cần slide chuyên đề (CĐ 09, CĐ 20, site "Mr Vu Nguyen Grammar") từ Drive, chưa được phép tải.
+- Cập nhật (Task 8): đã có cây 44 chuyên đề / 5 chặng và bài `cd-09`. Còn thiếu nội dung 43 chuyên đề (kể cả CĐ 20, site "Mr Vu Nguyen Grammar") và 5 checkpoint (chưa có đề), `VOCA.zip`. Tên chuyên đề/chặng lấy từ studychill.net theo cho phép của chủ dự án, cần chủ dự án duyệt lại.

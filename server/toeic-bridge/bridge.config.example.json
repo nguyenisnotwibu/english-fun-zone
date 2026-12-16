@@ -1,0 +1,14 @@
+{
+  "port": 8787,
+  "host": "127.0.0.1",
+  "allowedOrigin": "https://nguyenisnotwibu.github.io",
+  "classCodes": ["DOI-MA-LOP-THAT"],
+  "dailyLimit": 60,
+  "timeoutMs": 30000,
+  "upstream": {
+    "url": "http://127.0.0.1:3001/v1/chat/completions",
+    "key": "",
+    "model": "ten-model-trong-FreeLLMAPI",
+    "transcribeModel": ""
+  }
+}
