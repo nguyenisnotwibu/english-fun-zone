@@ -47,7 +47,7 @@
       var tabs = (L && L.tabs) || {}, names = { knowledge: 'Kiến thức', vocab: 'Từ vựng', exercise: 'Bài tập' }, cur = 'knowledge';
       function draw() {
         var data = tabs[cur] || [];
-        c.innerHTML = '<p><a href="#/lo-trinh/lr">← Lộ trình</a></p><h1>' + esc((L && L.title) || id) + '</h1><p>' +
+        c.innerHTML = '<p><a href="#/lo-trinh/lr">← Lộ trình</a></p><h1>' + esc((L && L.title) || id) + '</h1>' + (T.roadmap.sourceNote(L) ? '<p class="muted"><small>' + esc(T.roadmap.sourceNote(L)) + '</small></p>' : '') + '<p>' +
           Object.keys(names).map(function (k) { return '<button class="tn-link' + (k === cur ? ' on' : '') + '" data-t="' + k + '">' + names[k] + '</button>'; }).join(' ') + '</p><div class="card">' +
           (data.length ? body(cur, data) : '<p class="muted">Chưa có nội dung cho tab này.</p>') + '</div>' +
           '<p><button class="primary" id="ldone">' + (done()[id] ? 'Đã học ✓' : 'Đánh dấu đã học') + '</button></p>';

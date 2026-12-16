@@ -18,3 +18,10 @@ test('progress đếm đúng, percent làm tròn xuống, id lạ không gây l�
   assert.deepStrictEqual(p, { learned: 3, total: 11, percent: 27 });
   assert.deepStrictEqual(rm.progress({}, {}), { learned: 0, total: 0, percent: 0 });
 });
+
+test('sourceNote: chỉ bài ban-nhap-ai có nhãn nháp, slide-thay và bài lạ thì không', () => {
+  assert.strictEqual(rm.sourceNote({ source: 'slide-thay' }), '');
+  assert.strictEqual(rm.sourceNote(null), '');
+  assert.strictEqual(rm.sourceNote({}), '');
+  assert.strictEqual(rm.sourceNote({ source: 'ban-nhap-ai' }), 'Bản nháp do AI soạn, chờ thầy duyệt');
+});

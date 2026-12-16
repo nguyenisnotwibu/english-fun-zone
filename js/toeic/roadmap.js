@@ -17,7 +17,8 @@
     done = done || {};
     return (chang.lessons || []).every(function (id) { return !!done[id]; });
   }
-  var api = { progress: progress, checkpointOpen: checkpointOpen, lessonIds: lessonIds };
+  function sourceNote(lesson) { return lesson && lesson.source === 'ban-nhap-ai' ? 'Bản nháp do AI soạn, chờ thầy duyệt' : ''; }
+  var api = { progress: progress, checkpointOpen: checkpointOpen, lessonIds: lessonIds, sourceNote: sourceNote };
   g.TOEIC = g.TOEIC || {};
   g.TOEIC.roadmap = api;
   if (typeof module !== 'undefined') module.exports = api;

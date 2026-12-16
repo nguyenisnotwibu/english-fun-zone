@@ -2,7 +2,9 @@
 window.TOEIC_DATA = window.TOEIC_DATA || { library: [], tests: {}, lessons: {}, vocab: {}, sw: {} };
 window.TOEIC_DATA.lessons['cd-09'] = {
   id: 'cd-09',
+  source: 'slide-thay',
   title: 'Chuyên đề 9: Giới từ & liên từ căn bản',
+  source: 'slide-thay',
   tabs: {
     knowledge: [
       { text: 'Unit 1 — Giới từ chỉ thời gian AT / ON / IN. IN: rộng nhất (tháng, năm, mùa, buổi): in 2023, in May, in summer, in the morning. ON: cụ thể hơn (ngày, thứ, ngày lễ có "Day"): on Monday, on May 15, on Valentine\'s Day. AT: chính xác nhất (giờ, mốc giờ): at 5 p.m., at noon, at midnight.' },
