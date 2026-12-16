@@ -59,6 +59,7 @@
   function result(c, test, st, r) {
     var wrongById = {}; r.wrong.forEach(function (w) { wrongById[w.id] = w; });
     c.innerHTML = '<h1>Kết quả</h1><div class="card"><p class="big">' + r.correct + ' / ' + r.total + ' câu đúng</p>' +
+      (r.scaled && r.scaled.total !== null ? '<p>Điểm quy đổi ước lượng: <b>' + r.scaled.total + ' / 990</b> (Listening ' + r.scaled.listening + ' · Reading ' + r.scaled.reading + ')</p><p class="muted">Chỉ là ước lượng theo tỉ lệ câu đúng, không phải thang điểm chính thức của ETS.</p>' : '') +
       Object.keys(r.byPart).map(function (p) { var b = r.byPart[p]; return '<span class="chip">Part ' + esc(p) + ': ' + b.correct + '/' + b.total + '</span> '; }).join('') + '</div>' +
       partsOf(test).map(function (p) {
         return '<div class="card"><h3>' + esc(p.title) + '</h3>' + p.items.map(function (it) {

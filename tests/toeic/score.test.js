@@ -42,3 +42,19 @@ test('grade: null/undefined tính là bỏ trống', () => {
   assert.strictEqual(r.correct, 0);
   assert.strictEqual(r.wrong.length, 4);
 });
+
+test('grade: điểm quy đổi ước lượng theo tỉ lệ đúng từng kỹ năng (5..495)', () => {
+  const all = grade(sections, { 1: 0, 2: 1, 3: 2, 4: 3 });
+  assert.deepStrictEqual(all.scaled, { listening: 495, reading: 495, total: 990 });
+  const none = grade(sections, {});
+  assert.deepStrictEqual(none.scaled, { listening: 5, reading: 5, total: 10 });
+  const half = grade(sections, { 1: 0, 3: 2 });
+  assert.deepStrictEqual(half.scaled, { listening: 250, reading: 250, total: 500 });
+});
+
+test('grade: thiếu một kỹ năng thì scaled của kỹ năng đó là null, total là null', () => {
+  const r = grade({ listening: sections.listening, reading: [] }, { 1: 0, 2: 1 });
+  assert.strictEqual(r.scaled.listening, 495);
+  assert.strictEqual(r.scaled.reading, null);
+  assert.strictEqual(r.scaled.total, null);
+});
