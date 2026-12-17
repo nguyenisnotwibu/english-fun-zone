@@ -6,20 +6,35 @@
   function stop() { if (timer) { clearInterval(timer); timer = null; } }
   var LABEL = 'ABCD';
 
+  var libOpt = { q: '', sort: '' };
+
   function library(c) {
     stop();
     var lib = (g.TOEIC_DATA && g.TOEIC_DATA.library) || [];
-    c.innerHTML = '<h1>Phòng thi Nghe – Đọc</h1><p class="muted">Chọn một đề để làm. <a href="#/phong-thi/lich-su">Lịch sử luyện bài</a></p>' + (lib.length ? lib.map(function (v) {
-      return '<div class="card"><h3>' + esc(v.vol) + '</h3>' + v.tests.map(function (t) {
-        return '<button class="primary" data-id="' + esc(t.id) + '">' + esc(t.name) + '</button> ';
-      }).join('') + '</div>';
-    }).join('') : '<p class="warn">Chưa có đề nào.</p>');
-    c.querySelectorAll('button[data-id]').forEach(function (b) {
-      b.onclick = function () {
-        b.disabled = true;
-        T.loadTest(b.getAttribute('data-id')).then(function (t) { run(c, t); }, function (e) { c.insertAdjacentHTML('beforeend', '<p class="warn">' + esc(e.message) + '</p>'); b.disabled = false; });
-      };
-    });
+    var hist = T.history ? T.history.list() : [];
+    c.innerHTML = '<h1>Phòng thi Nghe – Đọc</h1><p class="muted">Chọn một đề để làm. <a href="#/phong-thi/lich-su">Lịch sử luyện bài</a></p>' +
+      (lib.length ? '<p><input type="search" id="lib-q" placeholder="Tìm đề…" value="' + esc(libOpt.q) + '"> ' +
+        '<select id="lib-s"><option value="">Thứ tự mặc định</option><option value="name-desc">Tên Z → A</option><option value="todo">Đề chưa làm lên trước</option></select></p><div id="lib-list"></div>' : '<p class="warn">Chưa có đề nào.</p>');
+    if (!lib.length) return;
+    var sel = c.querySelector('#lib-s'); sel.value = libOpt.sort;
+    function list() {
+      var v = T.library.view(lib, hist, libOpt), box = c.querySelector('#lib-list');
+      box.innerHTML = v.length ? v.map(function (grp) {
+        return '<div class="card"><h3>' + esc(grp.vol) + '</h3>' + grp.tests.map(function (t) {
+          return '<button class="primary" data-id="' + esc(t.id) + '">' + esc(t.name) + '</button>' +
+            (t.done ? ' <span class="chip">Đã làm · cao nhất ' + t.best + '/200</span>' : '') + ' ';
+        }).join('') + '</div>';
+      }).join('') : '<p class="muted">Không có đề nào khớp.</p>';
+      box.querySelectorAll('button[data-id]').forEach(function (b) {
+        b.onclick = function () {
+          b.disabled = true;
+          T.loadTest(b.getAttribute('data-id')).then(function (t) { run(c, t); }, function (e) { box.insertAdjacentHTML('beforeend', '<p class="warn">' + esc(e.message) + '</p>'); b.disabled = false; });
+        };
+      });
+    }
+    c.querySelector('#lib-q').oninput = function (e) { libOpt.q = e.target.value; list(); };
+    sel.onchange = function () { libOpt.sort = sel.value; list(); };
+    list();
   }
 
   function partsOf(t) { return t.listening.concat(t.reading); }
