@@ -25,7 +25,7 @@
     var d = done(), open = T.roadmap.checkpointOpen(ch, d);
     return '<div class="card"><h3>' + esc(ch.title) + '</h3>' + (ch.lessons || []).map(function (id) {
       return '<a class="chip" href="#/bai/' + esc(id) + '">' + (d[id] ? '✓ ' : '') + esc(((g.TOEIC_DATA.roadmap || {}).titles || {})[id] || id) + '</a> ';
-    }).join('') + (ch.checkpoint ? '<p>' + (open ? '<b>Checkpoint: ' + esc(ch.checkpoint.title) + '</b>' : '<span class="muted">🔒 Checkpoint “' + esc(ch.checkpoint.title) + '” mở khi học xong mọi chuyên đề của chặng.</span>') + '</p>' : '') + '</div>';
+    }).join('') + (ch.checkpoint ? '<p>' + (open ? '<a class="primary" href="#/checkpoint/' + esc(ch.checkpoint.id) + '"><b>Làm checkpoint: ' + esc(ch.checkpoint.title) + '</b></a>' + cpBest(ch.checkpoint.id) : '<span class="muted">🔒 Checkpoint “' + esc(ch.checkpoint.title) + '” mở khi học xong mọi chuyên đề của chặng.</span>') + '</p>' : '') + '</div>';
   }
 
   function lr(c) {
@@ -63,8 +63,50 @@
     return data.map(function (it) { return '<div class="q"><p><b>' + esc(it.id) + '.</b> ' + esc(it.stem) + '</p>' + it.opts.map(function (o, k) { return '<p>' + 'ABCD'[k] + '. ' + esc(o) + (k === it.ans ? ' ✓' : '') + '</p>'; }).join('') + '<p class="muted">' + esc(it.exp) + '</p></div>'; }).join('');
   }
 
+  var CP_N = 20, CP_PASS = 75; /* tạm: 20 câu, đạt từ 75% (chủ dự án chưa chốt) */
+  function cpStore() { return T.store.get('toeic:checkpoint', {}); }
+  function cpBest(id) { var b = cpStore()[id]; return b ? ' <span class="chip">' + (b.passed ? 'Đạt ✓' : 'Chưa đạt') + ' · cao nhất ' + b.best + '%</span>' : ''; }
+
+  function checkpoint(c, sub) {
+    var R = (g.TOEIC_DATA && g.TOEIC_DATA.roadmap) || {}, ch = ((R.grammar && R.grammar.chang) || []).filter(function (x) { return x.checkpoint && x.checkpoint.id === sub[0]; })[0];
+    if (!ch) { c.innerHTML = '<p><a href="#/ngu-phap">← Ngữ pháp</a></p><h1>Không tìm thấy checkpoint</h1>'; return; }
+    if (!T.roadmap.checkpointOpen(ch, done())) { c.innerHTML = '<p><a href="#/ngu-phap">← Ngữ pháp</a></p><h1>' + esc(ch.checkpoint.title) + '</h1><p class="muted">🔒 Mở khi học xong mọi chuyên đề của chặng.</p>'; return; }
+    c.innerHTML = '<p><a href="#/ngu-phap">← Ngữ pháp</a></p><h1>' + esc(ch.checkpoint.title) + '</h1><p class="muted">Đang tải…</p>';
+    Promise.all(ch.lessons.map(loadLesson)).then(function (list) {
+      var map = {}; ch.lessons.forEach(function (id, i) { map[id] = list[i]; });
+      var set = T.checkpoint.build(ch, map, CP_N, Date.now()), ans = {};
+      function head() { return '<p><a href="#/ngu-phap">← Ngữ pháp</a></p><h1>' + esc(ch.checkpoint.title) + '</h1>'; }
+      if (!set.length) { c.innerHTML = head() + '<p class="muted">Chặng này chưa có câu bài tập để ra đề.</p>'; return; }
+      function ask() {
+        c.innerHTML = head() + '<p class="muted">' + set.length + ' câu từ bài tập các chuyên đề trong chặng. Đạt từ ' + CP_PASS + '%.</p>' + set.map(function (it, n) {
+          var k = T.checkpoint.key(it);
+          return '<div class="card"><p><b>' + (n + 1) + '.</b> ' + esc(it.stem) + '</p>' + it.opts.map(function (o, i) {
+            return '<label style="display:block"><input type="radio" name="q' + n + '" data-k="' + esc(k) + '" value="' + i + '"' + (ans[k] === i ? ' checked' : '') + '> ' + 'ABCD'[i] + '. ' + esc(o) + '</label>';
+          }).join('') + '</div>';
+        }).join('') + '<p><button class="primary" id="cpsub">Nộp bài</button></p>';
+        c.querySelectorAll('input[type=radio]').forEach(function (r) { r.onchange = function () { ans[r.getAttribute('data-k')] = +r.value; }; });
+        c.querySelector('#cpsub').onclick = result;
+      }
+      function result() {
+        var r = T.checkpoint.grade(set, ans, CP_PASS), st = cpStore(), old = st[ch.checkpoint.id];
+        st[ch.checkpoint.id] = { best: Math.max(r.percent, old ? old.best : 0), passed: r.passed || !!(old && old.passed), at: Date.now() };
+        T.store.set('toeic:checkpoint', st);
+        var byKey = {}; set.forEach(function (it) { byKey[T.checkpoint.key(it)] = it; });
+        c.innerHTML = head() + '<div class="card"><h2>' + r.correct + '/' + r.total + ' câu đúng · ' + r.percent + '%</h2><p><b>' + (r.passed ? 'Đạt ✓' : 'Chưa đạt') + '</b> (ngưỡng ' + CP_PASS + '%)</p></div>' +
+          (r.wrong.length ? '<h3>Câu sai</h3>' + r.wrong.map(function (w) {
+            var it = byKey[w.lessonId + ':' + w.id];
+            return '<div class="card"><p>' + esc(it.stem) + '</p><p>Bạn chọn: ' + (w.chosen == null ? '(bỏ trống)' : esc(it.opts[w.chosen])) + ' · Đáp án: <b>' + esc(it.opts[w.ans]) + '</b></p>' + (it.exp ? '<p class="muted">' + esc(it.exp) + '</p>' : '') +
+              '<p><a href="#/bai/' + esc(w.lessonId) + '">Ôn lại ' + esc((R.titles || {})[w.lessonId] || w.lessonId) + '</a></p></div>';
+          }).join('') : '<p>Không sai câu nào 🎉</p>') + '<p><button class="primary" id="cpagain">Làm lại với bộ câu mới</button></p>';
+        c.querySelector('#cpagain').onclick = function () { checkpoint(c, sub); };
+      }
+      ask();
+    });
+  }
+
   T.rooms = T.rooms || {};
   T.app.register('lo-trinh', function (c, sub) { if (sub[0] === 'lr') lr(c); else c.innerHTML = '<h1>Đang soạn</h1><p class="muted">Mục này chưa có nội dung.</p>'; });
   T.app.register('ngu-phap', grammar);
   T.app.register('bai', lesson);
+  T.app.register('checkpoint', checkpoint);
 })(window);
