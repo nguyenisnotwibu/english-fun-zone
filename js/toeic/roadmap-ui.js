@@ -104,8 +104,16 @@
     });
   }
 
+  function sw(c) {
+    c.innerHTML = '<h1>Lộ trình Speaking & Writing</h1>' + T.roadmap.swTree(T.criteria).map(function (sec) {
+      return '<div class="card"><h3>' + esc(sec.title) + '</h3>' + (sec.pending ? '<p class="muted">Đang chờ tài liệu của thầy.</p>' : '') + sec.items.map(function (it) {
+        return '<p><a href="' + esc(it.hash) + '"><b>' + esc(it.range) + (it.range ? ': ' : '') + esc(it.label) + '</b></a>' + (it.criteria.length ? ' <span class="muted"><small>Chấm: ' + esc(it.criteria.join(' · ')) + '</small></span>' : '') + '</p>';
+      }).join('') + '</div>';
+    }).join('');
+  }
+
   T.rooms = T.rooms || {};
-  T.app.register('lo-trinh', function (c, sub) { if (sub[0] === 'lr') lr(c); else c.innerHTML = '<h1>Đang soạn</h1><p class="muted">Mục này chưa có nội dung.</p>'; });
+  T.app.register('lo-trinh', function (c, sub) { if (sub[0] === 'lr') lr(c); else if (sub[0] === 'sw') sw(c); else c.innerHTML = '<h1>Đang soạn</h1><p class="muted">Mục này chưa có nội dung.</p>'; });
   T.app.register('ngu-phap', grammar);
   T.app.register('bai', lesson);
   T.app.register('checkpoint', checkpoint);

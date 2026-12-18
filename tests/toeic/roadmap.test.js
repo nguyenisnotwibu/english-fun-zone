@@ -25,3 +25,18 @@ test('sourceNote: chỉ bài ban-nhap-ai có nhãn nháp, slide-thay và bài l�
   assert.strictEqual(rm.sourceNote({}), '');
   assert.strictEqual(rm.sourceNote({ source: 'ban-nhap-ai' }), 'Bản nháp do AI soạn, chờ thầy duyệt');
 });
+
+test('swTree: 5 mục theo spec; Nói 5 nhóm câu, Viết 3 nhóm, mục chưa có tài liệu đánh dấu pending', () => {
+  const crit = require('../../js/toeic/criteria.js');
+  const t = rm.swTree(crit);
+  assert.deepStrictEqual(t.map(s => s.id), ['ly-thuyet', 'tu-vung-mau-cau', 'noi', 'viet', 'on-tap']);
+  const by = id => t.find(s => s.id === id);
+  assert.strictEqual(by('noi').items.length, 5);
+  assert.strictEqual(by('viet').items.length, 3);
+  assert.strictEqual(by('noi').items[0].range, 'Câu 1–2');
+  assert.strictEqual(by('viet').items[2].range, 'Câu 8');
+  assert.deepStrictEqual(by('noi').items[0].criteria, ['Phát âm', 'Ngữ điệu & Trọng âm']);
+  assert.strictEqual(by('ly-thuyet').pending, true);
+  assert.strictEqual(by('noi').pending, undefined);
+  assert.ok(by('on-tap').items.every(i => /^#\//.test(i.hash)));
+});
